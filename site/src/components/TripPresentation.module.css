@@ -643,7 +643,7 @@
 
 /* Explicit document opt-ins preserve other published trips and styles. */
 .presentation[data-trip-style="photo-story"]:has(:global([data-trip-document="phuket-2026"]), :global([data-trip-document="kansai-2025"]), :global([data-trip-document="kansai-family-2024"]), :global([data-trip-document="jiuzhaigou-2024"]), :global([data-trip-document="macau-2023"]), :global([data-trip-document="beijing-winter-awakening-2022"]), :global([data-trip-document="sanya-winter-sun-2023"]), :global([data-trip-document="guangzhou-weekend-2022"]), :global([data-trip-document="shenyang-2022"])),
-.presentation[data-trip-style="field-journal"]:has(:global([data-trip-document="hakone-2026"])) {
+.presentation[data-trip-style="field-journal"]:has(:global([data-trip-document="hakone-2026"]), :global([data-sketchbook])) {
   --reading-column: 640px;
 
   &:lang(zh) {
@@ -895,7 +895,7 @@
 }
 
 .presentation[data-trip-style="photo-story"]:has(:global([data-trip-document="kansai-2025"]), :global([data-trip-document="kansai-family-2024"]), :global([data-trip-document="jiuzhaigou-2024"]), :global([data-trip-document="macau-2023"]), :global([data-trip-document="beijing-winter-awakening-2022"]), :global([data-trip-document="sanya-winter-sun-2023"]), :global([data-trip-document="guangzhou-weekend-2022"]), :global([data-trip-document="shenyang-2022"])),
-.presentation[data-trip-style="field-journal"]:has(:global([data-trip-document="hakone-2026"])) {
+.presentation[data-trip-style="field-journal"]:has(:global([data-trip-document="hakone-2026"]), :global([data-sketchbook])) {
   & :global(.card > .pgrid) {
     max-width: 960px;
     margin-inline: auto;
@@ -1218,6 +1218,434 @@
 
   @media (max-width: 480px) {
     & :global(.g2) {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+/* Illustrated field journals. Keep a continuous, printable story underneath the page links. */
+.presentation[data-trip-style="field-journal"]:has(:global([data-sketchbook])) {
+  --paper: #fff9ed;
+  --pine: #214b39;
+  --seal: #b5341f;
+  --rule: color-mix(in srgb, var(--pine) 20%, transparent);
+  --pencil: "LXGW WenKai", var(--font-caveat, cursive), cursive;
+
+  :global([data-theme="dark"]) & {
+    --paper: #272923;
+    --pine: #c1e4c3;
+    --seal: #ffa388;
+  }
+
+  & :global(.trip-content) {
+    background: var(--surface-canvas);
+  }
+
+  & :global(.trip-entry-compact > div) {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr) 48px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    box-shadow: 0 3px 8px #49391b0a;
+  }
+
+  & :global(.trip-entry-disclosure) {
+    position: absolute;
+    inset: 100% 0 auto;
+    background: var(--paper);
+    box-shadow: 0 8px 12px #39230518;
+    transition: none;
+  }
+
+  & :global(.trip-entry-disclosure-toggle) {
+    grid-column: 2;
+    grid-row: 1;
+    gap: 10px;
+    padding-inline: 8px;
+  }
+
+  & :global(.journal-arrow) {
+    display: grid;
+    place-items: center;
+    font: 24px "LXGW WenKai", var(--font-eb-garamond, Georgia), serif;
+    color: var(--pine);
+    text-decoration: none;
+  }
+
+  & :global(.journal-arrow:hover) {
+    color: var(--seal);
+    background: var(--rule);
+  }
+
+  & :global(.card-wrap) {
+    position: relative;
+    overflow: clip;
+    scroll-margin-top: calc(var(--trip-sticky-top) + 56px);
+  }
+
+  & :global(.card-wrap:focus) {
+    outline: none;
+  }
+
+  & :global(.journal-leaf) {
+    position: absolute;
+    z-index: 4;
+    inset: 0 0 auto;
+    height: 100vh;
+    background: linear-gradient(90deg, #7c551825, transparent 8%, transparent 85%, #a17f4720), var(--paper);
+    box-shadow: 5px 0 20px #50351640;
+    opacity: 0;
+    pointer-events: none;
+    transform-origin: left top;
+  }
+
+  & :global(.card-wrap:has(.journal-map)) {
+    overflow: visible;
+  }
+
+  & :global(.card:has(.journal-map)) {
+    display: grid;
+    grid-template-columns: 46fr 54fr;
+    align-items: center;
+    min-height: 0;
+    background:
+      linear-gradient(90deg, transparent 42%, #6e4f1720 46%, transparent 47%),
+      repeating-linear-gradient(0deg, transparent 0 31px, #9c845a1c 31px 32px),
+      var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 6px 15px 15px 6px;
+    box-shadow: 0 3px var(--paper), 0 4px var(--rule), 0 7px var(--paper), 0 8px var(--rule), 0 16px 32px #513d201a;
+  }
+
+  & :global(.card:has(.journal-map)::after) {
+    display: none;
+  }
+
+  & :global(.journal-map) {
+    grid-area: 1 / 2;
+    position: relative;
+    margin: 3%;
+    isolation: isolate;
+  }
+
+  & :global(.journal-map img) {
+    width: 100%;
+    height: auto;
+    border-radius: 2px 10px 10px 2px;
+  }
+
+  & :global(.journal-map a) {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    transform: translate(-50%, -50%);
+    color: white;
+    font: 700 21px var(--font-caveat, cursive), cursive;
+    text-decoration: none;
+  }
+
+  & :global(.journal-map a::before) {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 4px;
+    border-radius: 51% 43% 55% 45%;
+    background: #b32e19;
+    border: 2px solid #fffbed;
+    box-shadow: 0 2px 4px #2c150665;
+    transform: rotate(-16deg);
+  }
+
+  & :global(.journal-map a:is(:hover, :focus-visible)::before) {
+    background: #184935;
+    inset: 1px;
+  }
+
+  & :global(.card .cover-border) {
+    grid-area: 1 / 1;
+    width: 100%;
+    padding: clamp(24px, 4vw, 54px);
+    min-height: 0;
+    color: var(--pine);
+  }
+
+  &:lang(en) :global(.card .cover-title) {
+    font-family: var(--font-caveat, Georgia), cursive;
+    line-height: 1.1;
+  }
+
+  & :global(.cover-title span) {
+    display: inline-block;
+  }
+
+  & :global(.journal-actions) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    color: var(--trip-secondary);
+    font: 14px var(--pencil);
+    margin: 22px 0 8px;
+  }
+
+  & :global(.cover-emoji) {
+    font: 700 18px var(--font-caveat, cursive), cursive;
+    color: var(--seal);
+    transform: rotate(-3deg);
+    margin-bottom: 22px;
+  }
+
+  & :global(.card .cover-title) {
+    font: 700 clamp(34px, 4.1vw, 52px)/1.26 "LXGW WenKai", var(--font-eb-garamond, Georgia), serif;
+    color: var(--pine);
+    text-wrap: balance;
+  }
+
+  & :global(.cover-subtitle) {
+    font: 19px/1.5 var(--pencil);
+    color: var(--pine);
+    margin-bottom: 8px;
+  }
+
+  & :global(.cover-date) {
+    font: 700 16px/1.5 var(--font-caveat, cursive), cursive;
+    letter-spacing: .08em;
+    color: var(--seal);
+  }
+
+  & :global(.card .cover-border p) {
+    font: 17px/1.6 "LXGW WenKai", var(--font-eb-garamond, Georgia), sans-serif !important;
+    color: var(--trip-body) !important;
+  }
+
+  & :global(.journal-start),
+  & :global(.journal-turn) {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 4px 18px;
+    margin-top: 0;
+    border: 2px solid var(--seal);
+    border-radius: 6px 3px 6px 2px;
+    color: var(--seal);
+    font: 700 18px/1.4 var(--pencil);
+    text-decoration: none;
+    transform: rotate(-2deg);
+  }
+
+  & :global(.journal-turn) {
+    margin: 10px auto;
+  }
+
+  & :global(:is(.journal-turn, .journal-start):hover) {
+    background: var(--seal);
+    color: var(--paper);
+  }
+
+  & :global(.day-header) {
+    position: relative;
+    padding-top: 18px;
+    border-top: 1px dashed var(--rule);
+    gap: 18px;
+  }
+
+  & :global(.day-header::after) {
+    content: "";
+    position: absolute;
+    top: -30px;
+    right: 6px;
+    width: 84px;
+    aspect-ratio: 1.15;
+    background: var(--journal-art) var(--postmark, 96% 87%) / 380% auto;
+    border: 5px dotted var(--paper);
+    outline: 1px solid var(--rule);
+    box-shadow: 0 4px 5px #39230526;
+    transform: rotate(7deg);
+  }
+
+  & :global(#day-1) { --postmark: 5% 23%; }
+  & :global(#day-2) { --postmark: 83% 16%; }
+  & :global(#day-3) { --postmark: 43% 50%; }
+  & :global(#day-4) { --postmark: 7% 97%; }
+  & :global(#day-5) { --postmark: 83% 99%; }
+
+  & :global(.day-header .day-circle) {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 8px;
+    width: auto;
+    height: auto;
+    padding: 4px 16px;
+    color: var(--seal);
+    background: transparent;
+    border: 3px double currentColor;
+    border-radius: 50%;
+    transform: rotate(-6deg);
+  }
+
+  & :global(.day-circle :is(.num,.lbl)) {
+    color: inherit;
+    font: 700 21px var(--font-caveat, cursive), cursive;
+  }
+
+  & :global(.day-title) {
+    color: var(--pine);
+    font-family: "LXGW WenKai", var(--font-eb-garamond, Georgia), serif;
+    text-wrap: balance;
+  }
+
+  & :global(.day-sub) {
+    color: var(--seal);
+    font: 17px/1.4 var(--pencil);
+  }
+
+  & :global(.card .pgrid) {
+    align-items: center;
+    max-width: 780px;
+    padding: 10px 0;
+  }
+
+  & :global(.pgrid .pf) {
+    padding: 7px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    box-shadow: 0 5px 9px #39230512;
+  }
+
+  & :global(.pgrid .pf img) {
+    border-radius: 1px;
+    object-fit: contain;
+  }
+
+  & :global(.pgrid .pf:first-child::before) {
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 12%;
+    width: 30%;
+    max-width: 102px;
+    height: 21px;
+    background: repeating-linear-gradient(100deg, #c294395c 0 5px, #ecbe6366 5px 10px);
+    transform: rotate(-5deg);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  & :global(.pgrid > .cap) {
+    grid-column: 1 / -1;
+    padding: 0;
+    color: var(--pine);
+    font: 17px/1.5 var(--pencil);
+  }
+
+  & :global(.journal-fold), & :global(.card .bill) {
+    width: min(100%, var(--reading-column));
+    margin: 0 auto 32px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    box-shadow: 0 4px 0 var(--rule);
+    color: var(--pine);
+    overflow-wrap: anywhere;
+  }
+
+  & :global(.journal-fold summary) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 20px;
+    font: 700 18px/1.4 var(--pencil);
+    cursor: pointer;
+    list-style: none;
+  }
+
+  & :global(.journal-fold summary::after) {
+    content: "+";
+    color: var(--seal);
+    font: 24px/1 var(--font-inter, sans-serif);
+  }
+
+  & :global(.journal-fold[open] summary::after) {
+    content: "−";
+  }
+
+  & :global(.journal-fold .tlwrap), & :global(.journal-memo p) {
+    padding: 0 20px 18px;
+    margin: 0;
+    font: 17px/1.85 "LXGW WenKai", var(--font-eb-garamond, Georgia), sans-serif;
+    color: var(--trip-body);
+  }
+
+  & :global(.journal-fold .tl-item) {
+    border-top: 1px dashed var(--rule);
+    border-bottom: 0;
+  }
+
+  & :global(.journal-memo) {
+    border-left: 4px solid var(--seal);
+    background: linear-gradient(135deg, transparent calc(100% - 20px), var(--rule) 0), var(--trip-note-background);
+  }
+
+  & :global(.bill .br) {
+    padding: 10px 0;
+    gap: 6px 14px;
+    border-bottom: 1px dashed var(--rule);
+    font: 16px/1.5 "LXGW WenKai", var(--font-eb-garamond, Georgia), sans-serif;
+  }
+
+  & :global(.bill .br > span:nth-child(2)) {
+    color: var(--trip-secondary);
+    font-size: 15px;
+  }
+
+  @media (max-width: 760px) {
+    & :global(.card:has(.journal-map)) {
+      grid-template-columns: 1fr;
+      background: repeating-linear-gradient(0deg, transparent 0 29px, #9c845a1c 29px 30px), var(--paper);
+    }
+
+    & :global(.card .cover-border) {
+      padding: 24px 20px 8px;
+    }
+
+    & :global(.card .cover-title) {
+      font-size: clamp(26px, 7vw, 38px);
+      margin-bottom: 10px;
+    }
+
+    & :global(.day-header::after) {
+      top: -17px;
+      width: 70px;
+    }
+
+    & :global(.cover-emoji), & :global(.cover-date) {
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+
+    & :global(.cover-subtitle) {
+      font-size: 16px;
+    }
+
+    & :global(.journal-map) {
+      grid-area: 2 / 1;
+    }
+
+    & :global(.journal-map a::before) {
+      inset: 7px;
+    }
+
+    & :global(.journal-actions) {
+      margin-top: 14px;
+    }
+
+    & :global(.card .pgrid.g3) {
       grid-template-columns: 1fr;
     }
   }
