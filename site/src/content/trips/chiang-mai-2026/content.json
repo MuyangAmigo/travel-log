@@ -4,7 +4,7 @@
   "metadata": {
     "date": "2026-12-17",
     "dateRange": "2026.12.17 — 12.21",
-    "coverImageId": "p218",
+    "coverImageId": "p158",
     "style": "field-journal",
     "private": true,
     "title": {
@@ -292,13 +292,13 @@
       }
     },
     {
-      "id": "p76",
-      "filename": "20fdd07e4957e9ec.webp",
-      "width": 911,
+      "id": "p61",
+      "filename": "f6b87b610034881e.webp",
+      "width": 912,
       "height": 1620,
       "alt": {
-        "zh": "两个人戴着草帽顶鸡合影",
-        "en": "Two of us balancing chickens on straw hats"
+        "zh": "我戴着蓝边草帽，在农场草坪前自拍",
+        "en": "A selfie in my blue-trimmed straw hat on the farm lawn"
       }
     },
     {
@@ -1899,7 +1899,7 @@
           "layout": "two",
           "images": [
             {
-              "imageId": "p76"
+              "imageId": "p61"
             },
             {
               "imageId": "p81"

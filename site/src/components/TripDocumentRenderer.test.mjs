@@ -180,13 +180,17 @@ test("illustrated field journals keep the map, schedules and photos in both read
   assert.equal(metadata.private, true);
   assert.equal(metadata.style, "field-journal");
   assert.deepEqual(pages[0].blocks[0].title, metadata.title);
-  assert.equal(metadata.coverImageId, "p218");
+  assert.equal(metadata.coverImageId, "p158");
   assert.equal(pages[0].blocks[0].backgroundImageId, "sketch-map");
 
   const photoIds = pages.flatMap((page) => page.blocks)
     .filter((block) => block.type === "gallery")
     .flatMap((block) => block.images.map(({ imageId }) => imageId));
   assert.equal(photoIds.length, 105);
+  assert.ok(!photoIds.includes("p76"));
+  const farmPair = pages.flatMap((page) => page.blocks)
+    .find((block) => block.type === "gallery" && block.images.some((item) => item.imageId === "p81"));
+  assert.deepEqual(farmPair.images.map((item) => item.imageId), ["p61", "p81"]);
   assert.deepEqual(new Set(photoIds), new Set(images.filter((image) => image.id !== "sketch-map")
     .map((image) => image.id)));
   assert.ok(images.every((image) => image.width > 0 && image.height > 0));
