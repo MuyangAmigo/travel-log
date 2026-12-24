@@ -139,12 +139,25 @@ function getImage(document: TripDocument, imageId: string) {
   return image;
 }
 
+// Coordinates on each illustrated cover, as percentages of the uncropped artwork.
+type JournalPin = readonly [sectionId: string, x: number, y: number];
+const journalMaps: Record<string, readonly JournalPin[]> = {
+  "chiang-mai-2026": [
+    ["day-1", 17, 29],
+    ["day-2", 79, 34],
+    ["day-3", 46, 58],
+    ["day-4", 16, 89],
+    ["day-5", 75, 84],
+  ],
+};
+
 function renderBlock(
   block: TripBlock,
   document: TripDocument,
   locale: TripDocumentLocale,
   imageUrl: (filename: string) => string,
-  deferImages: boolean
+  deferImages: boolean,
+  pins?: readonly JournalPin[]
 ) {
   const spacing = spacingClasses(block.spacing);
 
@@ -170,7 +183,21 @@ function renderBlock(
           : undefined;
       return (
         <Fragment key={block.id}>
-          {background && (
+          {background && pins ? (
+            <nav className="journal-map" aria-label={text(background.alt, locale)}>
+              <img src={imageUrl(background.filename)} alt="" aria-hidden="true"
+                width={background.width} height={background.height} />
+              {pins.map(([id, x, y], index) => {
+                const stop = document.sections.find((section) => section.id === id)?.navigation;
+                if (!stop) return null;
+                const label = text(stop.marker, locale) + " " + text(stop.label, locale);
+                return (
+                  <a key={id} href={`#${id}`} data-page-link="" style={{ left: x + "%", top: y + "%" }}
+                    aria-label={label} title={label}>{index + 1}</a>
+                );
+              })}
+            </nav>
+          ) : background && (
             <img
               className="trip-cover-image"
               src={imageUrl(background.filename)}
@@ -188,12 +215,26 @@ function renderBlock(
           )}
           <div className={classes("cover-border", spacing)}>
             <div className="cover-emoji">{text(block.eyebrow, locale)}</div>
-            <h1 className="cover-title">{withLineBreaks(text(block.title, locale))}</h1>
+            <h1 className="cover-title">
+              {pins && locale === "zh"
+                ? text(block.title, locale).split(/(?<=，)/u).map((phrase, index) => (
+                  <span key={index}>{phrase}</span>
+                ))
+                : withLineBreaks(text(block.title, locale))}
+            </h1>
             <div className="cover-subtitle">{text(block.subtitle, locale)}</div>
             {block.separators && <div className="cover-line" />}
             <div className="cover-date">{text(block.date, locale)}</div>
             {block.separators && <div className="cover-line" />}
             <p style={introStyle}>{withLineBreaks(text(block.intro, locale))}</p>
+            {pins && (
+              <div className="journal-actions">
+                <a className="journal-start" data-page-link="" href={`#${document.sections[1]?.id ?? document.sections[0].id}`}>
+                  {locale === "zh" ? "翻开手账" : "Open journal"} ↗
+                </a>
+                <span>{locale === "zh" ? "或点地图上的数字" : "or tap a map number"}</span>
+              </div>
+            )}
             {block.stamp?.variant === "box" && (
               <div className="mt20">
                 <span className="stamp-box">{withLineBreaks(text(block.stamp.text, locale))}</span>
@@ -319,8 +360,8 @@ function renderBlock(
         </div>
       );
     }
-    case "timeline":
-      return (
+    case "timeline": {
+      const schedule = (
         <div key={block.id} className={classes("tlwrap", spacing)}>
           {block.items.map((item) => (
             <div key={item.id} className="tl-item">
@@ -331,6 +372,14 @@ function renderBlock(
           ))}
         </div>
       );
+      if (!pins) return schedule;
+      return (
+        <details key={block.id} className="journal-fold">
+          <summary>{locale === "zh" ? "行程单" : "Itinerary"}</summary>
+          {schedule}
+        </details>
+      );
+    }
     case "route": {
       const routeStyle: CSSProperties | undefined = block.compact
         ? { flexWrap: "wrap", gap: 4 }
@@ -356,6 +405,14 @@ function renderBlock(
         </div>
       );
     case "note":
+      if (pins && block.variant !== "warning") {
+        return (
+          <details key={block.id} className="journal-fold journal-memo">
+            <summary>{text(block.title, locale)}</summary>
+            <p>{withLineBreaks(text(block.body, locale))}</p>
+          </details>
+        );
+      }
       return block.variant === "warning" ? (
         <div key={block.id} className={classes("rbox", "warn", spacing)}>
           <h4>{text(block.title, locale)}</h4>
@@ -494,6 +551,9 @@ export default function TripDocumentRenderer({
   imageUrl,
   deferImages = false,
 }: TripDocumentRendererProps) {
+  const pins = document.metadata.style === "field-journal" ? journalMaps[document.slug] : undefined;
+  const cover = pins && document.pages[0].blocks.find((block) => block.type === "cover");
+  const artwork = cover?.backgroundImageId && getImage(document, cover.backgroundImageId);
   const firstPageBySection = new Map<string, string>();
   for (const page of document.pages) {
     if (!firstPageBySection.has(page.sectionId)) {
@@ -502,7 +562,11 @@ export default function TripDocumentRenderer({
   }
 
   return (
-    <div className="structured-trip" data-trip-document={document.slug} style={{ display: "contents" }}>
+    <div className="structured-trip" data-trip-document={document.slug} data-sketchbook={pins ? "" : undefined}
+      style={{
+        display: "contents",
+        "--journal-art": artwork ? `url(${JSON.stringify(imageUrl(artwork.filename))})` : undefined,
+      } as CSSProperties}>
       {document.pages.map((page, pageIndex) => {
         const isSectionStart = firstPageBySection.get(page.sectionId) === page.id;
         return (
@@ -510,6 +574,7 @@ export default function TripDocumentRenderer({
             key={page.id}
             className="card-wrap"
             id={isSectionStart ? page.sectionId : undefined}
+            tabIndex={pins ? -1 : undefined}
             data-trip-page={page.id}
             data-trip-section={page.sectionId}
           >
@@ -521,7 +586,16 @@ export default function TripDocumentRenderer({
                   : undefined
               }
             >
-              {page.blocks.map((block) => renderBlock(block, document, locale, imageUrl, deferImages))}
+              {pins && <span className="journal-leaf" aria-hidden="true" />}
+              {page.blocks.map((block) => renderBlock(block, document, locale, imageUrl, deferImages, pins))}
+              {pins && document.pages[pageIndex + 1]?.sectionId !== page.sectionId && !page.blocks.some((block) => block.type === "cover") && (
+                <a className="journal-turn" data-page-link=""
+                  href={`#${document.pages[pageIndex + 1]?.sectionId ?? document.sections[0].id}`}>
+                  {pageIndex + 1 === document.pages.length
+                    ? (locale === "zh" ? "回到地图" : "Back to the map")
+                    : (locale === "zh" ? "翻到下一页" : "Turn the page")} →
+                </a>
+              )}
               <div className="page-num">
                 - {String(pageIndex + 1).padStart(2, "0")} -
               </div>

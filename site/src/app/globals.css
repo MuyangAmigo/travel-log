@@ -1464,6 +1464,17 @@ svg:not(:root),
   object-position: center top;
 }
 
+/* Keep the top of the chedi below the edge of the wider thumbnails. */
+.trip-card:is([href$="/trips/chiang-mai-2026"], [href$="/trips/chiang-mai-2026/"]) .tc-media img {
+  object-position: center 42%;
+}
+
+@media (min-width: 641px) {
+  .trip-grid[data-view="gallery"] .trip-card:is([href$="/trips/chiang-mai-2026"], [href$="/trips/chiang-mai-2026/"]) .tc-media img {
+    object-position: center 54%;
+  }
+}
+
 .image-lightbox {
   position: fixed;
   inset: 0;

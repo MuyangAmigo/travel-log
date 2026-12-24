@@ -1,0 +1,3855 @@
+{
+  "version": 1,
+  "slug": "chiang-mai-2026",
+  "metadata": {
+    "date": "2026-12-17",
+    "dateRange": "2026.12.17 — 12.21",
+    "coverImageId": "p158",
+    "style": "field-journal",
+    "private": true,
+    "title": {
+      "zh": "清迈，慢一点也没关系",
+      "en": "Chiang Mai, Take Your Time"
+    },
+    "subtitle": {
+      "zh": "头顶一只鸡，给大象搓搓背，再去古城散个步。",
+      "en": "A chicken on my head, a back scrub for an elephant and a stroll through the Old City."
+    },
+    "location": {
+      "zh": "泰国 · 清迈",
+      "en": "Chiang Mai, Thailand"
+    }
+  },
+  "images": [
+    {
+      "id": "sketch-map",
+      "filename": "sketch-map.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": {
+        "zh": "从塔佩门到打抛饭的五日手绘行程图",
+        "en": "Illustrated journey from Tha Phae Gate to our last pad kra pao"
+      }
+    },
+    {
+      "id": "p2",
+      "filename": "dad4e0db505c5079.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "兰花和迎宾茶",
+        "en": "Orchids and welcome tea"
+      }
+    },
+    {
+      "id": "p5",
+      "filename": "94285f573fad566b.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "床头的金色壁画和两张床",
+        "en": "Gold artwork above the twin beds"
+      }
+    },
+    {
+      "id": "p7",
+      "filename": "ceae7252479ae086.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "窗边小桌上的兰花",
+        "en": "Orchids on a table by the window"
+      }
+    },
+    {
+      "id": "p9",
+      "filename": "8c59028af13c2e63.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "在椅子上睡觉的橘猫",
+        "en": "Ginger cat asleep on a chair"
+      }
+    },
+    {
+      "id": "p10",
+      "filename": "de14b25373f88a27.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "黄花树下的小巷",
+        "en": "An alley under yellow blossoms"
+      }
+    },
+    {
+      "id": "p13",
+      "filename": "0bbe6f5c884b10bd.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "塔佩门的红砖和铭牌",
+        "en": "Red brick and plaque at Tha Phae Gate"
+      }
+    },
+    {
+      "id": "p15",
+      "filename": "e4d34f86c8a2e857.webp",
+      "width": 1620,
+      "height": 1620,
+      "alt": {
+        "zh": "从城门望向对街",
+        "en": "Looking through the gate to the street"
+      }
+    },
+    {
+      "id": "p20",
+      "filename": "bb4e775a74afa6ef.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "阳光下的重檐和神龛",
+        "en": "Tiered roofs and a shrine in the sun"
+      }
+    },
+    {
+      "id": "p21",
+      "filename": "4bca9d4d744afa5f.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "白塔上的金色尖顶",
+        "en": "A golden spire on a white stupa"
+      }
+    },
+    {
+      "id": "p23",
+      "filename": "a8517446a535c97d.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "盖着煎蛋的打抛饭",
+        "en": "Pad kra pao topped with a fried egg"
+      }
+    },
+    {
+      "id": "p24",
+      "filename": "af90987308f44fe2.webp",
+      "width": 1215,
+      "height": 1620,
+      "alt": {
+        "zh": "蘸酱旁的一盘炸物",
+        "en": "A plate of fried bites with dipping sauce"
+      }
+    },
+    {
+      "id": "p26",
+      "filename": "60ac1e3fb239648c.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "暮色里亮灯的店铺",
+        "en": "A warmly lit shop at dusk"
+      }
+    },
+    {
+      "id": "p27",
+      "filename": "05ea3ab321144a34.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "树下亮起来的球形路灯",
+        "en": "A globe lamp under the trees"
+      }
+    },
+    {
+      "id": "p28",
+      "filename": "949d3551f62dc372.webp",
+      "width": 912,
+      "height": 1620,
+      "alt": {
+        "zh": "清汤里的牛肉和面",
+        "en": "Beef noodles in clear broth"
+      }
+    },
+    {
+      "id": "p29",
+      "filename": "ff5d4edaffbc1d14.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "按摩店的香氛陈列",
+        "en": "Fragrances on display at the spa"
+      }
+    },
+    {
+      "id": "p34",
+      "filename": "ea6accd4de2e4af5.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "夜色里的酒店泳池和红伞",
+        "en": "Red parasol by the hotel pool at night"
+      }
+    },
+    {
+      "id": "p37",
+      "filename": "98b9c6fc0a2790c2.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "早餐桌上的汤和水果",
+        "en": "Soup and fruit at breakfast"
+      }
+    },
+    {
+      "id": "p38",
+      "filename": "80605f1a4dc37cde.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "酒店花园里的小路",
+        "en": "A path through the hotel garden"
+      }
+    },
+    {
+      "id": "p42",
+      "filename": "c2a37dba699dafc9.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "老师在市场介绍调味料",
+        "en": "Our teacher showing us seasonings at the market"
+      }
+    },
+    {
+      "id": "p44",
+      "filename": "1b4e02b4758cc48b.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "菜摊上的蔬菜",
+        "en": "Vegetables at a market stall"
+      }
+    },
+    {
+      "id": "p45",
+      "filename": "282a72ca7f89f8ff.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "市场里买的冰咖啡",
+        "en": "Iced coffee at the market"
+      }
+    },
+    {
+      "id": "p47",
+      "filename": "0458b2ee84d238f9.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "敞开式厨房里的木桌和炉灶",
+        "en": "Wooden tables and stoves in the open kitchen"
+      }
+    },
+    {
+      "id": "p53",
+      "filename": "b57a581b9928ede5.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "阳光下的草地和茅屋",
+        "en": "A sunny lawn between thatched buildings"
+      }
+    },
+    {
+      "id": "p57",
+      "filename": "85db2a3de51f076f.webp",
+      "width": 1620,
+      "height": 912,
+      "alt": {
+        "zh": "围上围裙在厨房举起锅铲",
+        "en": "Posing with cookware and an apron at the school"
+      }
+    },
+    {
+      "id": "p70",
+      "filename": "5ff04af55612c2de.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "树荫下的农场小屋",
+        "en": "Farm hut under the trees"
+      }
+    },
+    {
+      "id": "p71",
+      "filename": "ac8052ff5bbb7770.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "水边的木轮",
+        "en": "Wooden wheel by the water"
+      }
+    },
+    {
+      "id": "p61",
+      "filename": "f6b87b610034881e.webp",
+      "width": 912,
+      "height": 1620,
+      "alt": {
+        "zh": "我戴着蓝边草帽，在农场草坪前自拍",
+        "en": "A selfie in my blue-trimmed straw hat on the farm lawn"
+      }
+    },
+    {
+      "id": "p81",
+      "filename": "f1363cdbdf99b52d.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "草帽上的一只鸡",
+        "en": "A chicken perched on my straw hat"
+      }
+    },
+    {
+      "id": "p83",
+      "filename": "d6176d22e6d91070.webp",
+      "width": 912,
+      "height": 1620,
+      "alt": {
+        "zh": "老师提着篮子在田里示范",
+        "en": "Teacher with a basket out in the field"
+      }
+    },
+    {
+      "id": "p85",
+      "filename": "0dc10b756c7e727c.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "一簇簇细密的绿叶",
+        "en": "Feathery green leaves"
+      }
+    },
+    {
+      "id": "p86",
+      "filename": "7ff9ecf8ce343ba1.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "刚做好的冬阴功汤",
+        "en": "A bowl of freshly made tom yum"
+      }
+    },
+    {
+      "id": "p90",
+      "filename": "9e38fa46eaf408ca.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "砧板前备菜",
+        "en": "Preparing ingredients at the chopping board"
+      }
+    },
+    {
+      "id": "p267",
+      "filename": "03bae8c195b7d4c7.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "锅里的火焰蹿了起来",
+        "en": "Flames leaping from the wok"
+      }
+    },
+    {
+      "id": "p93",
+      "filename": "07ce0ac73cbdf7f9.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "泰式炒河粉和饮料",
+        "en": "Pad thai with a cold drink"
+      }
+    },
+    {
+      "id": "p95",
+      "filename": "44e4eeebee65e05d.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "咖喱鸡和蕉叶",
+        "en": "Chicken curry and folded banana leaf"
+      }
+    },
+    {
+      "id": "p97",
+      "filename": "2f9ecc63bce563c3.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "芒果和糯米饭",
+        "en": "Fresh mango with sticky rice"
+      }
+    },
+    {
+      "id": "p105",
+      "filename": "9ed6555c9102599a.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "清迈大学路边的紫色大象",
+        "en": "A purple elephant beside a campus road"
+      }
+    },
+    {
+      "id": "p107",
+      "filename": "1898d6b4dbae2c86.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "湖对面的群山",
+        "en": "Mountains across the lake"
+      }
+    },
+    {
+      "id": "p113",
+      "filename": "bee3ef68123d0865.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "飞机从白云前掠过",
+        "en": "A plane against a cloud"
+      }
+    },
+    {
+      "id": "p119",
+      "filename": "b51cfc3dd8189702.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "大树下的湖边人像",
+        "en": "Standing beneath a tree by the lake"
+      }
+    },
+    {
+      "id": "p128",
+      "filename": "f9df9d6ec49721c2.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "坐在横伸的树枝上",
+        "en": "Sitting on a low branch"
+      }
+    },
+    {
+      "id": "p132",
+      "filename": "f4cbf87aa6c3d2d6.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "树荫下的校园道路",
+        "en": "A shaded campus road"
+      }
+    },
+    {
+      "id": "p140",
+      "filename": "d3d0eab5e95fcc0b.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "旗子和晚霞中的飞机",
+        "en": "Flags and a plane at sunset"
+      }
+    },
+    {
+      "id": "p143",
+      "filename": "751bf6028913a9b1.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "店门口的白色小怪兽",
+        "en": "A white creature outside a shop"
+      }
+    },
+    {
+      "id": "p144",
+      "filename": "db2499854662cbab.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "晚饭桌上的炒饭",
+        "en": "Fried rice on the dinner table"
+      }
+    },
+    {
+      "id": "p145",
+      "filename": "e679bd8ea1eb0cf0.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "黑碗里的咖喱和面",
+        "en": "Curry noodles in a dark bowl"
+      }
+    },
+    {
+      "id": "p147",
+      "filename": "01feb7f394808608.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "筷子夹起一把青菜",
+        "en": "Chopsticks lifting greens"
+      }
+    },
+    {
+      "id": "p148",
+      "filename": "b451d8a0b420b152.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "炒蔬菜拼盘",
+        "en": "A plate of stir-fried vegetables"
+      }
+    },
+    {
+      "id": "p149",
+      "filename": "1961dd9632378f31.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "灯串下的 One Nimman",
+        "en": "One Nimman under strings of lights"
+      }
+    },
+    {
+      "id": "p196",
+      "filename": "99d863c4ca291cc7.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "SOAP FOR SOUL 身体磨砂膏包装",
+        "en": "SOAP FOR SOUL scrub packaging"
+      }
+    },
+    {
+      "id": "p197",
+      "filename": "788d36ef33c97b40.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "JOURNAL 护手霜纸盒",
+        "en": "Box of JOURNAL hand cream"
+      }
+    },
+    {
+      "id": "p151",
+      "filename": "da5344d240b2fb4c.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "契迪龙寺的古塔正面",
+        "en": "Front steps of the ruined chedi at Wat Chedi Luang"
+      }
+    },
+    {
+      "id": "p153",
+      "filename": "c080dba971c144bd.webp",
+      "width": 1620,
+      "height": 1620,
+      "alt": {
+        "zh": "红顶白墙的寺院大殿",
+        "en": "White temple hall with a red roof"
+      }
+    },
+    {
+      "id": "p155",
+      "filename": "bda75e1315276e00.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "古塔前的留影",
+        "en": "Posing in front of the chedi"
+      }
+    },
+    {
+      "id": "p158",
+      "filename": "0e47be468da5b714.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "从树荫里望向古塔",
+        "en": "The chedi framed by leafy branches"
+      }
+    },
+    {
+      "id": "p160",
+      "filename": "a8fea08cd014232e.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "盘里的打抛饭和煎蛋",
+        "en": "Pad kra pao and fried egg"
+      }
+    },
+    {
+      "id": "p161",
+      "filename": "0fa7ba0b4b2858e5.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "树林前的三张入场券",
+        "en": "Three tickets held up in front of the trees"
+      }
+    },
+    {
+      "id": "p163",
+      "filename": "9315e1b290b21db3.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "端在手中的冰咖啡",
+        "en": "Iced coffee in hand"
+      }
+    },
+    {
+      "id": "p164",
+      "filename": "ad83c4ac143d93e8.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "阳光穿过林间小路",
+        "en": "Sunlight filtering onto a woodland path"
+      }
+    },
+    {
+      "id": "p169",
+      "filename": "a5feec8253224e56.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "光束照亮水雾",
+        "en": "A shaft of light in the mist"
+      }
+    },
+    {
+      "id": "p171",
+      "filename": "f255176a99269491.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "弯成几道弧线的树干",
+        "en": "A tree trunk tracing a series of bends"
+      }
+    },
+    {
+      "id": "p173",
+      "filename": "4b07a562c7b5ea12.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "池边歪歪扭扭的椰子树",
+        "en": "A crooked coconut palm beside the pond"
+      }
+    },
+    {
+      "id": "p174",
+      "filename": "95b15c535f4fafcc.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "棕榈树下的池畔人像",
+        "en": "By the pond beneath the palms"
+      }
+    },
+    {
+      "id": "p180",
+      "filename": "b4a5951709f85134.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "大树根前的小瀑布",
+        "en": "A small cascade at the foot of a large tree"
+      }
+    },
+    {
+      "id": "p182",
+      "filename": "79854e6bb7671be7.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "林荫里的水流与石头",
+        "en": "Water flowing over rocks in the shade"
+      }
+    },
+    {
+      "id": "p183",
+      "filename": "a9c9fdcdc3fff75f.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "番茄和青木瓜丝",
+        "en": "Tomatoes and shredded green papaya"
+      }
+    },
+    {
+      "id": "p185",
+      "filename": "70919a5b17599e0e.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "切片烤肉与蘸碟",
+        "en": "Sliced grilled meat with a dipping sauce"
+      }
+    },
+    {
+      "id": "p186",
+      "filename": "8bd0f0883ec46b9c.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "橙色酱汁里的主菜",
+        "en": "A dinner dish in an orange sauce"
+      }
+    },
+    {
+      "id": "p188",
+      "filename": "e54966ebf951ae00.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "星星装饰的树形小蛋糕",
+        "en": "Tree-shaped cake topped with a star"
+      }
+    },
+    {
+      "id": "p189",
+      "filename": "4fef28cff6ea6b69.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "MAYA 外墙上的星形灯饰",
+        "en": "Starry lights on the facade of MAYA"
+      }
+    },
+    {
+      "id": "p191",
+      "filename": "109fb1cd793f0040.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "商场外的金色喷泉",
+        "en": "An illuminated fountain outside the mall"
+      }
+    },
+    {
+      "id": "p198",
+      "filename": "fd64b5767e5f4d2c.webp",
+      "width": 1215,
+      "height": 1620,
+      "alt": {
+        "zh": "树下的河岸和竹筏",
+        "en": "A raft by the wooded riverbank"
+      }
+    },
+    {
+      "id": "p202",
+      "filename": "f32d25998e72a93d.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "竹筏上戴草帽和墨镜的自拍",
+        "en": "Straw hat and sunglasses on the raft"
+      }
+    },
+    {
+      "id": "p204",
+      "filename": "f1ba5688e2f4c0e7.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "河面上的倒影与竹筏",
+        "en": "A raft and reflections on the river"
+      }
+    },
+    {
+      "id": "p207",
+      "filename": "01f61ab04f8b43dc.webp",
+      "width": 910,
+      "height": 1620,
+      "alt": {
+        "zh": "大树枝叶伸向河面",
+        "en": "Branches spreading over the river"
+      }
+    },
+    {
+      "id": "p279",
+      "filename": "738f407d2adbe165.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "坐在木墩前切甘蔗",
+        "en": "Chopping sugar cane on a wooden block"
+      }
+    },
+    {
+      "id": "p282",
+      "filename": "613627fd947cf466.webp",
+      "width": 908,
+      "height": 1620,
+      "alt": {
+        "zh": "端着绿篮子喂大象",
+        "en": "Feeding an elephant from a green basket"
+      }
+    },
+    {
+      "id": "p209",
+      "filename": "fe2b21f6ef2bcdc5.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "和大象站在一起",
+        "en": "Standing beside an elephant"
+      }
+    },
+    {
+      "id": "p287",
+      "filename": "de087a64f44d3bda.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "象鼻绕到了身前",
+        "en": "An elephant’s trunk curling in front of me"
+      }
+    },
+    {
+      "id": "p211",
+      "filename": "0355c174666969e0.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "草地上垂着鼻子的大象",
+        "en": "Elephant on the grass with its trunk lowered"
+      }
+    },
+    {
+      "id": "p216",
+      "filename": "724de711f5e76c68.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "大伞下的大象",
+        "en": "An elephant beneath a thatched parasol"
+      }
+    },
+    {
+      "id": "p218",
+      "filename": "74cc8ec6ff858851.webp",
+      "width": 1620,
+      "height": 1620,
+      "alt": {
+        "zh": "趴在浅水里的大象",
+        "en": "An elephant lying in the shallows"
+      }
+    },
+    {
+      "id": "p269",
+      "filename": "0f6f716e15a36db0.webp",
+      "width": 1620,
+      "height": 911,
+      "alt": {
+        "zh": "在河里给大象搓背",
+        "en": "Scrubbing an elephant’s back in the river"
+      }
+    },
+    {
+      "id": "p221",
+      "filename": "b8935a82f47c6489.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "在水里和大象合影",
+        "en": "Posing beside the elephant in the water"
+      }
+    },
+    {
+      "id": "p300",
+      "filename": "986c2b8e9db7ff2e.webp",
+      "width": 908,
+      "height": 1620,
+      "alt": {
+        "zh": "大象把鼻子卷到嘴边",
+        "en": "A bathing elephant curling its trunk"
+      }
+    },
+    {
+      "id": "p227",
+      "filename": "2d126d4faf9abc63.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "树林中露出的浅色瀑布",
+        "en": "A pale cascade between the trees"
+      }
+    },
+    {
+      "id": "p229",
+      "filename": "555aa45855190c32.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "林间栈道旁的水流",
+        "en": "Water flowing past the forest walkway"
+      }
+    },
+    {
+      "id": "p278",
+      "filename": "7e9d1a50f296ab51.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "沿着水流向上走的双脚",
+        "en": "Feet climbing through running water"
+      }
+    },
+    {
+      "id": "p297",
+      "filename": "f4fec52c1553c5a5.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "在浅色岩坡上留影",
+        "en": "Standing on the pale rock slope"
+      }
+    },
+    {
+      "id": "p235",
+      "filename": "9028c9ef912cc81b.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "水流冲过的岩面",
+        "en": "Water running over rounded rock"
+      }
+    },
+    {
+      "id": "p236",
+      "filename": "80fbeec83e4d970f.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "林间步道和树根",
+        "en": "Forest path and tree roots"
+      }
+    },
+    {
+      "id": "p239",
+      "filename": "93d4e1f121efc3ad.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "换房后的大床",
+        "en": "The bed in our new room"
+      }
+    },
+    {
+      "id": "p243",
+      "filename": "7209bff78314a0d5.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "房间外的小院",
+        "en": "The little garden outside the room"
+      }
+    },
+    {
+      "id": "p244",
+      "filename": "38ebe2732b00efab.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "柜台上的橘猫",
+        "en": "A ginger cat perched on a counter"
+      }
+    },
+    {
+      "id": "p246",
+      "filename": "2fcaa21c4a3e99ee.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "按摩店里的圣诞树",
+        "en": "A Christmas tree inside the spa"
+      }
+    },
+    {
+      "id": "p247",
+      "filename": "0209013126797cd8.webp",
+      "width": 912,
+      "height": 1620,
+      "alt": {
+        "zh": "托盘里的芒果糯米饭和茶",
+        "en": "Mango sticky rice and tea on a tray"
+      }
+    },
+    {
+      "id": "p249",
+      "filename": "43e9c4df09fd8254.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "圣诞树边的小白猫",
+        "en": "A little white cat by the Christmas tree"
+      }
+    },
+    {
+      "id": "p251",
+      "filename": "c9de464b7f459792.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "泳池边的早餐水果",
+        "en": "Breakfast fruit by the pool"
+      }
+    },
+    {
+      "id": "p253",
+      "filename": "f367c1916775f1c7.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "遮阳伞下的粉色兰花",
+        "en": "Pink orchids beneath a parasol"
+      }
+    },
+    {
+      "id": "p254",
+      "filename": "c4d06dc154d0bcf9.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "树荫下的女子监狱按摩店门口",
+        "en": "The entrance to the women’s prison massage centre"
+      }
+    },
+    {
+      "id": "p255",
+      "filename": "ba038b16972e1591.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "手里的十一号号码牌和按摩单",
+        "en": "Number eleven and a massage slip"
+      }
+    },
+    {
+      "id": "p256",
+      "filename": "6fb174da334e8531.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "绿植围绕的石像",
+        "en": "A stone figure framed by foliage"
+      }
+    },
+    {
+      "id": "p258",
+      "filename": "419d2e99f012f651.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "路边的红蘑菇装饰",
+        "en": "Red mushroom decorations by the path"
+      }
+    },
+    {
+      "id": "p260",
+      "filename": "44c49b5a194ef940.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "杯底呈蓝色的冰咖啡",
+        "en": "Iced coffee with a bright blue base"
+      }
+    },
+    {
+      "id": "p263",
+      "filename": "eafb0898a9061683.webp",
+      "width": 911,
+      "height": 1620,
+      "alt": {
+        "zh": "芝士吐司和两杯饮料",
+        "en": "Cheese toast and two drinks"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "map",
+      "navigation": {
+        "marker": {
+          "zh": "CNX",
+          "en": "CNX"
+        },
+        "label": {
+          "zh": "手绘行程图",
+          "en": "Illustrated itinerary"
+        },
+        "detail": {
+          "zh": "去北纬 18 度过个冬天",
+          "en": "Winter at 18° north"
+        }
+      }
+    },
+    {
+      "id": "prologue",
+      "navigation": {
+        "marker": {
+          "zh": "00",
+          "en": "00"
+        },
+        "label": {
+          "zh": "出发前的计划",
+          "en": "Before takeoff"
+        },
+        "detail": {
+          "zh": "往返与住处",
+          "en": "Flights and hotel"
+        }
+      }
+    },
+    {
+      "id": "day-1",
+      "navigation": {
+        "marker": {
+          "zh": "12.17",
+          "en": "12.17"
+        },
+        "label": {
+          "zh": "古城的两顿晚饭",
+          "en": "Two dinners in the Old City"
+        },
+        "detail": {
+          "zh": "12 月 17 日　星期四",
+          "en": "Thursday, 17 December"
+        }
+      }
+    },
+    {
+      "id": "day-2",
+      "navigation": {
+        "marker": {
+          "zh": "12.18",
+          "en": "12.18"
+        },
+        "label": {
+          "zh": "草帽上的鸡",
+          "en": "The chicken on my hat"
+        },
+        "detail": {
+          "zh": "12 月 18 日　星期五",
+          "en": "Friday, 18 December"
+        }
+      }
+    },
+    {
+      "id": "day-3",
+      "navigation": {
+        "marker": {
+          "zh": "12.19",
+          "en": "12.19"
+        },
+        "label": {
+          "zh": "歪歪的椰子树",
+          "en": "The crooked palm"
+        },
+        "detail": {
+          "zh": "12 月 19 日　星期六",
+          "en": "Saturday, 19 December"
+        }
+      }
+    },
+    {
+      "id": "day-4",
+      "navigation": {
+        "marker": {
+          "zh": "12.20",
+          "en": "12.20"
+        },
+        "label": {
+          "zh": "小象和粘粘瀑布",
+          "en": "Elephants and Sticky Waterfall"
+        },
+        "detail": {
+          "zh": "12 月 20 日　星期日",
+          "en": "Sunday, 20 December"
+        }
+      }
+    },
+    {
+      "id": "day-5",
+      "navigation": {
+        "marker": {
+          "zh": "12.21",
+          "en": "12.21"
+        },
+        "label": {
+          "zh": "打包三份打抛饭",
+          "en": "Three to go"
+        },
+        "detail": {
+          "zh": "12 月 21 日　星期一",
+          "en": "Monday, 21 December"
+        }
+      }
+    },
+    {
+      "id": "afterword",
+      "navigation": {
+        "marker": {
+          "zh": "PS",
+          "en": "PS"
+        },
+        "label": {
+          "zh": "尾声与账本",
+          "en": "Postscript and expenses"
+        },
+        "detail": {
+          "zh": "下次还想散个步",
+          "en": "One more walk"
+        }
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "frontispiece",
+      "sectionId": "map",
+      "blocks": [
+        {
+          "id": "frontispiece-cover-1",
+          "type": "cover",
+          "eyebrow": {
+            "zh": "TRAVEL NOTES   /   18° N",
+            "en": "TRAVEL NOTES   /   18° N"
+          },
+          "title": {
+            "zh": "清迈，慢一点也没关系",
+            "en": "Chiang Mai, Take Your Time"
+          },
+          "subtitle": {
+            "zh": "三个人，去北纬 18 度过个冬天",
+            "en": "Three friends wintering at 18° north"
+          },
+          "date": {
+            "zh": "17 — 21 DEC 2026     ·     PVG → CNX",
+            "en": "17 — 21 DEC 2026     ·     PVG → CNX"
+          },
+          "intro": {
+            "zh": "说好睡到自然醒，十一点出门，每天按摩。\n\n结果，唯一睡够了的那天，偏偏没去按摩。",
+            "en": "Sleep in, head out at eleven, get a massage. That was the plan.\n\nThe one day we slept in was the day we skipped the massage."
+          },
+          "backgroundImageId": "sketch-map"
+        }
+      ]
+    },
+    {
+      "id": "before-takeoff",
+      "sectionId": "prologue",
+      "blocks": [
+        {
+          "id": "before-takeoff-prose-1",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "十二月的上海已经有了冬天的样子，我们决定去清迈晒晒太阳。这趟旅行的计划相当朴素。睡到自然醒，十一点以后再出门，每天找个地方按按摩，吃点好吃的，顺便拍几张值得发朋友圈的照片。",
+              "en": "December in Shanghai was beginning to feel like winter. The three of us decided to get some sun in Chiang Mai. We’d sleep until we woke up, go out after eleven, get a massage every day, eat well and come home with a few photos worth posting."
+            }
+          ]
+        },
+        {
+          "id": "before-takeoff-prose-2",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "当然，为了让这趟旅行显得稍微有那么一点追求，我们还安排了两件正事——上一堂兴趣课，参加一次户外活动。至于能不能全部完成，就看每天早上起不起得来了。",
+              "en": "For a little sense of accomplishment, we put two things on the calendar. Take a class. Do something outdoors. It all depended on whether we could get out of bed."
+            }
+          ]
+        },
+        {
+          "id": "before-takeoff-timeline-3",
+          "type": "timeline",
+          "items": [
+            {
+              "id": "prologue-stop-0",
+              "time": {
+                "zh": "12.17",
+                "en": "12.17"
+              },
+              "event": {
+                "zh": "东航 MU205",
+                "en": "China Eastern MU205"
+              },
+              "detail": {
+                "zh": "上海浦东 T1 10:10 → 清迈 14:20",
+                "en": "Shanghai Pudong T1 10:10 → Chiang Mai 14:20"
+              }
+            },
+            {
+              "id": "prologue-stop-1",
+              "time": {
+                "zh": "17–21",
+                "en": "17–21"
+              },
+              "event": {
+                "zh": "Kodchasri Thani Hotel",
+                "en": "Kodchasri Thani Hotel"
+              },
+              "detail": {
+                "zh": "54/3 Rajaphakinai Road, Phra Sing, Chiang Mai 50200",
+                "en": "54/3 Rajaphakinai Road, Phra Sing, Chiang Mai 50200"
+              }
+            },
+            {
+              "id": "prologue-stop-2",
+              "time": {
+                "zh": "12.21",
+                "en": "12.21"
+              },
+              "event": {
+                "zh": "东航 MU206",
+                "en": "China Eastern MU206"
+              },
+              "detail": {
+                "zh": "清迈 15:35 → 上海浦东 T1 20:45",
+                "en": "Chiang Mai 15:35 → Shanghai Pudong T1 20:45"
+              }
+            }
+          ]
+        },
+        {
+          "id": "before-takeoff-prose-4",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "航班均为计划时间，按当地时间记录。清迈比上海慢一小时。",
+              "en": "Both flights are listed at their scheduled local times. Chiang Mai is an hour behind Shanghai."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day-1-start",
+      "sectionId": "day-1",
+      "blocks": [
+        {
+          "id": "day-1-start-header-1",
+          "type": "header",
+          "markerLabel": {
+            "zh": "DAY",
+            "en": "DAY"
+          },
+          "markerValue": {
+            "zh": "01",
+            "en": "01"
+          },
+          "title": {
+            "zh": "一面城墙，两顿晚饭",
+            "en": "One wall, two dinners"
+          },
+          "subtitle": {
+            "zh": "12 月 17 日　星期四",
+            "en": "Thursday, 17 December"
+          }
+        },
+        {
+          "id": "day-1-start-timeline-2",
+          "type": "timeline",
+          "items": [
+            {
+              "id": "day-1-stop-0",
+              "time": {
+                "zh": "14:20",
+                "en": "14:20"
+              },
+              "event": {
+                "zh": "清迈机场",
+                "en": "Chiang Mai airport"
+              },
+              "detail": {
+                "zh": "取行李，打车进古城",
+                "en": "Bags, then a taxi to the Old City"
+              }
+            },
+            {
+              "id": "day-1-stop-1",
+              "time": {
+                "zh": "16:30",
+                "en": "16:30"
+              },
+              "event": {
+                "zh": "塔佩门",
+                "en": "Tha Phae Gate"
+              },
+              "detail": {
+                "zh": "打抛饭 → 散步 → 牛肉面",
+                "en": "Pad kra pao → a walk → beef noodles"
+              }
+            },
+            {
+              "id": "day-1-stop-2",
+              "time": {
+                "zh": "19:30",
+                "en": "19:30"
+              },
+              "event": {
+                "zh": "Let’s Relax",
+                "en": "Let’s Relax"
+              },
+              "detail": {
+                "zh": "按完摩走回酒店",
+                "en": "Walk back to the hotel after our massages"
+              }
+            }
+          ]
+        },
+        {
+          "id": "day-1-start-prose-3",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "下午两点多，东航 MU205 准时降落在清迈国际机场。手机上的时间往回拨了一个小时，旅行才刚刚开始，就凭空多出了一小时的假期，多少有点赚到了的感觉。",
+              "en": "MU205 landed right on time, a little after two. My phone wound itself back an hour. An extra hour of holiday, just like that."
+            }
+          ]
+        },
+        {
+          "id": "day-1-start-prose-4",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "清迈的机场比想象中还要小巧。从下飞机到过完海关、抵达行李转盘，前后不过十来分钟。拿上行李，打了辆车，又是十几分钟，我们便到了古城里的酒店。习惯了上海动辄一个小时的机场通勤，这种便利程度实在让人有些感动。",
+              "en": "It was barely ten minutes from the plane through immigration to the baggage belt. Another short taxi ride and we were in the Old City. When you’re used to spending an hour getting to the airport in Shanghai, that almost brings a tear to your eye."
+            }
+          ]
+        },
+        {
+          "id": "day-1-start-prose-5",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "下午三点多，我们抵达了接下来四晚的住所 Kodchasri Thani Hotel。第一眼看到酒店的时候，心里还稍微嘀咕了一下，怎么门头这么小？没想到走进去之后，里面竟然藏着一大片后花园，整个酒店的陈设也充满了泰式风情。",
+              "en": "We reached Kodchasri Thani Hotel after three. Was that tiny doorway really the entrance? Behind it was a whole garden, and lovely Thai details everywhere. We had four nights here."
+            }
+          ]
+        },
+        {
+          "id": "day-1-start-gallery-6",
+          "type": "gallery",
+          "layout": "three",
+          "images": [
+            {
+              "imageId": "p2"
+            },
+            {
+              "imageId": "p5"
+            },
+            {
+              "imageId": "p7"
+            }
+          ],
+          "caption": {
+            "zh": "小小的门头后面，藏着我们接下来四晚的住处。",
+            "en": "All this tucked behind that little entrance."
+          }
+        },
+        {
+          "id": "day-1-start-prose-7",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "最喜欢的还是空气里的味道。淡淡的肥皂香，混合着一丝泰式按摩店里特有的味道。说不太清楚，可一闻就知道，嗯，到泰国了。整个人也跟着放松下来。",
+              "en": "Best of all was the smell. A faint soapiness mixed with that particular scent of a Thai massage shop. Hard to describe, but one breath and I knew I was in Thailand. My shoulders dropped."
+            }
+          ]
+        },
+        {
+          "id": "day-1-start-gallery-8",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p9"
+            },
+            {
+              "imageId": "p10"
+            }
+          ],
+          "caption": {
+            "zh": "四点半才出门。有人比我们更会休假。",
+            "en": "We went out at half past four. Someone had the holiday routine down already."
+          }
+        },
+        {
+          "id": "day-1-start-prose-9",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "在酒店休息到四点半左右，我们出发去看清迈的地标塔佩门。",
+              "en": "After resting until about 4.30, we set off for Tha Phae Gate."
+            }
+          ]
+        },
+        {
+          "id": "day-1-start-gallery-10",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p13",
+              "shape": "portrait"
+            },
+            {
+              "imageId": "p15",
+              "shape": "portrait"
+            }
+          ],
+          "caption": {
+            "zh": "今天唯一的景点，门里门外各看一眼。",
+            "en": "Our one official sight for the day, from both sides."
+          }
+        },
+        {
+          "id": "day-1-start-note-11",
+          "type": "note",
+          "title": {
+            "zh": "站在塔佩门前，我想的是……",
+            "en": "My first thought at the gate…"
+          },
+          "body": {
+            "zh": "坦白说，多少有那么一点点失望。尽管知道这座城门背后有着悠久的历史，但真正站在它面前，脑海里冒出的第一个念头还是——「啊，就这一面红色的墙呀？」",
+            "en": "I know how much history there is here. Still, I was a little disappointed. “Oh. Just this one red wall?”"
+          }
+        },
+        {
+          "id": "day-1-start-prose-12",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "等同行的小伙伴拍完照片，我们便结束了今天唯一的景点行程，步行前往更让人期待的下一站，Kaprao Nueanuea（Chang Moi）。",
+              "en": "Once my friends had their pictures, sightseeing was done. We walked on to the place I’d really been looking forward to, Kaprao Nueanuea in Chang Moi."
+            }
+          ]
+        },
+        {
+          "id": "day-1-start-gallery-13",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p20"
+            },
+            {
+              "imageId": "p21"
+            }
+          ],
+          "caption": {
+            "zh": "从城门往晚饭走，沿路还忍不住停下来拍。",
+            "en": "A few more stops for photos on the way to dinner."
+          }
+        },
+        {
+          "id": "day-1-start-gallery-14",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p23",
+              "shape": "portrait"
+            },
+            {
+              "imageId": "p24",
+              "shape": "portrait"
+            }
+          ],
+          "caption": {
+            "zh": "三个人五百多泰铢。来清迈的第一顿正餐。",
+            "en": "Just over 500 baht for three. Our first proper meal in Chiang Mai."
+          }
+        },
+        {
+          "id": "day-1-start-prose-15",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "事实证明，今天的打抛饭比塔佩门给我留下的印象要深刻得多。味道浓郁，特别下饭，真的非常非常好吃。三个人吃下来一共才五百多泰铢，清迈的第一顿正餐开了个好头。",
+              "en": "The pad kra pao left a far stronger impression on me than the gate. So full of flavour, so good with rice. Really, really delicious."
+            }
+          ]
+        },
+        {
+          "id": "day-1-start-prose-16",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "吃完饭，我们沿着古城的街道漫无目的地散步。也是在这段散步的时间里，我开始慢慢喜欢上了这座城市。清迈有点像国内的一座小县城。街道不宽，弯弯绕绕的，城市的规模也不大，却意外地干净、舒服。",
+              "en": "Somewhere on our aimless walk after dinner I started falling for Chiang Mai. It reminded me of a small county town back home. Narrow, winding streets, surprisingly clean and easy to be in."
+            }
+          ]
+        },
+        {
+          "id": "day-1-start-gallery-17",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p26"
+            },
+            {
+              "imageId": "p27"
+            }
+          ],
+          "caption": {
+            "zh": "拐过几个弯，街上就静下来了。",
+            "en": "A couple of turns and the street went quiet."
+          }
+        },
+        {
+          "id": "day-1-start-prose-18",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "之前去过曼谷，也去过普吉岛。曼谷是典型的国际化大都市，节奏快，街上永远有川流不息的人群和车流。普吉岛虽然少了大都市的忙碌，却因为聚集了来自世界各地的游客，总有几分度假胜地特有的喧闹。清迈却有些不同。明明前几分钟还走在游客聚集的街道上，拐过几个弯，便不知不觉走进了一片安静的居民区。周围突然静下来，连自己的脚步也跟着慢了下来。哪怕什么都不做，只是这样随便走走，也觉得很舒服。",
+              "en": "Bangkok had its endless traffic and crowds. Even Phuket had that particular bustle of people on holiday. Here, a few turns took us from a busy tourist street into a quiet neighbourhood. My feet slowed down on their own. I could happily have just kept walking."
+            }
+          ]
+        },
+        {
+          "id": "day-1-start-prose-19",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "我们把 Let's Relax 设为今晚的目的地，一路闲逛过去，途中经过了一处小小的商圈。于是，去按摩的路上又多了一站——清迈老字号红烧牛肉面馆（ก๋วยเตี๋ยวเนื้อสีฟ้า）。",
+              "en": "We set our sights on Let’s Relax. On the way through a little shopping area we added a stop at an old beef noodle shop, ก๋วยเตี๋ยวเนื้อสีฟ้า."
+            }
+          ]
+        },
+        {
+          "id": "day-1-start-gallery-20",
+          "type": "gallery",
+          "layout": "one",
+          "images": [
+            {
+              "imageId": "p28"
+            }
+          ],
+          "caption": {
+            "zh": "吃完晚饭，再吃一顿晚饭。",
+            "en": "Dinner, followed by dinner."
+          }
+        },
+        {
+          "id": "day-1-start-prose-21",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "虽然店名里写着红烧牛肉面，我们却吃到了两碗非常清甜的清汤牛肉面。牛肉和配料给得相当大方。刚吃完口味浓郁的打抛饭，再来上一碗热乎乎的清汤面，竟然意外地合适。两碗面一共才 160 泰铢。看来在清迈，唯一需要担心的可能是胃的容量。",
+              "en": "The Chinese name promised braised beef. What came was a lovely, light, almost sweet broth with generous helpings of beef and toppings. Perfect after that punchy basil stir-fry. Just 160 baht for two bowls. My only worry here might be stomach capacity."
+            }
+          ]
+        },
+        {
+          "id": "day-1-start-prose-22",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "晚上七点半左右，终于抵达了今晚真正的目的地 Let's Relax Spa（Tha Pae）。我选了肩颈按摩，小伙伴们选了足底按摩。三十到四十五分钟的项目，折合人民币还不到一百块钱。店里的环境又相当好。突然觉得，出发前定下的「每天做一次按摩」，应该是这几天最容易坚持的一件事了。",
+              "en": "Around 7.30 we finally made it to Let’s Relax Spa, Tha Pae. Shoulders and neck for me, feet for my friends. Thirty to forty-five minutes for under ¥100 each, in such a lovely setting. The daily massage plan was looking very doable."
+            }
+          ]
+        },
+        {
+          "id": "day-1-start-gallery-23",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p29"
+            },
+            {
+              "imageId": "p34"
+            }
+          ],
+          "caption": {
+            "zh": "走回酒店，九点多就躺下了。",
+            "en": "We walked back and were in bed just after nine."
+          }
+        },
+        {
+          "id": "day-1-start-prose-24",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "按摩结束后，我们慢悠悠地走回酒店，晚上九点多就已经躺在了床上。回顾抵达清迈后的第一个下午，我们看了一面城墙，吃了两顿晚饭，漫无目的地逛了几条街，最后还做了一场按摩。才来了半天，似乎就已经掌握了在清迈度假的精髓。",
+              "en": "Back in bed a little after nine, I counted up our afternoon. One wall, two dinners, a few meandering streets and a massage. Half a day and we’d got the hang of holidays here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day-2-start",
+      "sectionId": "day-2",
+      "blocks": [
+        {
+          "id": "day-2-start-header-1",
+          "type": "header",
+          "markerLabel": {
+            "zh": "DAY",
+            "en": "DAY"
+          },
+          "markerValue": {
+            "zh": "02",
+            "en": "02"
+          },
+          "title": {
+            "zh": "头顶一只鸡，学做一顿泰国菜",
+            "en": "A chicken on my hat, lunch in my wok"
+          },
+          "subtitle": {
+            "zh": "12 月 18 日　星期五",
+            "en": "Friday, 18 December"
+          }
+        },
+        {
+          "id": "day-2-start-timeline-2",
+          "type": "timeline",
+          "items": [
+            {
+              "id": "day-2-stop-0",
+              "time": {
+                "zh": "08:30",
+                "en": "08:30"
+              },
+              "event": {
+                "zh": "尚泰购物中心集合",
+                "en": "Meet at Central"
+              },
+              "detail": {
+                "zh": "小巴去市场，再去奶奶厨房",
+                "en": "Minibus to the market and Grandma’s kitchen"
+              }
+            },
+            {
+              "id": "day-2-stop-1",
+              "time": {
+                "zh": "15:00",
+                "en": "15:00"
+              },
+              "event": {
+                "zh": "清迈大学",
+                "en": "Chiang Mai University"
+              },
+              "detail": {
+                "zh": "走去宁曼路吃晚饭",
+                "en": "Walk to Nimman for dinner"
+              }
+            },
+            {
+              "id": "day-2-stop-2",
+              "time": {
+                "zh": "20:00",
+                "en": "20:00"
+              },
+              "event": {
+                "zh": "One Nimman",
+                "en": "One Nimman"
+              },
+              "detail": {
+                "zh": "逛店，九点去按摩",
+                "en": "Shopping, then a massage at nine"
+              }
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-prose-3",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "旅行的第二天，原定每天睡到自然醒、十一点以后再出门的计划，便宣告破产了。为了参加提前预约好的「奶奶厨房」（Grandma's Home Cooking School），早上八点多便起了床，匆匆吃过早餐，八点半就打车前往尚泰购物中心的集合点。随后，我们坐上一辆小巴，开启了今天的泰式烹饪之旅。",
+              "en": "So much for sleeping in. On day two we were up a little after eight, rushing through breakfast and in a taxi by 8.30. We’d booked Grandma’s Home Cooking School. A minibus picked us up at Central."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-gallery-4",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p38"
+            },
+            {
+              "imageId": "p37"
+            }
+          ],
+          "caption": {
+            "zh": "八点的花园，和匆匆吃完的早饭。",
+            "en": "A brief look at the garden over a hurried breakfast."
+          }
+        },
+        {
+          "id": "day-2-start-prose-5",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "第一站，是当地的菜市场。买上一杯咖啡，跟着老师在菜市场里闲逛，认识今天做菜需要用到的各种香料和调味品。喜欢的还可以直接买上一些带回家。九点多，我们重新上车，前往今天真正的目的地。",
+              "en": "First stop, the local market. Coffee in hand, we followed our teacher around the stalls, learning which seasonings we’d need. Anything we liked we could buy to take home. After nine we piled back in."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-gallery-6",
+          "type": "gallery",
+          "layout": "three",
+          "images": [
+            {
+              "imageId": "p42"
+            },
+            {
+              "imageId": "p44"
+            },
+            {
+              "imageId": "p45"
+            }
+          ],
+          "caption": {
+            "zh": "先认调料，顺便给自己买了杯咖啡。",
+            "en": "The first lesson came with a coffee break."
+          }
+        },
+        {
+          "id": "day-2-start-prose-7",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "奶奶厨房是这次旅行截至目前最让我惊喜的体验。原本只是想着来泰国学做几道当地菜，没想到上烹饪课的地方竟然是一座如此漂亮的农场。蓝天、白云、大片的绿色草地，随手一拍都很出片。",
+              "en": "Grandma’s was the surprise of the trip so far. I’d signed up to learn a few dishes and somehow landed on this gorgeous farm. Blue sky, white clouds, great stretches of green. You could point the camera anywhere."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-gallery-8",
+          "type": "gallery",
+          "layout": "three",
+          "images": [
+            {
+              "imageId": "p53"
+            },
+            {
+              "imageId": "p70"
+            },
+            {
+              "imageId": "p71"
+            }
+          ],
+          "caption": {
+            "zh": "还没开火，已经拍了不少照片。",
+            "en": "Plenty of photos before we even lit a stove."
+          }
+        },
+        {
+          "id": "day-2-start-prose-9",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "抵达农场，点好饮料，交完学费，距离正式上课还有一段时间。于是，上午十点多，我们便迫不及待地开始了今天的第一项重要活动——拍照。",
+              "en": "We ordered drinks and paid for class. With time to spare just after ten, we got down to our first serious piece of business. Posing for photos."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-gallery-10",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p47",
+              "shape": "square"
+            },
+            {
+              "imageId": "p57",
+              "shape": "square"
+            }
+          ],
+          "caption": {
+            "zh": "锅铲拿好了，先来一张。",
+            "en": "Utensils ready. One for the camera."
+          }
+        },
+        {
+          "id": "day-2-start-prose-11",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "十点半，迎来了第二项重要活动。顶鸡。是的，字面意义上的顶鸡。大家来到农场的鸡棚，戴上一顶草帽，再把一只活生生的鸡放在头顶上拍照。",
+              "en": "At half past ten came our second big task. Balancing a chicken. Quite literally. At the coop we put on straw hats and up went a live chicken."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-gallery-12",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p61"
+            },
+            {
+              "imageId": "p81"
+            }
+          ],
+          "caption": {
+            "zh": "原来这顶草帽是这么用的。",
+            "en": "So that’s what the hats were for."
+          }
+        },
+        {
+          "id": "day-2-start-prose-13",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "来泰国之前，确实没想到有一天自己会顶着一只鸡，在农场里认真地凹造型。",
+              "en": "Before this trip I’d never imagined myself carefully working out my best angle on a farm with a chicken on my head."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-prose-14",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "拍完照，老师带着大家在农场里认识各种各样的农作物和香料。说来还挺巧，教我们的正是上过《现在就出发》的那位老师。",
+              "en": "Our teacher took us around the crops and herbs. As it turned out, we’d landed the very teacher who’d been on the variety show Now Go!"
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-gallery-15",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p83"
+            },
+            {
+              "imageId": "p85"
+            }
+          ],
+          "caption": {
+            "zh": "凑近了闻一闻，才是这一课的重点。",
+            "en": "The trick was to lean in and smell."
+          }
+        },
+        {
+          "id": "day-2-start-prose-16",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "我真的太喜欢泰国的香料了。很多植物只是凑近闻一闻，就有一种特别清新的香气。尤其是香茅，那种清爽又带着一点柑橘调的味道，似乎在泰国的每一个角落都能闻到。昨天刚到酒店的时候，便觉得空气里有一股令人放松的香气。今天在农场里闻了一圈，似乎对这种属于泰国的味道又多了一点认识。",
+              "en": "I love Thai herbs. Especially that clean citrus note of lemongrass that seems to be everywhere here. After a morning sniffing leaves, I felt a little closer to figuring out that lovely smell at the hotel."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-prose-17",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "十一点半左右，终于进入了今天的正题。奶奶厨房对烹饪新手相当友好。大部分准备工作都已经由老师和工作人员完成，我们只需要跟着步骤操作，便能做出一顿像模像样的泰国菜。第一道菜是经典的冬阴功汤。做好之后，大家便直接坐下来开吃。不得不说，这种做一道吃一道的上课方式，非常符合我的学习习惯。",
+              "en": "We finally started cooking around 11.30. Most of the prep was done for us, so even beginners could follow along. First, tom yum goong. As soon as it was ready we sat down to eat it. One dish, one break to eat. My kind of lesson."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-gallery-18",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p86"
+            },
+            {
+              "imageId": "p90"
+            }
+          ],
+          "caption": {
+            "zh": "冬阴功汤下了肚，才接着做下一道。",
+            "en": "Tom yum first. Then back to the chopping board."
+          }
+        },
+        {
+          "id": "day-2-start-prose-19",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "今天最有视觉效果的一道菜。工作人员显然非常懂得大家来这里的需求，连大火爆炒的环节都安排得明明白白。火焰从锅里蹿起来的瞬间，仿佛自己已经是一位颇有资历的泰国大厨。",
+              "en": "The pad thai was quite the performance. The staff knew exactly what we’d come for and had the big flare-up timed perfectly. For one glorious instant, I was a seasoned Thai chef."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-gallery-20",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p267"
+            },
+            {
+              "imageId": "p93"
+            }
+          ],
+          "caption": {
+            "zh": "这一锅，照片比成品更让我满意。",
+            "en": "I was happier with the photo than with the noodles."
+          }
+        },
+        {
+          "id": "day-2-start-note-21",
+          "type": "note",
+          "title": {
+            "zh": "大厨的课后自评",
+            "en": "The chef’s self-assessment"
+          },
+          "body": {
+            "zh": "至于味道嘛……不知道是不是水加多了，最后炒出来的河粉有些黏黏的。属于照片比成品更让人满意的一道菜。",
+            "en": "Maybe I added too much water. The noodles came out a bit sticky. At least we got the shot."
+          }
+        },
+        {
+          "id": "day-2-start-prose-22",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "我选择了绿咖喱，同行的小伙伴选择了红咖喱。可惜鸡肉似乎煮得稍微久了一点，口感有些柴。看来距离真正成为一名合格的泰国大厨，还有一定的进步空间。",
+              "en": "I chose green curry and my friends went for red. I think I left the chicken in a bit too long. Quite dry. Still some way to go before I qualify as a chef."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-gallery-23",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p95"
+            },
+            {
+              "imageId": "p97"
+            }
+          ],
+          "caption": {
+            "zh": "一点多，三道菜做完，午饭也解决了。",
+            "en": "By one we’d made three dishes and taken care of lunch."
+          }
+        },
+        {
+          "id": "day-2-start-prose-24",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "三道菜全部做完，已经是下午一点多了，顺便连午饭也解决了。虽然对自己的厨艺还有一些保留意见，但对于奶奶厨房的整个体验，我愿意给出非常高的评价。漂亮的农场、有趣的老师，还有一顿亲手做出来的午餐。即便回国之后大概率不会真的在家里复刻这些菜，也完全值得来一次。",
+              "en": "It was past one. I had reservations about my cooking and none about the class. A beautiful farm, a funny teacher and lunch made with our own hands. Absolutely worth it even if I never make any of this again in Shanghai."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-prose-25",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "下午一点多，坐车回到酒店，稍作休息。三点左右，我们再次出发，打车前往清迈大学。今天下午的安排相当简单。在校园里溜达，拍照，换个地方继续溜达，再继续拍照。",
+              "en": "After a short rest back at the hotel we took a taxi to Chiang Mai University around three. Walk a bit, take a picture. Move a little further along. Repeat."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-gallery-26",
+          "type": "gallery",
+          "layout": "three",
+          "images": [
+            {
+              "imageId": "p105"
+            },
+            {
+              "imageId": "p107"
+            },
+            {
+              "imageId": "p113"
+            }
+          ],
+          "caption": {
+            "zh": "在校园里当了两个多小时的大学生。",
+            "en": "Back at university for a couple of hours."
+          }
+        },
+        {
+          "id": "day-2-start-gallery-27",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p119"
+            },
+            {
+              "imageId": "p128"
+            }
+          ],
+          "caption": {
+            "zh": "同一片树荫下，站一会儿，再坐一会儿。",
+            "en": "Standing, then sitting, under that big canopy."
+          }
+        },
+        {
+          "id": "day-2-start-prose-28",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "就这样不知不觉消磨了两个多小时，等到想起来该考虑晚饭的时候，已经是下午五点多了。选好了一家看起来不错的餐厅，打开地图一看，距离两点几公里。恰逢晚高峰，路上堵得厉害。昨天还觉得这是一座慢悠悠的小城，今天才发现，原来清迈也是有晚高峰的。索性决定走过去。",
+              "en": "By the time we thought about dinner it was past five. Our pick was just over two kilometres away. Turns out sleepy Chiang Mai has a rush hour too. Traffic was awful. We’d walk."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-gallery-29",
+          "type": "gallery",
+          "layout": "three",
+          "images": [
+            {
+              "imageId": "p132"
+            },
+            {
+              "imageId": "p140"
+            },
+            {
+              "imageId": "p143"
+            }
+          ],
+          "caption": {
+            "zh": "从校园走到宁曼路，抬头看飞机，低头看小店。",
+            "en": "From campus to Nimman, watching the planes and window-shopping."
+          }
+        },
+        {
+          "id": "day-2-start-prose-30",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "这一路倒是走出了不少意外的乐趣。途中经过宁曼路，街边一家接一家的小店不断吸引着我们的注意力。走几步，进去逛逛，再走几步，又发现一家值得进去看看的店。原本只是为了避开堵车而选择的步行，最后硬生生变成了一场 City Walk。下午五点多出发，等我们真正抵达餐厅的时候，已经快晚上七点了。好在晚餐的味道也相当不错，没有辜负这段漫长的两公里。",
+              "en": "One little shop on Nimman caught our eye, then another. A shortcut around the traffic turned into a proper city walk. We’d set off after five and got to the restaurant close to seven. Luckily dinner lived up to those two very long kilometres."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-gallery-31",
+          "type": "gallery",
+          "layout": "four",
+          "images": [
+            {
+              "imageId": "p144"
+            },
+            {
+              "imageId": "p145"
+            },
+            {
+              "imageId": "p147"
+            },
+            {
+              "imageId": "p148"
+            }
+          ],
+          "caption": {
+            "zh": "走了将近两小时才吃上。三个人共 1,074 泰铢。",
+            "en": "Almost two hours on foot to get here. Dinner was 1,074 baht for three."
+          }
+        },
+        {
+          "id": "day-2-start-prose-32",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "吃完晚饭，意犹未尽的我们又来到了 One Nimman，继续今晚的闲逛。晚上八点十二分，先在 SOAP FOR SOUL 买了一罐大号蔬菜身体磨砂膏（Vegetables Scrub L），290 泰铢。二十二分钟后，又在 JOURNAL 买了一支 55 克的 The Promise 护手霜，590 泰铢，还收获了两份 The Legacy 防晒身体油小样。",
+              "en": "Still keen to wander, we headed to One Nimman. At 8.12 I bought a big tub of Vegetables Scrub L at SOAP FOR SOUL for 290 baht. Twenty-two minutes later, 590 baht at JOURNAL got me a 55 g tube of The Promise hand cream and two samples of The Legacy sunscreen body oil."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-gallery-33",
+          "type": "gallery",
+          "layout": "three",
+          "images": [
+            {
+              "imageId": "p149"
+            },
+            {
+              "imageId": "p196"
+            },
+            {
+              "imageId": "p197"
+            }
+          ],
+          "caption": {
+            "zh": "想把清迈的味道也打包带回上海。",
+            "en": "Trying to pack the smell of Chiang Mai for Shanghai."
+          }
+        },
+        {
+          "id": "day-2-start-prose-34",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "在泰国待了两天，发现自己对这里各种香香的东西实在没什么抵抗力。从酒店里的香气，到农场里的香茅，再到商店里的身体护理产品，恨不得把这座城市的味道也一起打包带回上海。要是以后回到上海，某天涂起这支护手霜，不知道会不会突然想起十二月的清迈。",
+              "en": "First the hotel, then the lemongrass, now the toiletries. I seem to have no resistance to lovely smells here. I wonder if one day in Shanghai I’ll put on this hand cream and suddenly be back in December in Chiang Mai."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-prose-35",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "晚上九点，结束了一整天的活动，我们再次走进了 Let's Relax。昨天只是浅尝辄止地按摩了三四十分钟，今天直接升级为两个小时的正宗泰式按摩，花费 1,300 泰铢。从早上逛菜市场、农场顶鸡、下厨做饭，到下午逛大学、徒步宁曼路，今天的身体确实值得好好犒劳一下。按摩结束，已经是晚上十一点左右了。",
+              "en": "At nine we went back to Let’s Relax. We’d graduated from yesterday’s half hour to two full hours of Thai massage for 1,300 baht. After the market, the chicken, the cooking and all that walking, we’d earned it. We finished around eleven."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-prose-36",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "出发前制定的旅行计划里，睡到自然醒这件事暂时没能实现。但每天按摩这件事，我们倒是执行得相当严格。",
+              "en": "Sleeping in was proving tricky. The massages, though, we were taking very seriously."
+            }
+          ]
+        },
+        {
+          "id": "day-2-start-expense-37",
+          "type": "expense",
+          "title": {
+            "zh": "周五的账单",
+            "en": "Friday’s bill"
+          },
+          "rows": [
+            {
+              "id": "day-2-bill-36-row-0",
+              "label": {
+                "zh": "奶奶厨房",
+                "en": "Grandma’s"
+              },
+              "amount": {
+                "zh": "≈ ฿1,000",
+                "en": "≈ ฿1,000"
+              },
+              "detail": {
+                "zh": "含午餐",
+                "en": "Lunch included"
+              },
+              "total": false
+            },
+            {
+              "id": "day-2-bill-36-row-1",
+              "label": {
+                "zh": "咖啡和晚饭",
+                "en": "Coffee and dinner"
+              },
+              "amount": {
+                "zh": "≈ ฿59 + 358",
+                "en": "≈ ฿59 + 358"
+              },
+              "detail": {
+                "zh": "晚饭三人平分",
+                "en": "Dinner split three ways"
+              },
+              "total": false
+            },
+            {
+              "id": "day-2-bill-36-row-2",
+              "label": {
+                "zh": "One Nimman",
+                "en": "One Nimman"
+              },
+              "amount": {
+                "zh": "฿880",
+                "en": "฿880"
+              },
+              "detail": {
+                "zh": "磨砂膏附小袋，护手霜（ALU）附两份 2 ml 防晒油小样 SPF50+ PA++++",
+                "en": "Scrub with a small bag, hand cream (ALU) with two 2 ml SPF50+ PA++++ body oil samples"
+              },
+              "total": false
+            },
+            {
+              "id": "day-2-bill-36-row-3",
+              "label": {
+                "zh": "泰式按摩",
+                "en": "Thai massage"
+              },
+              "amount": {
+                "zh": "฿1,300",
+                "en": "฿1,300"
+              },
+              "detail": {
+                "zh": "两小时",
+                "en": "Two hours"
+              },
+              "total": false
+            },
+            {
+              "id": "day-2-bill-36-row-4",
+              "label": {
+                "zh": "车费",
+                "en": "Taxis"
+              },
+              "amount": {
+                "zh": "≈ ฿66.67",
+                "en": "≈ ฿66.67"
+              },
+              "detail": {
+                "zh": "约 200 泰铢平分",
+                "en": "About 200 baht split three ways"
+              },
+              "total": false
+            },
+            {
+              "id": "day-2-bill-36-row-5",
+              "label": {
+                "zh": "个人合计",
+                "en": "My share"
+              },
+              "amount": {
+                "zh": "≈ ฿3,664",
+                "en": "≈ ฿3,664"
+              },
+              "detail": {
+                "zh": "约 733 元",
+                "en": "About 733 yuan"
+              },
+              "total": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day-3-start",
+      "sectionId": "day-3",
+      "blocks": [
+        {
+          "id": "day-3-start-header-1",
+          "type": "header",
+          "markerLabel": {
+            "zh": "DAY",
+            "en": "DAY"
+          },
+          "markerValue": {
+            "zh": "03",
+            "en": "03"
+          },
+          "title": {
+            "zh": "睡到自然醒，再去看一棵长歪了的椰子树",
+            "en": "A lie-in and a very crooked palm"
+          },
+          "subtitle": {
+            "zh": "12 月 19 日　星期六",
+            "en": "Saturday, 19 December"
+          }
+        },
+        {
+          "id": "day-3-start-timeline-2",
+          "type": "timeline",
+          "items": [
+            {
+              "id": "day-3-stop-0",
+              "time": {
+                "zh": "11:00",
+                "en": "11:00"
+              },
+              "event": {
+                "zh": "契迪龙寺",
+                "en": "Wat Chedi Luang"
+              },
+              "detail": {
+                "zh": "午饭后回酒店歇脚",
+                "en": "Back to the hotel after lunch"
+              }
+            },
+            {
+              "id": "day-3-stop-1",
+              "time": {
+                "zh": "14:00",
+                "en": "14:00"
+              },
+              "event": {
+                "zh": "古树公园",
+                "en": "Ancient tree garden"
+              },
+              "detail": {
+                "zh": "两杯咖啡，看了一下午树",
+                "en": "Two coffees and an afternoon of trees"
+              }
+            },
+            {
+              "id": "day-3-stop-2",
+              "time": {
+                "zh": "17:00",
+                "en": "17:00"
+              },
+              "event": {
+                "zh": "宁曼路",
+                "en": "Nimman"
+              },
+              "detail": {
+                "zh": "买蛋糕、吃饭，逛 MAYA",
+                "en": "Cake, dinner and MAYA"
+              }
+            }
+          ]
+        },
+        {
+          "id": "day-3-start-prose-3",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "早上十点多才醒，起来洗了个澡，十一点整，和小伙伴们集合出门。来清迈的第三天，终于把出发前定下的作息执行得分毫不差。至于每天一次的按摩，今天倒是暂时停了一天。上午只安排了一座契迪龙寺。三个人在寺里逛逛拍拍，等想起来看时间，居然已经十二点半了。",
+              "en": "I woke after ten, showered and met the others at eleven on the dot. On day three we’d finally nailed the schedule. Naturally we skipped the massage. Our only morning stop was Wat Chedi Luang. Somehow it was half past twelve by the time we’d finished wandering around taking pictures."
+            }
+          ]
+        },
+        {
+          "id": "day-3-start-gallery-4",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p151",
+              "shape": "portrait"
+            },
+            {
+              "imageId": "p153",
+              "shape": "portrait"
+            }
+          ],
+          "caption": {
+            "zh": "上午只安排了一座寺。",
+            "en": "We’d left the whole morning for one temple."
+          }
+        },
+        {
+          "id": "day-3-start-gallery-5",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p155"
+            },
+            {
+              "imageId": "p158"
+            }
+          ],
+          "caption": {
+            "zh": "往树荫里退几步，再看一眼古塔。",
+            "en": "A few steps into the shade for one more look at the chedi."
+          }
+        },
+        {
+          "id": "day-3-start-prose-6",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "午饭又吃了打抛饭。来清迈才三天，已经第二次专门夸一盘打抛饭了。这一盘大概 135 泰铢，还是好吃得很。吃完一点多，回酒店歇了歇，两点钟再出门，去古树公园看树。",
+              "en": "Pad kra pao again. Three days here and already I’ve singled it out for praise twice. About 135 baht and every bit as delicious. We rested at the hotel after one and headed back out at two to see some trees."
+            }
+          ]
+        },
+        {
+          "id": "day-3-start-gallery-7",
+          "type": "gallery",
+          "layout": "one",
+          "images": [
+            {
+              "imageId": "p160"
+            }
+          ],
+          "caption": {
+            "zh": "这已经是第二盘了。",
+            "en": "Round two."
+          }
+        },
+        {
+          "id": "day-3-start-prose-8",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "公园门票每人 250 泰铢。我们点了两杯咖啡，折扣算下来一共才一百泰铢左右。接下来有一整个下午，可以端着咖啡慢慢逛。",
+              "en": "Admission to the garden was 250 baht each. With the discount our two coffees came to about 100 baht total. Now we had all afternoon to nurse them."
+            }
+          ]
+        },
+        {
+          "id": "day-3-start-gallery-9",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p161"
+            },
+            {
+              "imageId": "p163"
+            }
+          ],
+          "caption": {
+            "zh": "三张票，两杯咖啡。",
+            "en": "Three tickets, two coffees."
+          }
+        },
+        {
+          "id": "day-3-start-prose-10",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "原来，看树也能看得这么起劲。有的树干上鼓起大大小小的瘤子，有的树干上居然还挂着一丛丛叶子。走着走着就忍不住凑近了看，想弄明白这些叶子到底是谁家的。",
+              "en": "Who knew looking at trees could be so absorbing? Knobbly trunks, other trunks with bunches of leaves growing out of them. We kept leaning in to work out whose leaves they were."
+            }
+          ]
+        },
+        {
+          "id": "day-3-start-gallery-11",
+          "type": "gallery",
+          "layout": "three",
+          "images": [
+            {
+              "imageId": "p164"
+            },
+            {
+              "imageId": "p169"
+            },
+            {
+              "imageId": "p171"
+            }
+          ],
+          "caption": {
+            "zh": "走一段，凑近树干看一会儿。",
+            "en": "We hardly got anywhere before another trunk called for closer inspection."
+          }
+        },
+        {
+          "id": "day-3-start-prose-12",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "印象最深的，还是那棵歪歪扭扭的椰子树。平时看椰子树，目光总是顺着树干一下就到了树顶。这一棵，光是顺着它的树干往上看，眼神都得跟着拐好几个弯。",
+              "en": "The crooked coconut palm stayed with me. Usually your eyes run straight up a palm to the crown. With this one my gaze had to take several turns on the way up."
+            }
+          ]
+        },
+        {
+          "id": "day-3-start-gallery-13",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p173"
+            },
+            {
+              "imageId": "p174"
+            }
+          ],
+          "caption": {
+            "zh": "眼神都得跟着拐弯。",
+            "en": "Even my eyes had to bend."
+          }
+        },
+        {
+          "id": "day-3-start-gallery-14",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p180"
+            },
+            {
+              "imageId": "p182"
+            }
+          ],
+          "caption": {
+            "zh": "再沿着水声走一段，就快五点了。",
+            "en": "One more stretch along the water and it was nearly five."
+          }
+        },
+        {
+          "id": "day-3-start-prose-15",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "就这么一路看，一路拍，等我们晃晃悠悠出了公园，竟然已经快五点了。从古树公园出来，我们直接打车去了宁曼路。今天来这儿有件正事，给同行的小伙伴买个生日蛋糕。",
+              "en": "It was almost five when we came out. Straight into a taxi to Nimman. We had an important errand, a birthday cake for one of my friends."
+            }
+          ]
+        },
+        {
+          "id": "day-3-start-prose-16",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "晚饭选了宁曼餐厅。三个人吃下来大约 1,200 泰铢，比前两天的晚饭都贵了些。不过，吃完之后我对这家店的评价，用四个字就能概括。好吃好吃！",
+              "en": "Dinner at Nimman Restaurant was about 1,200 baht for three. The most expensive dinner so far. My entire review? So, so good!"
+            }
+          ]
+        },
+        {
+          "id": "day-3-start-gallery-17",
+          "type": "gallery",
+          "layout": "four",
+          "images": [
+            {
+              "imageId": "p183"
+            },
+            {
+              "imageId": "p185"
+            },
+            {
+              "imageId": "p186"
+            },
+            {
+              "imageId": "p188"
+            }
+          ],
+          "caption": {
+            "zh": "先买蛋糕，再吃晚饭。",
+            "en": "Cake shopping first, dinner second."
+          }
+        },
+        {
+          "id": "day-3-start-prose-18",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "从餐厅出来已经七点半多，快八点了。我们又去附近的 MAYA 商场逛了逛。今晚最得意的一笔，是一条 Lee 的牛仔裤。看到折扣牌上写着「70% OFF」，换算过来就是打三折。最后只花了 837 泰铢。这个价格，实在是太划算了！",
+              "en": "It was getting on for eight when we left for MAYA. My triumph of the evening was a pair of Lee jeans. The sign said 70% OFF. Just 837 baht! What a steal."
+            }
+          ]
+        },
+        {
+          "id": "day-3-start-gallery-19",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p189"
+            },
+            {
+              "imageId": "p191"
+            }
+          ],
+          "caption": {
+            "zh": "今晚在 MAYA，先得意了一回。",
+            "en": "At MAYA, the bargain came first."
+          }
+        },
+        {
+          "id": "day-3-start-prose-20",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "明天要去粘粘瀑布，我又给小土买了双 Crocs 拖鞋。买给他穿的，明天我先借用一下。",
+              "en": "I also got Xiaotu a pair of Crocs. They’re for him, but I’d be borrowing them for Sticky Waterfall tomorrow."
+            }
+          ]
+        },
+        {
+          "id": "day-3-start-note-21",
+          "type": "note",
+          "title": {
+            "zh": "这双拖鞋能换几条牛仔裤？",
+            "en": "How many pairs of jeans for one pair of Crocs?"
+          },
+          "body": {
+            "zh": "这双拖鞋就有点小贵了，大概 2,950 泰铢。回来一算，一双拖鞋的钱，够我买三条刚才的牛仔裤，还能再吃两顿今天的打抛饭。",
+            "en": "At about 2,950 baht, the Crocs cost enough to buy three pairs of those jeans and still leave room for two more plates of today’s pad kra pao."
+          }
+        },
+        {
+          "id": "day-3-start-prose-22",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "回到酒店已经快十一点了。明早既要换房间，又要早起去粘粘瀑布，简单收拾了一下就上床睡觉。看来，睡到自然醒这件事，得趁今天好好享受。明天又归闹钟管了。",
+              "en": "Back at the hotel close to eleven we did a quick pack and got into bed. A room change and an early start tomorrow. Glad I made the most of that lie-in. The alarm was back in charge."
+            }
+          ]
+        },
+        {
+          "id": "day-3-start-expense-23",
+          "type": "expense",
+          "title": {
+            "zh": "周六，已记下的部分",
+            "en": "Saturday, as far as I know"
+          },
+          "rows": [
+            {
+              "id": "day-3-bill-22-row-0",
+              "label": {
+                "zh": "门票",
+                "en": "Garden"
+              },
+              "amount": {
+                "zh": "฿250",
+                "en": "฿250"
+              },
+              "detail": {
+                "zh": "古树公园",
+                "en": "One admission"
+              },
+              "total": false
+            },
+            {
+              "id": "day-3-bill-22-row-1",
+              "label": {
+                "zh": "午饭和咖啡",
+                "en": "Lunch and coffee"
+              },
+              "amount": {
+                "zh": "≈ ฿185–195",
+                "en": "≈ ฿185–195"
+              },
+              "detail": {
+                "zh": "打抛饭 135，咖啡分到 50–60",
+                "en": "135 for lunch, 50–60 for my coffee"
+              },
+              "total": false
+            },
+            {
+              "id": "day-3-bill-22-row-2",
+              "label": {
+                "zh": "宁曼餐厅",
+                "en": "Nimman Restaurant"
+              },
+              "amount": {
+                "zh": "≈ ฿400",
+                "en": "≈ ฿400"
+              },
+              "detail": {
+                "zh": "三人共约 1,200",
+                "en": "About 1,200 for three"
+              },
+              "total": false
+            },
+            {
+              "id": "day-3-bill-22-row-3",
+              "label": {
+                "zh": "Lee",
+                "en": "Lee"
+              },
+              "amount": {
+                "zh": "฿837",
+                "en": "฿837"
+              },
+              "detail": {
+                "zh": "深靛蓝，32 码",
+                "en": "Dark Indigo, size 32"
+              },
+              "total": false
+            },
+            {
+              "id": "day-3-bill-22-row-4",
+              "label": {
+                "zh": "Crocs",
+                "en": "Crocs"
+              },
+              "amount": {
+                "zh": "≈ ฿2,950",
+                "en": "≈ ฿2,950"
+              },
+              "detail": {
+                "zh": "给小土的",
+                "en": "For Xiaotu"
+              },
+              "total": false
+            },
+            {
+              "id": "day-3-bill-22-row-5",
+              "label": {
+                "zh": "个人小计",
+                "en": "My subtotal"
+              },
+              "amount": {
+                "zh": "≈ ฿4,622–4,632",
+                "en": "≈ ฿4,622–4,632"
+              },
+              "detail": {
+                "zh": "约 924–926 元，蛋糕和打车待补",
+                "en": "About 924–926 yuan, cake and taxis missing"
+              },
+              "total": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day-4-start",
+      "sectionId": "day-4",
+      "blocks": [
+        {
+          "id": "day-4-start-header-1",
+          "type": "header",
+          "markerLabel": {
+            "zh": "DAY",
+            "en": "DAY"
+          },
+          "markerValue": {
+            "zh": "04",
+            "en": "04"
+          },
+          "title": {
+            "zh": "给一只大得离谱的「小猫」搓背",
+            "en": "A back scrub for one enormous kitten"
+          },
+          "subtitle": {
+            "zh": "12 月 20 日　星期日",
+            "en": "Sunday, 20 December"
+          }
+        },
+        {
+          "id": "day-4-start-timeline-2",
+          "type": "timeline",
+          "items": [
+            {
+              "id": "day-4-stop-0",
+              "time": {
+                "zh": "09:00",
+                "en": "09:00"
+              },
+              "event": {
+                "zh": "包车出发",
+                "en": "Private car"
+              },
+              "detail": {
+                "zh": "竹筏 → New Elephant Home",
+                "en": "Rafting → New Elephant Home"
+              }
+            },
+            {
+              "id": "day-4-stop-1",
+              "time": {
+                "zh": "14:15",
+                "en": "14:15"
+              },
+              "event": {
+                "zh": "粘粘瀑布",
+                "en": "Sticky Waterfall"
+              },
+              "detail": {
+                "zh": "栈道下，瀑布上",
+                "en": "Down the walkway, up the falls"
+              }
+            },
+            {
+              "id": "day-4-stop-2",
+              "time": {
+                "zh": "17:45",
+                "en": "17:45"
+              },
+              "event": {
+                "zh": "周日夜市",
+                "en": "Sunday market"
+              },
+              "detail": {
+                "zh": "按脚，顺路去便利店",
+                "en": "Foot massage and a convenience store stop"
+              }
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-prose-3",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "出发前给这趟旅行安排了两件正事。前天在奶奶厨房上完了兴趣课，今天轮到户外活动了。我们在 Klook 上订了包车一日游，每人 230 多元人民币，一天玩三个地方。早上八点二十才开始忙活，换了房间，吃了早餐，九点钟还从从容容地坐上了来接我们的商务车。车子坐着很舒服，开了大约一小时十五分钟，到了 New Elephant Home 附近。",
+              "en": "We’d checked off the cooking class. Time for our other serious undertaking. We’d booked a private car through Klook, a little over ¥230 each for three activities. We only got moving at 8.20, changed rooms, ate breakfast and still made our nine o’clock pickup without rushing. A very comfortable hour and a quarter later we were near New Elephant Home."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-prose-4",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "本以为下了车就能见到大象，结果先上了竹筏。",
+              "en": "I thought we’d step out of the van and meet the elephants. First we got on a bamboo raft."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-gallery-5",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p198",
+              "shape": "portrait"
+            },
+            {
+              "imageId": "p202",
+              "shape": "portrait"
+            }
+          ],
+          "caption": {
+            "zh": "上午的第一趟竹筏。",
+            "en": "The first bamboo raft of the morning."
+          }
+        },
+        {
+          "id": "day-4-start-prose-6",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "说实话，这段漂流我觉得有点热，也有点无聊。倒是每次漂进树荫里，眼前的河景就变得特别漂亮，让人巴不得竹筏在这儿多停一会儿。",
+              "en": "Honestly, it was hot and a little boring. But whenever we drifted into shade the river was so pretty I wanted the raft to linger."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-gallery-7",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p204"
+            },
+            {
+              "imageId": "p207"
+            }
+          ],
+          "caption": {
+            "zh": "漂到树荫底下，才舍不得走。",
+            "en": "I could have stayed in the shade."
+          }
+        },
+        {
+          "id": "day-4-start-prose-8",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "漂流结束，又坐了五分钟车，终于到了 New Elephant Home 大象保护营。我们先把甘蔗切成一小段一小段的，和芭蕉一起拿去喂大象，边喂边拍照。拍完照，每人又领了一个小包，装上甘蔗和香蕉，再坐一次竹筏。这一回是去河对岸找大象玩。",
+              "en": "Another five minutes in the car and we finally arrived at New Elephant Home. We chopped sugar cane into little lengths and fed the elephants cane and bananas while we took pictures. Then we each filled a shoulder bag with more and boarded a second raft to meet them across the river."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-gallery-9",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p279"
+            },
+            {
+              "imageId": "p282"
+            }
+          ],
+          "caption": {
+            "zh": "认真切好，端过去。",
+            "en": "Carefully chopped and personally delivered."
+          }
+        },
+        {
+          "id": "day-4-start-gallery-10",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p209"
+            },
+            {
+              "imageId": "p287"
+            }
+          ],
+          "caption": {
+            "zh": "刚刚合完影，鼻子又伸过来了。",
+            "en": "Another trunk reaching in for the picture."
+          }
+        },
+        {
+          "id": "day-4-start-prose-11",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "最让我佩服的是一头十几岁的小象。它的鼻子上，明明同时卷着芭蕉和甘蔗。",
+              "en": "The one who really impressed me was a teenager. Its trunk was wrapped around a banana and a piece of sugar cane at the same time."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-note-12",
+          "type": "note",
+          "title": {
+            "zh": "猜猜小象退回了哪一样？",
+            "en": "Which snack did the elephant send back?"
+          },
+          "body": {
+            "zh": "鼻子一动，甘蔗就被它丢了出去。再仔细一看，芭蕉还好端端地留在鼻子上。我光顾着惊叹它的鼻子怎么能这么灵活，回头一想，刚才我们还特地把甘蔗切得那么仔细呢。",
+            "en": "One flick and out went the cane. The banana stayed right where it was. I was marvelling at that dexterity when I remembered how carefully we’d chopped every piece."
+          }
+        },
+        {
+          "id": "day-4-start-prose-13",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "一边喂，导游一边给我们讲大象的事。听他说，大象也能活到七十多岁，从青年到中年再到老年，跟人的一生有不少相似之处，连体温也和人挺接近。营地里大多是亚洲象，导游还讲了怎么从个头和脚趾细节分辨亚洲象和非洲象。",
+              "en": "Our guide said elephants could live into their seventies, with stages of life much like ours and a body temperature close to ours too. Most here were Asian elephants. He pointed out differences in size and toes between Asian and African elephants."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-gallery-14",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p211"
+            },
+            {
+              "imageId": "p216"
+            }
+          ],
+          "caption": {
+            "zh": "听导游讲大象，开始留意它们的脚趾。",
+            "en": "The guide had me looking at their toes."
+          }
+        },
+        {
+          "id": "day-4-start-prose-15",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "看我们和大象玩得开心，导游也提醒我们留意它们的脾气。他讲到大象发情时可能会变得暴躁，也特意提到了用鼻子拍打地面的动作，叮嘱我们遇上这种情况就赶紧离远些。至于看着这么大块头的大象到底能跑多快，我记住了一句话的大意——可别觉得自己跑得赢它，就去逗它。",
+              "en": "He told us to watch their moods, especially during musth, and to back right off if one slapped its trunk on the ground. My takeaway about their speed was simple. Don’t tease an elephant thinking you can outrun it."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-prose-16",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "到了河边，饲养员把大象带过来洗澡。刚听完导游讲大象跑起来有多快，转眼就看见这么个庞然大物往水里一趴，乖得像只小猫。",
+              "en": "We’d barely finished hearing about their speed when a keeper brought one down to bathe. This enormous creature flopped down in the river as meek as a kitten."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-gallery-17",
+          "type": "gallery",
+          "layout": "one",
+          "images": [
+            {
+              "imageId": "p218"
+            }
+          ],
+          "caption": {
+            "zh": "就是这只大得离谱的「小猫」。",
+            "en": "One ridiculously big kitten."
+          }
+        },
+        {
+          "id": "day-4-start-prose-18",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "它背上还糊着不少泥巴。听说这些泥是它自己抹上去防晒、驱虫的。于是，大象负责趴着，我们负责伸手帮它一点点搓背。",
+              "en": "Apparently the elephant had put the mud on its own back to keep off the sun and insects. So it lay there, and we got to work scrubbing."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-gallery-19",
+          "type": "gallery",
+          "layout": "one",
+          "images": [
+            {
+              "imageId": "p269"
+            }
+          ],
+          "caption": {
+            "zh": "它负责趴着，我负责搓背。",
+            "en": "You lie there. I’ll scrub."
+          }
+        },
+        {
+          "id": "day-4-start-gallery-20",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p221"
+            },
+            {
+              "imageId": "p300"
+            }
+          ],
+          "caption": {
+            "zh": "出发前只想过喂大象、跟它合影。",
+            "en": "I’d only imagined feeding an elephant and posing for a picture."
+          }
+        },
+        {
+          "id": "day-4-start-prose-21",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "来之前只想到可以喂大象、和大象合影。真没想到，给大象搓澡居然会这么快乐。",
+              "en": "I’d never have guessed that giving an elephant a bath would make me this happy."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-prose-22",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "下午一点四十分左右，我们和大象告别。又坐了大约四十分钟车，两点一刻左右到了粘粘瀑布。公园里满眼都是绿。我们沿着栈道一路往下走，边走边看这段目测有几百米长的瀑布。等到了下面，才轮到今天最好玩的部分——顺着刚才一路看下来的瀑布，再从水里爬回去。",
+              "en": "We said goodbye around 1.40. After roughly forty minutes in the car we reached Sticky Waterfall around 2.15. Green everywhere. We followed the walkway downhill beside what looked like hundreds of metres of falling water. The fun part was climbing back up through it."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-gallery-23",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p227"
+            },
+            {
+              "imageId": "p229"
+            }
+          ],
+          "caption": {
+            "zh": "从栈道往下看，待会儿要从水里上来。",
+            "en": "Looking down from the walkway at our route back up."
+          }
+        },
+        {
+          "id": "day-4-start-prose-24",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "平时看到水从石头上流过去，第一反应总是「这得多滑呀」。可脚踩上去，居然稳稳当当的。水迎面往下淌，我们踩着一级一级天然形成的石阶往上走，边爬边玩水。走上一段，还是忍不住想，怎么会有这么巧的事，大自然连上楼的台阶都给留好了？",
+              "en": "Water running over rock. Surely my feet would go straight out from under me? They held firm. We splashed our way up against the current, one ledge after another. How had nature thought to put in stairs?"
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-gallery-25",
+          "type": "gallery",
+          "layout": "three",
+          "images": [
+            {
+              "imageId": "p278"
+            },
+            {
+              "imageId": "p297"
+            },
+            {
+              "imageId": "p235"
+            }
+          ],
+          "caption": {
+            "zh": "下山走栈道，上山走瀑布。",
+            "en": "Down on the walkway, up in the waterfall."
+          }
+        },
+        {
+          "id": "day-4-start-prose-26",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "快到顶的最后一小段，脚底总算有了点滑溜溜的感觉，得抓紧绳子才好往上走。除此之外，我爬得还挺轻松。三点半左右玩完，三点四十五分坐上回程的车。一路开了将近一个半小时，五点十分回到酒店。今天刚给大象洗过澡，又在瀑布里泡了半天，回到房间，第一件事还是给自己好好洗个澡。",
+              "en": "Only the very last stretch felt slippery enough to need the rope. We finished around 3.30, left at 3.45 and reached the hotel at 5.10. I’d washed an elephant and spent half the afternoon in water. The first thing I did was take a shower."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-gallery-27",
+          "type": "gallery",
+          "layout": "three",
+          "images": [
+            {
+              "imageId": "p236"
+            },
+            {
+              "imageId": "p239"
+            },
+            {
+              "imageId": "p243"
+            }
+          ],
+          "caption": {
+            "zh": "从林子里出来，回到早上刚换的房间。",
+            "en": "Out of the forest and back to the room we’d switched to that morning."
+          }
+        },
+        {
+          "id": "day-4-start-prose-28",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "五点四十五分，我们又出门了。今晚是周日，当然要把肚子留给清迈有名的周日夜市。刚逛到一片集中了不少吃食的美食区时，我们还没怎么吃。想着夜市这么长，沿街两边肯定到处都是小吃，何必一上来就把自己喂饱呢？走着走着，才发现刚才路过的那一片，恰恰就是我们一路在找的吃饭的地方。",
+              "en": "At 5.45 we set off for the Sunday night market, hungry on purpose. At the first cluster of food stalls we held back. Surely there’d be snacks all the way down the street? It slowly dawned on us that the food section we were looking for was the one we’d walked past."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-gallery-29",
+          "type": "gallery",
+          "layout": "one",
+          "images": [
+            {
+              "imageId": "p244"
+            }
+          ],
+          "caption": {
+            "zh": "逛夜市，先遇到一只猫。",
+            "en": "A cat along the way."
+          }
+        },
+        {
+          "id": "day-4-start-prose-30",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "后来倒也买到了烤鸡串和烤鱿鱼。怎么说呢，两样都不好吃。第一天在清迈随便散个步，就吃上了两顿晚饭。今天特地跑来逛夜市，想好好吃上一顿，居然这么难。",
+              "en": "We did find chicken skewers and grilled squid. Neither was good. On day one a casual walk had landed us two dinners. Tonight we’d come out especially to eat and couldn’t manage one."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-prose-31",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "晚上八点左右，肚子还没得到满足，脚倒是先走累了。找了家按摩店按脚，一小时 850 泰铢，稍微有点贵。九点多按完，慢慢往酒店走，路上拐进 7-Eleven，买了泡面和小饮料。",
+              "en": "By eight my feet had given out before my appetite. An hour’s foot massage cost 850 baht, a little steep. After nine we stopped at 7-Eleven on the way back for instant noodles and drinks."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-gallery-32",
+          "type": "gallery",
+          "layout": "three",
+          "images": [
+            {
+              "imageId": "p246"
+            },
+            {
+              "imageId": "p247"
+            },
+            {
+              "imageId": "p249"
+            }
+          ],
+          "caption": {
+            "zh": "一路逛到脚累，晚饭最后在便利店解决。",
+            "en": "Worn-out feet and a convenience store dinner."
+          }
+        },
+        {
+          "id": "day-4-start-prose-33",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "出发前还觉得五天四晚挺宽裕，怎么一转眼，今晚拎着泡面走回去，已经是在清迈的最后一个晚上了。明天还能再晃悠半天，就要回上海了。还真有点舍不得清迈呢。",
+              "en": "Five days and four nights had sounded so generous. How was I already walking back with instant noodles on our last night? Just half a day left to wander before Shanghai. I wasn’t ready to leave."
+            }
+          ]
+        },
+        {
+          "id": "day-4-start-expense-34",
+          "type": "expense",
+          "title": {
+            "zh": "周日，已记下的部分",
+            "en": "Sunday, recorded costs"
+          },
+          "rows": [
+            {
+              "id": "day-4-bill-33-row-0",
+              "label": {
+                "zh": "Klook 包车",
+                "en": "Klook day trip"
+              },
+              "amount": {
+                "zh": "¥230+",
+                "en": "¥230+"
+              },
+              "detail": {
+                "zh": "三项活动，每人",
+                "en": "Three activities per person"
+              },
+              "total": false
+            },
+            {
+              "id": "day-4-bill-33-row-1",
+              "label": {
+                "zh": "足底按摩",
+                "en": "Foot massage"
+              },
+              "amount": {
+                "zh": "฿850",
+                "en": "฿850"
+              },
+              "detail": {
+                "zh": "一小时，约 170 元",
+                "en": "An hour, about 170 yuan"
+              },
+              "total": false
+            },
+            {
+              "id": "day-4-bill-33-row-2",
+              "label": {
+                "zh": "个人小计",
+                "en": "My subtotal"
+              },
+              "amount": {
+                "zh": "¥400+",
+                "en": "¥400+"
+              },
+              "detail": {
+                "zh": "烤鸡串、鱿鱼、泡面和饮料待补",
+                "en": "Skewers, squid, noodles and drinks missing"
+              },
+              "total": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day-5-start",
+      "sectionId": "day-5",
+      "blocks": [
+        {
+          "id": "day-5-start-header-1",
+          "type": "header",
+          "markerLabel": {
+            "zh": "DAY",
+            "en": "DAY"
+          },
+          "markerValue": {
+            "zh": "05",
+            "en": "05"
+          },
+          "title": {
+            "zh": "临走前，还是买到了打抛饭",
+            "en": "Three orders of pad kra pao to go"
+          },
+          "subtitle": {
+            "zh": "12 月 21 日　星期一",
+            "en": "Monday, 21 December"
+          }
+        },
+        {
+          "id": "day-5-start-timeline-2",
+          "type": "timeline",
+          "items": [
+            {
+              "id": "day-5-stop-0",
+              "time": {
+                "zh": "09:45",
+                "en": "09:45"
+              },
+              "event": {
+                "zh": "早餐",
+                "en": "Breakfast"
+              },
+              "detail": {
+                "zh": "找打抛饭，去按脚",
+                "en": "Looking for lunch, then a foot massage"
+              }
+            },
+            {
+              "id": "day-5-stop-1",
+              "time": {
+                "zh": "12:00",
+                "en": "12:00"
+              },
+              "event": {
+                "zh": "Blue Coffee",
+                "en": "Blue Coffee"
+              },
+              "detail": {
+                "zh": "买发膜，再去打包午饭",
+                "en": "Hair masks, then lunch to go"
+              }
+            },
+            {
+              "id": "day-5-stop-2",
+              "time": {
+                "zh": "14:10",
+                "en": "14:10"
+              },
+              "event": {
+                "zh": "到达清迈机场",
+                "en": "Chiang Mai airport"
+              },
+              "detail": {
+                "zh": "搭 MU206 回上海",
+                "en": "MU206 home to Shanghai"
+              }
+            }
+          ]
+        },
+        {
+          "id": "day-5-start-prose-3",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "九点多起床，九点四十五分去简单吃了个早餐。早餐刚吃完，我们已经在惦记下一顿了。回上海之前，怎么也得再吃一回前几天那家打抛饭。",
+              "en": "Up after nine, a quick breakfast at 9.45 and already thinking about lunch. We had to get that pad kra pao one last time."
+            }
+          ]
+        },
+        {
+          "id": "day-5-start-gallery-4",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p251"
+            },
+            {
+              "imageId": "p253"
+            }
+          ],
+          "caption": {
+            "zh": "早餐还没吃完，就惦记起下一顿了。",
+            "en": "Already thinking one meal ahead."
+          }
+        },
+        {
+          "id": "day-5-start-prose-5",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "走到门口一看，还没开门。那就先去按个脚吧。我们一路慢悠悠地晃到清迈女子监狱的按摩店，已经快十一点了。店里干干净净的，还布置得挺漂亮，跟我想象中完全不一样。",
+              "en": "The shop was still closed. Feet first, then. By the time we ambled over to the women’s prison massage centre it was almost eleven. So clean and beautifully arranged, nothing like I’d imagined."
+            }
+          ]
+        },
+        {
+          "id": "day-5-start-gallery-6",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p254"
+            },
+            {
+              "imageId": "p255"
+            }
+          ],
+          "caption": {
+            "zh": "排到十一号，这次也按一小时。",
+            "en": "Number eleven. Another hour for our feet."
+          }
+        },
+        {
+          "id": "day-5-start-note-7",
+          "type": "note",
+          "title": {
+            "zh": "同样一小时，今天多少钱？",
+            "en": "Same hour, different price?"
+          },
+          "body": {
+            "zh": "昨天晚上在夜市附近按一小时脚，花了 850 泰铢。今天同样一小时，每人只要 300 泰铢。早知道有这么个好地方，怎么偏偏到了最后一天才来呀！",
+            "en": "Last night we paid 850 baht. Here, just 300 a person for the same hour. Why did we only find this place on our last day?"
+          }
+        },
+        {
+          "id": "day-5-start-gallery-8",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p256"
+            },
+            {
+              "imageId": "p258"
+            }
+          ],
+          "caption": {
+            "zh": "十二点按完脚，慢悠悠往外走。",
+            "en": "Back out for a stroll at noon."
+          }
+        },
+        {
+          "id": "day-5-start-prose-9",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "十二点按完脚，路过清迈当地颇有名气的连锁咖啡店 Blue Coffee。我点了一杯同名招牌 Blue Coffee，味道不错。还有那份芝士吐司，也很值得惦记。",
+              "en": "At noon we passed Blue Coffee, a popular local chain. I tried the namesake drink and liked it. That cheese toast is worth remembering too."
+            }
+          ]
+        },
+        {
+          "id": "day-5-start-gallery-10",
+          "type": "gallery",
+          "layout": "two",
+          "images": [
+            {
+              "imageId": "p260"
+            },
+            {
+              "imageId": "p263"
+            }
+          ],
+          "caption": {
+            "zh": "招牌咖啡之外，还惦记这份芝士吐司。",
+            "en": "I’m still thinking about the toast."
+          }
+        },
+        {
+          "id": "day-5-start-prose-11",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "十二点半，我们又拐进了 Chiang Mai Cosmetics，一共买了 624 泰铢的东西。现在翻翻小票，别的先不说，光是每袋 8 泰铢的 BIO 发膜，我就一口气带回了十二袋。看来，清迈的香味还能陪我洗上好一阵子的头。",
+              "en": "At 12.30 we ducked into Chiang Mai Cosmetics and spent 624 baht. Looking back over the receipt I see I bought twelve sachets of BIO hair mask at eight baht apiece. I’ll be washing my hair in the scent of Chiang Mai for quite a while."
+            }
+          ]
+        },
+        {
+          "id": "day-5-start-prose-12",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "等我们从店里出来，已经一点半了。早上还觉得下午三点半的飞机，时间宽裕得很。这会儿算了算，离起飞只剩两个小时，还有一件惦记了一上午的事没办。好在这回店开门了。三份打抛饭，打包，走！",
+              "en": "It was 1.30 when we came out. An afternoon flight had sounded so leisurely this morning. Now we had two hours and one piece of unfinished business. This time the shop was open. Three orders of pad kra pao to go, quick!"
+            }
+          ]
+        },
+        {
+          "id": "day-5-start-prose-13",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "下午两点十分到清迈机场，赶紧办托运、过安检。等手续都办完，居然还有空逛了逛免税店。看到香奈儿山茶花面膜和洗面奶的价格，实在心动，临登机又花了 350 元人民币。三点左右，我们登上了回上海的 MU206。早上出门时想买的那顿饭，兜兜转转，最后也跟着我们一起到了机场。",
+              "en": "We got to the airport at 2.10, hurried through bag drop and security and somehow still had time for duty-free. The Chanel camellia mask and cleanser were too tempting. Another ¥350. Around three we boarded MU206 for Shanghai, with the meal we’d set out for that morning."
+            }
+          ]
+        },
+        {
+          "id": "day-5-start-prose-14",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "晚上八点多落地浦东，拿好行李已经九点了。小土来接我，我们一起往家走。十点到了金强，吃了一碗面，后来又换了家店。等真正到家，已经是晚上十一点了。",
+              "en": "We landed at Pudong after eight. By nine I had my bags and Xiaotu was there to meet me. At ten we stopped at Jinqiang for noodles, then went on to another place. It was eleven when we finally got home."
+            }
+          ]
+        },
+        {
+          "id": "day-5-start-prose-15",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "第一天到清迈，吃完打抛饭，散着步又去吃了碗牛肉面。最后一天离开清迈，打包了打抛饭，隔了几个小时，竟然又接上了一碗面。只不过这回，已经到了上海，小土也来接我回家了。",
+              "en": "On our first day in Chiang Mai, pad kra pao and a walk had led to a bowl of beef noodles. On our last, pad kra pao and a few hours on a plane led to another bowl. Only this time I was in Shanghai and Xiaotu had come to take me home."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "postscript",
+      "sectionId": "afterword",
+      "blocks": [
+        {
+          "id": "postscript-header-1",
+          "type": "header",
+          "markerLabel": {
+            "zh": "P.S.",
+            "en": "P.S."
+          },
+          "markerValue": {
+            "zh": "06",
+            "en": "06"
+          },
+          "title": {
+            "zh": "下次，还想在清迈散个步",
+            "en": "One more walk in Chiang Mai"
+          },
+          "subtitle": {
+            "zh": "写在回到上海以后",
+            "en": "Back in Shanghai"
+          }
+        },
+        {
+          "id": "postscript-prose-2",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "出发前说好，每天睡到自然醒，十一点以后再出门，每天做一次按摩。翻了翻这几天的日记，最接近这个计划的是第三天。偏偏那天没去按摩。",
+              "en": "We’d said we’d sleep in, go out after eleven and get a massage every day. Reading this back, day three came closest. The one day we didn’t get a massage."
+            }
+          ]
+        },
+        {
+          "id": "postscript-prose-3",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "倒是两件正事都完成了。上了一堂做菜课，记得最清楚的是头顶那只鸡。去了一趟大象营，到现在还想得起那根被小象从鼻子里挑出来、丢在地上的甘蔗。",
+              "en": "We did tick off both big plans. I took a cooking class and remember the chicken on my head most clearly. I went to an elephant camp and can still see that neatly discarded piece of cane."
+            }
+          ]
+        },
+        {
+          "id": "postscript-prose-4",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "要是再给我半天时间，我想回到第一天吃完打抛饭的那个傍晚。跟小伙伴们沿着古城的小路随便走，拐几个弯，四周就静下来了。手机里明明定好了去哪儿按摩，半路却又坐下来吃了碗面。下次来清迈，还想这样走一走。",
+              "en": "Give me another half day and I’d go back to that first evening after dinner. Walking with my friends, turning a few corners until everything went quiet. A massage place already pinned on my phone, a bowl of noodles waylaying us halfway there. Next time in Chiang Mai, I’d like to walk like that again."
+            }
+          ]
+        },
+        {
+          "id": "postscript-expense-5",
+          "type": "expense",
+          "title": {
+            "zh": "五天的旅行账本",
+            "en": "Five days on paper"
+          },
+          "rows": [
+            {
+              "id": "afterword-bill-4-row-0",
+              "label": {
+                "zh": "12.17",
+                "en": "17 Dec"
+              },
+              "amount": {
+                "zh": "—",
+                "en": "—"
+              },
+              "detail": {
+                "zh": "打抛饭三人 ฿500 多，面两碗 ฿160，按摩每人不到 ¥100，机场车费待补",
+                "en": "Over ฿500 for three, ฿160 for two bowls, massage under ¥100 each. Taxi unknown."
+              },
+              "total": false
+            },
+            {
+              "id": "afterword-bill-4-row-1",
+              "label": {
+                "zh": "12.18",
+                "en": "18 Dec"
+              },
+              "amount": {
+                "zh": "≈ ¥733",
+                "en": "≈ ¥733"
+              },
+              "detail": {
+                "zh": "烹饪课、吃饭、打车、购物和按摩",
+                "en": "Class, food, taxis, shopping and massage"
+              },
+              "total": false
+            },
+            {
+              "id": "afterword-bill-4-row-2",
+              "label": {
+                "zh": "12.19",
+                "en": "19 Dec"
+              },
+              "amount": {
+                "zh": "≈ ¥924–926",
+                "en": "≈ ¥924–926"
+              },
+              "detail": {
+                "zh": "不含蛋糕和打车",
+                "en": "Excludes cake and taxis"
+              },
+              "total": false
+            },
+            {
+              "id": "afterword-bill-4-row-3",
+              "label": {
+                "zh": "12.20",
+                "en": "20 Dec"
+              },
+              "amount": {
+                "zh": "¥400+",
+                "en": "¥400+"
+              },
+              "detail": {
+                "zh": "包车和按摩",
+                "en": "Day trip and massage"
+              },
+              "total": false
+            },
+            {
+              "id": "afterword-bill-4-row-4",
+              "label": {
+                "zh": "12.21",
+                "en": "21 Dec"
+              },
+              "amount": {
+                "zh": "≈ ¥515",
+                "en": "≈ ¥515"
+              },
+              "detail": {
+                "zh": "按脚 ฿300，购物 ฿624，退税 ฿100，净额 ฿824。另加香奈儿 ¥350",
+                "en": "฿300 + ฿624 less ฿100 refunded = ฿824, plus ¥350 at Chanel"
+              },
+              "total": false
+            },
+            {
+              "id": "afterword-bill-4-row-5",
+              "label": {
+                "zh": "后四天",
+                "en": "Last four days"
+              },
+              "amount": {
+                "zh": "≈ ¥2,570+",
+                "en": "≈ ¥2,570+"
+              },
+              "detail": {
+                "zh": "仅已记个人花费，按 ¥1 ≈ ฿5 折算",
+                "en": "Recorded personal spending at about ฿5 per yuan"
+              },
+              "total": true
+            }
+          ]
+        },
+        {
+          "id": "postscript-prose-6",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "第一天没记全，没算进来。机票、住宿和每天漏记的花费也没算。返程这天，咖啡、芝士吐司、打抛饭、去机场的车费和上海晚餐未计入。",
+              "en": "The first day is incomplete. This leaves out that day, flights, accommodation and unrecorded expenses. On the way home I missed the coffee, toast, pad kra pao, airport ride and dinner in Shanghai."
+            }
+          ]
+        },
+        {
+          "id": "postscript-expense-7",
+          "type": "expense",
+          "title": {
+            "zh": "Chiang Mai Cosmetics · 小票",
+            "en": "Chiang Mai Cosmetics receipt"
+          },
+          "rows": [
+            {
+              "id": "afterword-bill-6-row-0",
+              "label": {
+                "zh": "01",
+                "en": "01"
+              },
+              "amount": {
+                "zh": "฿28",
+                "en": "฿28"
+              },
+              "detail": {
+                "zh": "护理用品一件，具体品名待核",
+                "en": "One care product, exact name unclear"
+              },
+              "total": false
+            },
+            {
+              "id": "afterword-bill-6-row-1",
+              "label": {
+                "zh": "02–06",
+                "en": "02–06"
+              },
+              "amount": {
+                "zh": "฿96",
+                "en": "฿96"
+              },
+              "detail": {
+                "zh": "BIO 发膜五款，各 4、2、2、2、2 袋，单价 ฿8",
+                "en": "Five BIO masks, 4 + 2 + 2 + 2 + 2 sachets at ฿8"
+              },
+              "total": false
+            },
+            {
+              "id": "afterword-bill-6-row-2",
+              "label": {
+                "zh": "07–08",
+                "en": "07–08"
+              },
+              "amount": {
+                "zh": "฿300",
+                "en": "฿300"
+              },
+              "detail": {
+                "zh": "两款美妆用品各一件，225 和 75 泰铢",
+                "en": "Two beauty items at 225 and 75 baht"
+              },
+              "total": false
+            },
+            {
+              "id": "afterword-bill-6-row-3",
+              "label": {
+                "zh": "09–10",
+                "en": "09–10"
+              },
+              "amount": {
+                "zh": "฿200",
+                "en": "฿200"
+              },
+              "detail": {
+                "zh": "两款面膜各三片，每款实付 100 泰铢",
+                "en": "Two kinds of face mask, three each, 100 baht per set"
+              },
+              "total": false
+            },
+            {
+              "id": "afterword-bill-6-row-4",
+              "label": {
+                "zh": "合计",
+                "en": "Total"
+              },
+              "amount": {
+                "zh": "฿624",
+                "en": "฿624"
+              },
+              "detail": {
+                "zh": "部分泰文缩写，只记能认出的品名",
+                "en": "Some Thai names were abbreviated"
+              },
+              "total": true
+            }
+          ]
+        },
+        {
+          "id": "postscript-note-8",
+          "type": "note",
+          "title": {
+            "zh": "夹在账本里的退税单",
+            "en": "Tucked inside the ledger"
+          },
+          "body": {
+            "zh": "下午两点四十分，清迈机场的退税单上记着一笔 100 泰铢的现金退税。单据没写对应哪件商品，这笔钱就单独记在返程这一天。四张购物小票合计 2,341 泰铢，扣除现金退税后净支出 2,241 泰铢。这是本次整理的五张凭证的合计，不含 Crocs 等未附小票的购物，也不重复计入前几天的花销。",
+            "en": "The 2.40 pm airport slip shows a 100 baht cash refund with no item specified. I booked it on departure day. Four receipts totalled 2,341 baht, or 2,241 after the refund. That covers only those five slips, excludes purchases without receipts such as the Crocs and is already reflected in the daily figures."
+          }
+        }
+      ]
+    }
+  ]
+}

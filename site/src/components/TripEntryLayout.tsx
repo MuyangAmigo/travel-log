@@ -122,6 +122,7 @@ export default function TripEntryLayout({
     sections ?? []
   );
   const [activeId, setActiveId] = useState(sections?.[0]?.id ?? "");
+  const [pageTurns, setPageTurns] = useState(false);
   const [chaptersOpen, setChaptersOpen] = useState(false);
   const chaptersId = useId();
   const chaptersToggleRef = useRef<HTMLButtonElement>(null);
@@ -134,6 +135,7 @@ export default function TripEntryLayout({
     const cards = Array.from(root.querySelectorAll<HTMLElement>(".card-wrap"));
     if (cards.length === 0) return;
 
+    setPageTurns(!!root.querySelector("[data-sketchbook]"));
     const discoveredSections = discoverSections(cards, locale);
     const nextSections = sections?.length ? sections : discoveredSections;
     setVisibleSections(nextSections);
@@ -183,7 +185,7 @@ export default function TripEntryLayout({
     };
   }, [locale, sections, children]);
 
-  function navigateSection(event: MouseEvent<HTMLAnchorElement>, id: string) {
+  function navigateSection(event: MouseEvent<HTMLElement>, id: string) {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
     const root = rootRef.current;
     const target = root?.ownerDocument.getElementById(id);
@@ -193,9 +195,21 @@ export default function TripEntryLayout({
     if (event.currentTarget.closest(".trip-entry-disclosure")) {
       chaptersToggleRef.current?.focus({ preventScroll: true });
     }
-    target.scrollIntoView({ block: "start" });
-    setActiveId(id);
+    target.scrollIntoView({ block: "start", behavior: pageTurns ? "instant" : "auto" });
     const viewport = root.ownerDocument.defaultView;
+    if (pageTurns) {
+      if (event.currentTarget.matches("main")) target.focus({ preventScroll: true });
+      const leaf = target.querySelector<HTMLElement>(".journal-leaf");
+      if (leaf && viewport?.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+        const forward = visibleSections.findIndex((section) => section.id === id) > activeIndex;
+        leaf.style.transformOrigin = forward ? "left top" : "right top";
+        leaf.animate([
+          { transform: "perspective(1600px) rotateY(0deg)", opacity: 1 },
+          { transform: `perspective(1600px) rotateY(${forward ? -92 : 92}deg)`, opacity: 0 },
+        ], { duration: 540, easing: "cubic-bezier(.28,.62,.32,1)" });
+      }
+    }
+    setActiveId(id);
     if (viewport === window) {
       viewport.history.replaceState(null, "", `#${encodeURIComponent(id)}`);
     }
@@ -207,6 +221,17 @@ export default function TripEntryLayout({
   );
   const activeSection = visibleSections[activeIndex] ?? visibleSections[0];
   const labels = COPY[locale];
+
+  function turnLink(step: number, label: string) {
+    const section = visibleSections[activeIndex + step];
+    return section ? (
+      <a className="journal-arrow" href={`#${section.id}`}
+        aria-label={`${label} · ${section.label}`} title={section.label}
+        onClick={(event) => navigateSection(event, section.id)}>
+        {step < 0 ? "←" : "→"}
+      </a>
+    ) : <span />;
+  }
 
   return (
     <div
@@ -244,6 +269,7 @@ export default function TripEntryLayout({
               }
             }}
           >
+            {pageTurns && turnLink(-1, locale === "zh" ? "上一页" : "Previous page")}
             <button
               ref={chaptersToggleRef}
               type="button"
@@ -255,6 +281,7 @@ export default function TripEntryLayout({
               <span>{activeSection.marker}</span>
               <strong>{activeSection.label}</strong>
             </button>
+            {pageTurns && turnLink(1, locale === "zh" ? "下一页" : "Next page")}
             <div
               id={chaptersId}
               className="trip-entry-disclosure"
@@ -277,7 +304,13 @@ export default function TripEntryLayout({
         )}
       </div>
 
-      <main className="trip-entry-main">{children}</main>
+      <main className="trip-entry-main" onClick={pageTurns ? (event) => {
+        const target = event.target as Element;
+        const link = target.closest<HTMLAnchorElement>("a[data-page-link]");
+        if (link) navigateSection(event, link.hash.slice(1));
+      } : undefined}>
+        {children}
+      </main>
 
       <aside className="trip-entry-rail trip-entry-rail-right">
         {activeSection && (
