@@ -172,10 +172,25 @@ test("all journal captions render in both locales and deferred editor previews",
   }
 });
 
+const chiangMai = parseTripDocument(JSON.parse(readFileSync(
+  new URL("../content/trips/chiang-mai-2026/content.json", import.meta.url), "utf8"
+)));
+
+test("Chiang Mai galleries use matching frames when photo ratios differ by more than 2%", () => {
+  const ratios = new Map(chiangMai.images.map(({ id, width, height }) => [id, width / height]));
+  for (const block of chiangMai.pages.flatMap((page) => page.blocks)) {
+    if (block.type !== "gallery" || block.images.length < 2) continue;
+    const shapes = new Set(block.images.map((item) => item.shape));
+    assert.equal(shapes.size, 1, `${block.id} needs a consistent shape`);
+    if (shapes.has(undefined)) {
+      const row = block.images.map(({ imageId }) => ratios.get(imageId));
+      assert.ok(Math.max(...row) / Math.min(...row) <= 1.02, `${block.id} needs equal frames`);
+    }
+  }
+});
+
 test("illustrated field journals keep the map, schedules and photos in both reading modes", () => {
-  const document = parseTripDocument(JSON.parse(readFileSync(
-    new URL("../content/trips/chiang-mai-2026/content.json", import.meta.url), "utf8"
-  )));
+  const document = chiangMai;
   const { metadata, pages, images } = document;
   assert.equal(metadata.private, true);
   assert.equal(metadata.style, "field-journal");

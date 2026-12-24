@@ -1507,10 +1507,12 @@
           "layout": "two",
           "images": [
             {
-              "imageId": "p13"
+              "imageId": "p13",
+              "shape": "portrait"
             },
             {
-              "imageId": "p15"
+              "imageId": "p15",
+              "shape": "portrait"
             }
           ],
           "caption": {
@@ -1563,10 +1565,12 @@
           "layout": "two",
           "images": [
             {
-              "imageId": "p23"
+              "imageId": "p23",
+              "shape": "portrait"
             },
             {
-              "imageId": "p24"
+              "imageId": "p24",
+              "shape": "portrait"
             }
           ],
           "caption": {
@@ -1872,10 +1876,12 @@
           "layout": "two",
           "images": [
             {
-              "imageId": "p47"
+              "imageId": "p47",
+              "shape": "square"
             },
             {
-              "imageId": "p57"
+              "imageId": "p57",
+              "shape": "square"
             }
           ],
           "caption": {
@@ -2429,10 +2435,12 @@
           "layout": "two",
           "images": [
             {
-              "imageId": "p151"
+              "imageId": "p151",
+              "shape": "portrait"
             },
             {
-              "imageId": "p153"
+              "imageId": "p153",
+              "shape": "portrait"
             }
           ],
           "caption": {
@@ -2893,10 +2901,12 @@
           "layout": "two",
           "images": [
             {
-              "imageId": "p198"
+              "imageId": "p198",
+              "shape": "portrait"
             },
             {
-              "imageId": "p202"
+              "imageId": "p202",
+              "shape": "portrait"
             }
           ],
           "caption": {
