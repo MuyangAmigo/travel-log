@@ -9,6 +9,7 @@ import {
   type Locale,
 } from "@/lib/trips";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import BangkokEdition from "@/components/BangkokEdition";
 import SiteHeader from "@/components/SiteHeader";
 import TripPresentation from "@/components/TripPresentation";
 
@@ -63,6 +64,7 @@ export default async function TripPage({
           forceDocumentNavigation={trip.private}
         />
       </header>
+      {slug === "bangkok-2023" && <BangkokEdition locale={loc} />}
       <TripPresentation locale={loc} sections={sections} style={trip.style} coverImage={trip.coverImage}>
         <Content />
       </TripPresentation>

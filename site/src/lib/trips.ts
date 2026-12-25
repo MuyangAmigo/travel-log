@@ -24,6 +24,7 @@ export interface TripMeta {
 }
 
 import { meta as chiangMai2026Meta } from "@/content/trips/chiang-mai-2026/meta";
+import { meta as bangkok2023Meta } from "@/content/trips/bangkok-2023/meta";
 import { meta as bangkok2026Meta } from "@/content/trips/bangkok-2026/meta";
 import { meta as chengdu2025Meta } from "@/content/trips/chengdu-2025/meta";
 import { meta as phuket2026Meta } from "@/content/trips/phuket-2026/meta";
@@ -54,6 +55,7 @@ export const trips: TripMeta[] = [
   hakone2026Meta,
   phuket2026Meta,
   fukuokaSolo2026Meta,
+  bangkok2023Meta,
   bangkok2026Meta,
   hangzhouConcert2026Meta,
   tokyo2025Meta,
@@ -83,6 +85,7 @@ const publishedAtBySlug: Record<string, string> = {
   "hakone-2026": "2026-10-07T22:54:35+08:00",
   "phuket-2026": "2026-08-21T14:20:22+07:00",
   "fukuoka-solo-2026": "2026-08-14T16:01:09+08:00",
+  "bangkok-2023": "2026-12-25T15:22:45+08:00",
   "bangkok-2026": "2026-04-18T00:54:52+08:00",
   "hangzhou-concert-2026": "2026-05-02T23:41:17+08:00",
   "tokyo-2025": "2026-08-14T14:50:29+08:00",
