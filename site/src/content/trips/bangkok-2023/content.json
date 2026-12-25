@@ -1,0 +1,1483 @@
+{
+  "version": 1,
+  "slug": "bangkok-2023",
+  "metadata": {
+    "date": "2023-06-20",
+    "dateRange": "2023.06.20 — 06.24",
+    "coverImageId": "p-0d530d1dce573df3",
+    "style": "photo-story",
+    "private": true,
+    "title": {
+      "zh": "曼谷，天黑前赶上了河风",
+      "en": "Bangkok, Before the Last Light"
+    },
+    "subtitle": {
+      "zh": "从暹罗的彩虹步道，到湄南河上的晚风",
+      "en": "From rainbows in Siam to a breeze on the Chao Phraya"
+    },
+    "location": {
+      "zh": "泰国 · 曼谷",
+      "en": "Bangkok, Thailand"
+    }
+  },
+  "images": [
+    {
+      "id": "p-fa67055447a34ae3",
+      "alt": {
+        "zh": "夜航前的两个钟头",
+        "en": "Two hours before takeoff"
+      },
+      "filename": "p-fa67055447a34ae3.webp",
+      "width": 2000,
+      "height": 2000
+    },
+    {
+      "id": "p-fa8933ce4c6409d1",
+      "alt": {
+        "zh": "夜航前的两个钟头",
+        "en": "Two hours before takeoff"
+      },
+      "filename": "p-fa8933ce4c6409d1.webp",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "id": "p-e1bafc740cda7d19",
+      "alt": {
+        "zh": "落地还不到五个钟头，曼谷的太阳已经上班了",
+        "en": "Less than five hours after landing, Bangkok was bright awake"
+      },
+      "filename": "p-e1bafc740cda7d19.webp",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "id": "p-33c5f8f2c366feee",
+      "alt": {
+        "zh": "落地还不到五个钟头，曼谷的太阳已经上班了",
+        "en": "Less than five hours after landing, Bangkok was bright awake"
+      },
+      "filename": "p-33c5f8f2c366feee.webp",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "id": "p-8c9cd5610f616e36",
+      "alt": {
+        "zh": "一个戴墨镜，一个戴眼镜，空出来的手刚好够比两个耶",
+        "en": "Sunglasses, glasses and two peace signs"
+      },
+      "filename": "p-8c9cd5610f616e36.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-b39f6fa45074d5a1",
+      "alt": {
+        "zh": "一个戴墨镜，一个戴眼镜，空出来的手刚好够比两个耶",
+        "en": "Sunglasses, glasses and two peace signs"
+      },
+      "filename": "p-b39f6fa45074d5a1.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-32bfb8cd295777f4",
+      "alt": {
+        "zh": "从脚下一直铺到 Siam Center",
+        "en": "A rainbow all the way to Siam Center"
+      },
+      "filename": "p-32bfb8cd295777f4.webp",
+      "width": 2000,
+      "height": 2000
+    },
+    {
+      "id": "p-111689462b6c06a9",
+      "alt": {
+        "zh": "曼谷的下午茶，一杯冰的，配一份能吃饱的",
+        "en": "An iced drink and a very substantial afternoon snack"
+      },
+      "filename": "p-111689462b6c06a9.webp",
+      "width": 2000,
+      "height": 2000
+    },
+    {
+      "id": "p-a4587922c6f81986",
+      "alt": {
+        "zh": "曼谷的下午茶，一杯冰的，配一份能吃饱的",
+        "en": "An iced drink and a very substantial afternoon snack"
+      },
+      "filename": "p-a4587922c6f81986.webp",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "id": "p-70778d56d244ed59",
+      "alt": {
+        "zh": "退远一点拍中庭，凑近一点拍我俩",
+        "en": "Step back for the atrium, lean in for the two of us"
+      },
+      "filename": "p-70778d56d244ed59.webp",
+      "width": 2000,
+      "height": 2000
+    },
+    {
+      "id": "p-d766913ae7a13425",
+      "alt": {
+        "zh": "退远一点拍中庭，凑近一点拍我俩",
+        "en": "Step back for the atrium, lean in for the two of us"
+      },
+      "filename": "p-d766913ae7a13425.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-9d6bb4719526567f",
+      "alt": {
+        "zh": "Big C 附近，九点过后的街头",
+        "en": "After nine near Big C"
+      },
+      "filename": "p-9d6bb4719526567f.webp",
+      "width": 2000,
+      "height": 2000
+    },
+    {
+      "id": "p-3d609415aeafad5b",
+      "alt": {
+        "zh": "Big C 附近，九点过后的街头",
+        "en": "After nine near Big C"
+      },
+      "filename": "p-3d609415aeafad5b.webp",
+      "width": 2000,
+      "height": 2000
+    },
+    {
+      "id": "p-ae6b9cac1f4709f9",
+      "alt": {
+        "zh": "从屋顶那么高的守卫，看到一颗颗牙齿和一片片金羽",
+        "en": "From roof-high guardians to individual teeth and golden feathers"
+      },
+      "filename": "p-ae6b9cac1f4709f9.webp",
+      "width": 2000,
+      "height": 2000
+    },
+    {
+      "id": "p-56ca3e82241aca9f",
+      "alt": {
+        "zh": "从屋顶那么高的守卫，看到一颗颗牙齿和一片片金羽",
+        "en": "From roof-high guardians to individual teeth and golden feathers"
+      },
+      "filename": "p-56ca3e82241aca9f.webp",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "id": "p-9d6e98a349b32958",
+      "alt": {
+        "zh": "从屋顶那么高的守卫，看到一颗颗牙齿和一片片金羽",
+        "en": "From roof-high guardians to individual teeth and golden feathers"
+      },
+      "filename": "p-9d6e98a349b32958.webp",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "id": "p-a82af8b67abf0db4",
+      "alt": {
+        "zh": "这张把搭在肩上的手也留下了",
+        "en": "Keeping the one with an arm around the shoulder"
+      },
+      "filename": "p-a82af8b67abf0db4.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-0d530d1dce573df3",
+      "alt": {
+        "zh": "一个正脸，一个侧脸。连耳朵尖上都有花纹",
+        "en": "Face on and in profile, right down to the patterned ears"
+      },
+      "filename": "p-0d530d1dce573df3.webp",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "id": "p-7ad032c7103c57e7",
+      "alt": {
+        "zh": "一个正脸，一个侧脸。连耳朵尖上都有花纹",
+        "en": "Face on and in profile, right down to the patterned ears"
+      },
+      "filename": "p-7ad032c7103c57e7.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-512087fc1967240e",
+      "alt": {
+        "zh": "往左看是花园，退远一点才装得下整座宫殿",
+        "en": "A garden view and a step back for the whole palace"
+      },
+      "filename": "p-512087fc1967240e.webp",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "id": "p-f5477ed81fe024ac",
+      "alt": {
+        "zh": "往左看是花园，退远一点才装得下整座宫殿",
+        "en": "A garden view and a step back for the whole palace"
+      },
+      "filename": "p-f5477ed81fe024ac.webp",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "id": "p-991e9caad3b499e6",
+      "alt": {
+        "zh": "刚才还占满画面的宫殿，转眼成了我俩的背景",
+        "en": "A whole palace, now our backdrop"
+      },
+      "filename": "p-991e9caad3b499e6.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-1c1cd44c2ec61f19",
+      "alt": {
+        "zh": "先把塔尖拍全，再挤进塔与塔之间",
+        "en": "First the spire, then the two of us between the towers"
+      },
+      "filename": "p-1c1cd44c2ec61f19.webp",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "id": "p-bb7bc1672ffe539c",
+      "alt": {
+        "zh": "先把塔尖拍全，再挤进塔与塔之间",
+        "en": "First the spire, then the two of us between the towers"
+      },
+      "filename": "p-bb7bc1672ffe539c.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-2414fbd992e64364",
+      "alt": {
+        "zh": "再转个方向，阳光就照了满脸",
+        "en": "Turn around and the sun fills the frame"
+      },
+      "filename": "p-2414fbd992e64364.webp",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "id": "p-37a293849c3116fb",
+      "alt": {
+        "zh": "再转个方向，阳光就照了满脸",
+        "en": "Turn around and the sun fills the frame"
+      },
+      "filename": "p-37a293849c3116fb.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-87f32f1f48dc9c2a",
+      "alt": {
+        "zh": "河边的阳光，把半张脸分成了明暗两截",
+        "en": "Half in shadow by the river"
+      },
+      "filename": "p-87f32f1f48dc9c2a.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-abf1301c77bc390c",
+      "alt": {
+        "zh": "从郑王庙一带到 ICONSIAM 附近，天色一点点暖起来",
+        "en": "The light warms on the way from Wat Arun toward ICONSIAM"
+      },
+      "filename": "p-abf1301c77bc390c.webp",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "id": "p-b23e17accec0fdfe",
+      "alt": {
+        "zh": "从郑王庙一带到 ICONSIAM 附近，天色一点点暖起来",
+        "en": "The light warms on the way from Wat Arun toward ICONSIAM"
+      },
+      "filename": "p-b23e17accec0fdfe.webp",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "id": "p-ff1b328008d55875",
+      "alt": {
+        "zh": "从郑王庙一带到 ICONSIAM 附近，天色一点点暖起来",
+        "en": "The light warms on the way from Wat Arun toward ICONSIAM"
+      },
+      "filename": "p-ff1b328008d55875.webp",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "id": "p-7c67aa3448ea0f7c",
+      "alt": {
+        "zh": "一杯茶的工夫，从河边逛进了花丛",
+        "en": "From the river to a peacock with a train of flowers"
+      },
+      "filename": "p-7c67aa3448ea0f7c.webp",
+      "width": 1125,
+      "height": 2000
+    },
+    {
+      "id": "p-3a035fb9611b3b80",
+      "alt": {
+        "zh": "一杯茶的工夫，从河边逛进了花丛",
+        "en": "From the river to a peacock with a train of flowers"
+      },
+      "filename": "p-3a035fb9611b3b80.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-bf3e118f34e20318",
+      "alt": {
+        "zh": "00:33 到 00:37，分批亮相",
+        "en": "The haul in batches, just after midnight"
+      },
+      "filename": "p-bf3e118f34e20318.webp",
+      "width": 1125,
+      "height": 2000
+    },
+    {
+      "id": "p-ed027f5ef6972663",
+      "alt": {
+        "zh": "00:33 到 00:37，分批亮相",
+        "en": "The haul in batches, just after midnight"
+      },
+      "filename": "p-ed027f5ef6972663.webp",
+      "width": 1125,
+      "height": 2000
+    },
+    {
+      "id": "p-8c432aba851144dc",
+      "alt": {
+        "zh": "00:33 到 00:37，分批亮相",
+        "en": "The haul in batches, just after midnight"
+      },
+      "filename": "p-8c432aba851144dc.webp",
+      "width": 1125,
+      "height": 2000
+    },
+    {
+      "id": "p-07b1a338420eeb32",
+      "alt": {
+        "zh": "零食大合照，终于轮到它们了",
+        "en": "Finally, a group portrait for the snacks"
+      },
+      "filename": "p-07b1a338420eeb32.webp",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "id": "p-99da6edc1e61e89e",
+      "alt": {
+        "zh": "十二点四十一分，甜点先上",
+        "en": "Dessert first at 12.41"
+      },
+      "filename": "p-99da6edc1e61e89e.webp",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "id": "p-6b1a3adb28240b3c",
+      "alt": {
+        "zh": "一点一刻左右，午饭才算正式开始",
+        "en": "Lunch gets going around a quarter past one"
+      },
+      "filename": "p-6b1a3adb28240b3c.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-4f2c323e9885fc6a",
+      "alt": {
+        "zh": "一点一刻左右，午饭才算正式开始",
+        "en": "Lunch gets going around a quarter past one"
+      },
+      "filename": "p-4f2c323e9885fc6a.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-1c6587cc5d2ea340",
+      "alt": {
+        "zh": "一点一刻左右，午饭才算正式开始",
+        "en": "Lunch gets going around a quarter past one"
+      },
+      "filename": "p-1c6587cc5d2ea340.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-3600156080fd49f0",
+      "alt": {
+        "zh": "一点一刻左右，午饭才算正式开始",
+        "en": "Lunch gets going around a quarter past one"
+      },
+      "filename": "p-3600156080fd49f0.webp",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "id": "p-fbfc07da7db0ff1d",
+      "alt": {
+        "zh": "下午三点的蓝天，连一丝凉意都看不出来",
+        "en": "A three o’clock sky that looks every bit as hot as it was"
+      },
+      "filename": "p-fbfc07da7db0ff1d.webp",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "id": "p-8ad0c929c716aca2",
+      "alt": {
+        "zh": "七点半，曼谷的车尾灯排起了长队",
+        "en": "A queue of taillights at half past seven"
+      },
+      "filename": "p-8ad0c929c716aca2.webp",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "id": "p-8b4c144424040d12",
+      "alt": {
+        "zh": "拍完远处的一金一白，一分钟后又拍回我俩",
+        "en": "A minute after the gold and white lights, back to us"
+      },
+      "filename": "p-8b4c144424040d12.webp",
+      "width": 1374,
+      "height": 1374
+    },
+    {
+      "id": "p-d6b3d4f05471b684",
+      "alt": {
+        "zh": "拍完远处的一金一白，一分钟后又拍回我俩",
+        "en": "A minute after the gold and white lights, back to us"
+      },
+      "filename": "p-d6b3d4f05471b684.webp",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "id": "p-49c4d6ff6e406617",
+      "alt": {
+        "zh": "往摩天轮夜市的方向看，再回头看亮了灯的河岸",
+        "en": "Looking toward the Ferris wheel and back at the illuminated riverfront"
+      },
+      "filename": "p-49c4d6ff6e406617.webp",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "id": "p-c1780475d69a5f73",
+      "alt": {
+        "zh": "往摩天轮夜市的方向看，再回头看亮了灯的河岸",
+        "en": "Looking toward the Ferris wheel and back at the illuminated riverfront"
+      },
+      "filename": "p-c1780475d69a5f73.webp",
+      "width": 2000,
+      "height": 1125
+    }
+  ],
+  "sections": [
+    {
+      "id": "cover"
+    },
+    {
+      "id": "day-20"
+    },
+    {
+      "id": "day-21"
+    },
+    {
+      "id": "day-22"
+    },
+    {
+      "id": "day-23"
+    },
+    {
+      "id": "day-24"
+    }
+  ],
+  "pages": [
+    {
+      "id": "page-cover",
+      "sectionId": "cover",
+      "blocks": [
+        {
+          "type": "cover",
+          "id": "front",
+          "eyebrow": {
+            "zh": "泰国 · 曼谷",
+            "en": "Bangkok, Thailand"
+          },
+          "title": {
+            "zh": "曼谷，天黑前赶上了河风",
+            "en": "Bangkok, Before the Last Light"
+          },
+          "subtitle": {
+            "zh": "从暹罗的彩虹步道，到湄南河上的晚风",
+            "en": "From rainbows in Siam to a breeze on the Chao Phraya"
+          },
+          "date": {
+            "zh": "2023.06.20 — 06.24",
+            "en": "2023.06.20 — 06.24"
+          },
+          "intro": {
+            "zh": "翻完相册才发现，我们俩在曼谷有个习惯。看见喜欢的地方，先给它单独拍一张。然后胳膊一伸，脑袋一凑，再把自己也拍进去。",
+            "en": "Looking through our pictures, I noticed a habit. When we like a place, we take one photo of it on its own. Then out goes an arm, our heads come together, and we take another with us in it."
+          },
+          "backgroundImageId": "p-0d530d1dce573df3"
+        },
+        {
+          "type": "prose",
+          "id": "text-2",
+          "paragraphs": [
+            {
+              "zh": "在郑王庙，我们俩换了个方向拍合照，脸一下子从背光变成了金黄。再往后翻几张，湄南河对岸的天已经从蓝色变成了淡金色。",
+              "en": "At Wat Arun we turned around for a selfie and our faces went from shade to gold. A few photos later, the sky across the Chao Phraya had turned pale gold too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-day-20",
+      "sectionId": "day-20",
+      "blocks": [
+        {
+          "type": "header",
+          "id": "head-20",
+          "markerLabel": {
+            "zh": "六月",
+            "en": "JUN"
+          },
+          "markerValue": {
+            "zh": "20",
+            "en": "20"
+          },
+          "title": {
+            "zh": "上海的夜班机",
+            "en": "The late flight out of Shanghai"
+          },
+          "subtitle": {
+            "zh": "曼谷 · 2023",
+            "en": "Bangkok · 2023"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-4",
+          "paragraphs": [
+            {
+              "zh": "晚上九点多，我们还在上海的航站楼里。离起飞还有一个多小时，桌上摆了乌冬面、炸物，旁边居然还有一盘薯条。",
+              "en": "After nine, still in the terminal. With just over an hour to go, we had udon, fried bites and, somehow, a whole plate of fries."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-1",
+          "images": [
+            {
+              "imageId": "p-fa67055447a34ae3",
+              "shape": "square"
+            },
+            {
+              "imageId": "p-fa8933ce4c6409d1",
+              "shape": "square"
+            }
+          ],
+          "layout": "two",
+          "caption": {
+            "zh": "夜航前的两个钟头",
+            "en": "Two hours before takeoff"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-6",
+          "paragraphs": [
+            {
+              "zh": "23:15 起飞。等我们落地曼谷，已经是当地时间第二天凌晨 2:15。迎面一股湿热，大半夜的，热带给人的第一印象就这么直接。",
+              "en": "We took off at 23:15 and landed in Bangkok at 02:15 local time. Even in the middle of the night, the hot, wet air hit us right away."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-day-21",
+      "sectionId": "day-21",
+      "blocks": [
+        {
+          "type": "header",
+          "id": "head-21",
+          "markerLabel": {
+            "zh": "六月",
+            "en": "JUN"
+          },
+          "markerValue": {
+            "zh": "21",
+            "en": "21"
+          },
+          "title": {
+            "zh": "戴着口罩也要比个耶",
+            "en": "Peace signs and masks"
+          },
+          "subtitle": {
+            "zh": "曼谷 · 2023",
+            "en": "Bangkok · 2023"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-8",
+          "paragraphs": [
+            {
+              "zh": "早上七点，早餐盘里有牛角包、香肠和炒饭。窗外的天已经亮透了，一列车从楼前穿过去，整列车都裹着红红绿绿的广告。",
+              "en": "Seven in the morning. Croissant, sausage and fried rice. Outside it was already bright, a train wrapped in colorful ads gliding past."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-4",
+          "images": [
+            {
+              "imageId": "p-e1bafc740cda7d19",
+              "shape": "landscape"
+            },
+            {
+              "imageId": "p-33c5f8f2c366feee",
+              "shape": "landscape"
+            }
+          ],
+          "layout": "two",
+          "caption": {
+            "zh": "落地还不到五个钟头，曼谷的太阳已经上班了",
+            "en": "Less than five hours after landing, Bangkok was bright awake"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-10",
+          "paragraphs": [
+            {
+              "zh": "今天就想逛逛街，发发呆。下午走到暹罗，正好碰上 Pride 活动。先在连廊上拍一张，走两步，地上铺着一道彩虹，旁边还有彩虹爱心。好，再拍一张。",
+              "en": "The plan was to shop and do nothing. We ran into Pride in Siam. One photo on the walkway, another by the rainbow hearts."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-8",
+          "images": [
+            {
+              "imageId": "p-8c9cd5610f616e36",
+              "shape": "square"
+            },
+            {
+              "imageId": "p-b39f6fa45074d5a1",
+              "shape": "square"
+            }
+          ],
+          "layout": "two",
+          "caption": {
+            "zh": "一个戴墨镜，一个戴眼镜，空出来的手刚好够比两个耶",
+            "en": "Sunglasses, glasses and two peace signs"
+          }
+        },
+        {
+          "type": "gallery",
+          "id": "scene-11",
+          "images": [
+            {
+              "imageId": "p-32bfb8cd295777f4"
+            }
+          ],
+          "layout": "one",
+          "caption": {
+            "zh": "从脚下一直铺到 Siam Center",
+            "en": "A rainbow all the way to Siam Center"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-13",
+          "paragraphs": [
+            {
+              "zh": "彩虹色卡　✎　从地上一直画到合照里。  ",
+              "en": "A rainbow from the pavement right into our selfie."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "id": "text-14",
+          "paragraphs": [
+            {
+              "zh": "下午两点四十三分，手里多了一杯粉红色的冰饮。三点整，卷饼也来了。今天原本安排的「发呆」，总算有了点眉目。",
+              "en": "At 14:43 I had a pink iced drink in hand. At three the wrap arrived. Now we were getting the hang of doing nothing."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-12",
+          "images": [
+            {
+              "imageId": "p-111689462b6c06a9",
+              "shape": "square"
+            },
+            {
+              "imageId": "p-a4587922c6f81986",
+              "shape": "square"
+            }
+          ],
+          "layout": "two",
+          "caption": {
+            "zh": "曼谷的下午茶，一杯冰的，配一份能吃饱的",
+            "en": "An iced drink and a very substantial afternoon snack"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-16",
+          "paragraphs": [
+            {
+              "zh": "逛进暹罗百丽宫，抬头又是一片白花花的珊瑚，一路往玻璃顶上长。我们也把自己塞进了这片珊瑚里。",
+              "en": "Inside Siam Paragon, white coral reached for the glass roof. We squeezed into the picture too."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-14",
+          "images": [
+            {
+              "imageId": "p-70778d56d244ed59",
+              "shape": "square"
+            },
+            {
+              "imageId": "p-d766913ae7a13425",
+              "shape": "square"
+            }
+          ],
+          "layout": "two",
+          "caption": {
+            "zh": "退远一点拍中庭，凑近一点拍我俩",
+            "en": "Step back for the atrium, lean in for the two of us"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-18",
+          "paragraphs": [
+            {
+              "zh": "四面佛和 centralwOrld 都去了，Terminal 21 到底没去成。晚上九点多，Big C 的招牌还亮得老远就能看见。街边小摊也亮着灯，一格一格摆得满满当当。",
+              "en": "We made it to Erawan Shrine and centralwOrld but missed Terminal 21. After nine, Big C still glowed in the distance. The stalls below were lit up and packed with goods."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-19",
+          "images": [
+            {
+              "imageId": "p-9d6bb4719526567f",
+              "shape": "portrait"
+            },
+            {
+              "imageId": "p-3d609415aeafad5b",
+              "shape": "portrait"
+            }
+          ],
+          "layout": "two",
+          "caption": {
+            "zh": "Big C 附近，九点过后的街头",
+            "en": "After nine near Big C"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-day-22",
+      "sectionId": "day-22",
+      "blocks": [
+        {
+          "type": "header",
+          "id": "head-22",
+          "markerLabel": {
+            "zh": "六月",
+            "en": "JUN"
+          },
+          "markerValue": {
+            "zh": "22",
+            "en": "22"
+          },
+          "title": {
+            "zh": "从屋檐底下看到塔尖",
+            "en": "From the eaves to the spires"
+          },
+          "subtitle": {
+            "zh": "曼谷 · 2023",
+            "en": "Bangkok · 2023"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-21",
+          "paragraphs": [
+            {
+              "zh": "下午出门，我俩穿得一黑一白。到了玉佛寺，门口的守护神高得要仰着头看，往里走，镜头又越凑越近。",
+              "en": "We went out in black and white. At Wat Phra Kaew we craned our necks at the guardians, then moved in for the details."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-28",
+          "images": [
+            {
+              "imageId": "p-ae6b9cac1f4709f9",
+              "shape": "square"
+            },
+            {
+              "imageId": "p-56ca3e82241aca9f",
+              "shape": "square"
+            },
+            {
+              "imageId": "p-9d6e98a349b32958",
+              "shape": "square"
+            }
+          ],
+          "layout": "three",
+          "caption": {
+            "zh": "从屋顶那么高的守卫，看到一颗颗牙齿和一片片金羽",
+            "en": "From roof-high guardians to individual teeth and golden feathers"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-23",
+          "paragraphs": [
+            {
+              "zh": "连着拍了几张合照，背景几乎没动，倒是肩膀上多了一只手。",
+              "en": "We took a few in a row. Same backdrop, then a hand appeared on my shoulder."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-43",
+          "images": [
+            {
+              "imageId": "p-a82af8b67abf0db4"
+            }
+          ],
+          "layout": "one",
+          "caption": {
+            "zh": "这张把搭在肩上的手也留下了",
+            "en": "Keeping the one with an arm around the shoulder"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-25",
+          "paragraphs": [
+            {
+              "zh": "再往前走，遇见了这位。第一眼只顾着看他嘴边翘起来的獠牙，翻照片才发现，帽子上居然还站着一张小小的脸。",
+              "en": "First I noticed his curling tusks. Only later did I spot the tiny face perched on his headdress."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-45",
+          "images": [
+            {
+              "imageId": "p-0d530d1dce573df3",
+              "shape": "square"
+            },
+            {
+              "imageId": "p-7ad032c7103c57e7",
+              "shape": "square"
+            }
+          ],
+          "layout": "two",
+          "caption": {
+            "zh": "一个正脸，一个侧脸。连耳朵尖上都有花纹",
+            "en": "Face on and in profile, right down to the patterned ears"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-27",
+          "paragraphs": [
+            {
+              "zh": "大皇宫的院子里，树修得圆滚滚的，一棵上面顶着好几颗绿球。隔着草地看过去，连屋檐都被衬得更尖了。",
+              "en": "The palace trees looked like clusters of green pom-poms. Across the lawn they made the roofs look even sharper."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-59",
+          "images": [
+            {
+              "imageId": "p-512087fc1967240e",
+              "shape": "landscape"
+            },
+            {
+              "imageId": "p-f5477ed81fe024ac",
+              "shape": "landscape"
+            }
+          ],
+          "layout": "two",
+          "caption": {
+            "zh": "往左看是花园，退远一点才装得下整座宫殿",
+            "en": "A garden view and a step back for the whole palace"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-29",
+          "paragraphs": [
+            {
+              "zh": "白墙上头叠着好几层屋顶，再上头是大片大片的云。看照片只觉得天好蓝，当时可真是晒到怀疑人生。",
+              "en": "White walls, roofs stacked high, clouds piled higher. Such a blue sky in the photo. In person, the sun was brutal."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-61",
+          "images": [
+            {
+              "imageId": "p-991e9caad3b499e6"
+            }
+          ],
+          "layout": "one",
+          "caption": {
+            "zh": "刚才还占满画面的宫殿，转眼成了我俩的背景",
+            "en": "A whole palace, now our backdrop"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-31",
+          "paragraphs": [
+            {
+              "zh": "相册边注　／　今天的穿搭 我俩负责黑和白，剩下的颜色全让屋顶穿了去。",
+              "en": "We wore black and white. The roofs took care of the rest."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "id": "text-32",
+          "paragraphs": [
+            {
+              "zh": "五点多到了郑王庙。站在树下，塔尖一直伸到天上。走到塔脚再拍，白色的花纹密密麻麻，连我们身后的空隙都填满了。",
+              "en": "We reached Wat Arun after five. Up close the patterns filled every gap between us and the spires."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-64",
+          "images": [
+            {
+              "imageId": "p-1c1cd44c2ec61f19",
+              "shape": "landscape"
+            },
+            {
+              "imageId": "p-bb7bc1672ffe539c",
+              "shape": "landscape"
+            }
+          ],
+          "layout": "two",
+          "caption": {
+            "zh": "先把塔尖拍全，再挤进塔与塔之间",
+            "en": "First the spire, then the two of us between the towers"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-34",
+          "paragraphs": [
+            {
+              "zh": "两张合照中间，还夹着一张拍照的人。平常我们俩都看着镜头，这回一个人举着手机，另一个人从背后把他也拍了进去。",
+              "en": "Between selfies, one of us took a photo of the other taking a photo. For once we weren’t both looking at the lens."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-77",
+          "images": [
+            {
+              "imageId": "p-2414fbd992e64364",
+              "shape": "square"
+            },
+            {
+              "imageId": "p-37a293849c3116fb",
+              "shape": "square"
+            }
+          ],
+          "layout": "two",
+          "caption": {
+            "zh": "再转个方向，阳光就照了满脸",
+            "en": "Turn around and the sun fills the frame"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-36",
+          "paragraphs": [
+            {
+              "zh": "17:16　背着光　 →　 17:23　拍照的人　 →　 17:26　迎着光",
+              "en": "17:16 Shade → 17:23 Behind the lens → 17:26 Sun"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "id": "text-37",
+          "paragraphs": [
+            {
+              "zh": "大皇宫和郑王庙，真值得专门留一整个上午慢慢看。我们这次逛到傍晚，走到河边，脸上还印着一道影子。",
+              "en": "The palace and Wat Arun deserve a whole morning. We stayed until evening, a stripe of shade still across my face at the river."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-87",
+          "images": [
+            {
+              "imageId": "p-87f32f1f48dc9c2a"
+            }
+          ],
+          "layout": "one",
+          "caption": {
+            "zh": "河边的阳光，把半张脸分成了明暗两截",
+            "en": "Half in shadow by the river"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-39",
+          "paragraphs": [
+            {
+              "zh": "快六点了，码头边还有船过来。接下来一路看过去，岸边先是一座红塔，再往后是高楼，最后一点阳光还挂在楼的一侧。",
+              "en": "Almost six and boats were still pulling in. A red pagoda slipped by, then towers with the last light clinging to one side."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-91",
+          "images": [
+            {
+              "imageId": "p-abf1301c77bc390c",
+              "shape": "landscape"
+            },
+            {
+              "imageId": "p-b23e17accec0fdfe",
+              "shape": "landscape"
+            },
+            {
+              "imageId": "p-ff1b328008d55875",
+              "shape": "landscape"
+            }
+          ],
+          "layout": "three",
+          "caption": {
+            "zh": "从郑王庙一带到 ICONSIAM 附近，天色一点点暖起来",
+            "en": "The light warms on the way from Wat Arun toward ICONSIAM"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-41",
+          "paragraphs": [
+            {
+              "zh": "到了 ICONSIAM，一杯泰茶顶着个高高的透明盖子，旁边还有一只白孔雀。凑近看，它拖在身后的那条长尾巴，全是花。",
+              "en": "At ICONSIAM a tall clear dome crowned my Thai tea. Nearby a white peacock trailed a whole train of flowers."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-95",
+          "images": [
+            {
+              "imageId": "p-7c67aa3448ea0f7c",
+              "shape": "landscape"
+            },
+            {
+              "imageId": "p-3a035fb9611b3b80",
+              "shape": "landscape"
+            }
+          ],
+          "layout": "two",
+          "caption": {
+            "zh": "一杯茶的工夫，从河边逛进了花丛",
+            "en": "From the river to a peacock with a train of flowers"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-day-23",
+      "sectionId": "day-23",
+      "blocks": [
+        {
+          "type": "header",
+          "id": "head-23",
+          "markerLabel": {
+            "zh": "六月",
+            "en": "JUN"
+          },
+          "markerValue": {
+            "zh": "23",
+            "en": "23"
+          },
+          "title": {
+            "zh": "先吃冰，再吃午饭",
+            "en": "Dessert before lunch"
+          },
+          "subtitle": {
+            "zh": "曼谷 · 2023",
+            "en": "Bangkok · 2023"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-44",
+          "paragraphs": [
+            {
+              "zh": "过了十二点，今天的第一件事，给战利品拍照。先把同类的摆在一起，一小堆一小堆拍，看起来好像也没买多少嘛。",
+              "en": "First job after midnight, photograph the haul. In small batches it really didn’t look like we’d bought much."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-103",
+          "images": [
+            {
+              "imageId": "p-bf3e118f34e20318",
+              "shape": "portrait"
+            },
+            {
+              "imageId": "p-ed027f5ef6972663",
+              "shape": "portrait"
+            },
+            {
+              "imageId": "p-8c432aba851144dc",
+              "shape": "portrait"
+            }
+          ],
+          "layout": "three",
+          "caption": {
+            "zh": "00:33 到 00:37，分批亮相",
+            "en": "The haul in batches, just after midnight"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-46",
+          "paragraphs": [
+            {
+              "zh": "两分钟后，把它们全往床上一铺。好吧，收回刚才那句话。",
+              "en": "Two minutes later we spread it all out on the bed. I take that back."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-107",
+          "images": [
+            {
+              "imageId": "p-07b1a338420eeb32"
+            }
+          ],
+          "layout": "one",
+          "caption": {
+            "zh": "零食大合照，终于轮到它们了",
+            "en": "Finally, a group portrait for the snacks"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-48",
+          "paragraphs": [
+            {
+              "zh": "行李盘点　／　照片里还少一样东西。 一只能把它们全装下的箱子。",
+              "en": "One thing missing from this picture. A suitcase big enough to hold it all."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "id": "text-49",
+          "paragraphs": [
+            {
+              "zh": "中午出门，第一碗居然是冰。刨冰堆得尖尖的，旁边配一杯奶茶。半个小时以后，桌上又换成了热腾腾的一锅汤。",
+              "en": "First up at noon, a mountain of shaved ice with milk tea. Half an hour later a steaming pot of soup took its place."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-112",
+          "images": [
+            {
+              "imageId": "p-99da6edc1e61e89e"
+            }
+          ],
+          "layout": "one",
+          "caption": {
+            "zh": "十二点四十一分，甜点先上",
+            "en": "Dessert first at 12.41"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-51",
+          "paragraphs": [
+            {
+              "zh": "午餐时间表　✎　12:41 刨冰和奶茶　→　13:14 才轮到第一盘菜。",
+              "en": "12:41 Shaved ice and tea → 13:14 The first savory dish"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-113",
+          "images": [
+            {
+              "imageId": "p-6b1a3adb28240b3c",
+              "shape": "landscape"
+            },
+            {
+              "imageId": "p-4f2c323e9885fc6a",
+              "shape": "landscape"
+            },
+            {
+              "imageId": "p-1c6587cc5d2ea340",
+              "shape": "landscape"
+            },
+            {
+              "imageId": "p-3600156080fd49f0",
+              "shape": "landscape"
+            }
+          ],
+          "layout": "four",
+          "caption": {
+            "zh": "一点一刻左右，午饭才算正式开始",
+            "en": "Lunch gets going around a quarter past one"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-53",
+          "paragraphs": [
+            {
+              "zh": "下午经过 Erawan，白墙被太阳照得发亮。再翻到晚上，整条路都挤满了车，红色的尾灯一直接到远处。",
+              "en": "Erawan’s white walls gleamed in the afternoon. By evening the street was a long line of red taillights."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-119",
+          "images": [
+            {
+              "imageId": "p-fbfc07da7db0ff1d"
+            }
+          ],
+          "layout": "one",
+          "caption": {
+            "zh": "下午三点的蓝天，连一丝凉意都看不出来",
+            "en": "A three o’clock sky that looks every bit as hot as it was"
+          }
+        },
+        {
+          "type": "gallery",
+          "id": "scene-122",
+          "images": [
+            {
+              "imageId": "p-8ad0c929c716aca2"
+            }
+          ],
+          "layout": "one",
+          "caption": {
+            "zh": "七点半，曼谷的车尾灯排起了长队",
+            "en": "A queue of taillights at half past seven"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-56",
+          "paragraphs": [
+            {
+              "zh": "八点多，隔着一排黑黢黢的屋顶，看见了水门寺的大佛。只露出金色的头和肩，旁边一座塔亮得雪白。大佛看到了，水门寺里面和卧佛寺都留给下次。",
+              "en": "After eight we saw the golden head and shoulders of Wat Paknam’s Buddha above the roofs. The temple itself and Wat Pho can wait until next time."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-123",
+          "images": [
+            {
+              "imageId": "p-8b4c144424040d12",
+              "shape": "square"
+            },
+            {
+              "imageId": "p-d6b3d4f05471b684",
+              "shape": "square"
+            }
+          ],
+          "layout": "two",
+          "caption": {
+            "zh": "拍完远处的一金一白，一分钟后又拍回我俩",
+            "en": "A minute after the gold and white lights, back to us"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-58",
+          "paragraphs": [
+            {
+              "zh": "这趟最大的惊喜是 ICONSIAM。明明已经逛了那么多商场，到了这里还是觉得，怎么能这么大、这么好逛！从 ICONSIAM 坐上往摩天轮夜市方向去的公交船，总算又吹到了湄南河上的风。",
+              "en": "ICONSIAM surprised me most. After all that shopping, how could there still be so much to see? We caught a public boat toward the Ferris wheel and felt the river breeze again."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "id": "scene-126",
+          "images": [
+            {
+              "imageId": "p-49c4d6ff6e406617",
+              "shape": "landscape"
+            },
+            {
+              "imageId": "p-c1780475d69a5f73",
+              "shape": "landscape"
+            }
+          ],
+          "layout": "two",
+          "caption": {
+            "zh": "往摩天轮夜市的方向看，再回头看亮了灯的河岸",
+            "en": "Looking toward the Ferris wheel and back at the illuminated riverfront"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-60",
+          "paragraphs": [
+            {
+              "zh": "摩天轮倒是在河上看得清清楚楚，夜市终究没逛成。",
+              "en": "We saw the wheel clearly from the water but never made it to the market."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-day-24",
+      "sectionId": "day-24",
+      "blocks": [
+        {
+          "type": "header",
+          "id": "head-24",
+          "markerLabel": {
+            "zh": "六月",
+            "en": "JUN"
+          },
+          "markerValue": {
+            "zh": "24",
+            "en": "24"
+          },
+          "title": {
+            "zh": "又是凌晨三点",
+            "en": "Three in the morning again"
+          },
+          "subtitle": {
+            "zh": "曼谷 · 2023",
+            "en": "Bangkok · 2023"
+          }
+        },
+        {
+          "type": "prose",
+          "id": "text-62",
+          "paragraphs": [
+            {
+              "zh": "回程的飞机凌晨 3:15 从曼谷起飞，早上 8:30 到上海。来的时候两点一刻，走的时候三点一刻，两头都赶在半夜。",
+              "en": "Out of Bangkok at 03:15, back in Shanghai at 08:30. A quarter past two on arrival, a quarter past three on departure. Two very late nights."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "id": "text-63",
+          "paragraphs": [
+            {
+              "zh": "下次来曼谷　☐ 卧佛寺　 ☐ 水门寺　 ☐ 摩天轮夜市　 ☐ Terminal 21",
+              "en": "Next time　☐ Wat Pho　☐ Wat Paknam　☐ Asiatique　☐ Terminal 21"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "id": "text-64",
+          "paragraphs": [
+            {
+              "zh": "暹罗智选假日酒店可以再选。想逛街就把 Central Village 奥莱和班塔通路圈起来。王权免税店嘛，名字听着诱人，其实没那么便宜。",
+              "en": "I’d stay at Holiday Inn Express Bangkok Siam again. Circle Central Village and Banthat Thong Road for shopping. King Power sounds tempting but isn’t all that cheap."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "id": "text-65",
+          "paragraphs": [
+            {
+              "zh": "充电宝要带，防晒霜更要带。要是出门前又嫌包重，就翻回去看一眼郑王庙那张被晒得金灿灿的合照。",
+              "en": "Pack a power bank and, above all, sunscreen. If the bag feels heavy, take another look at those golden faces at Wat Arun."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "id": "text-66",
+          "paragraphs": [
+            {
+              "zh": "四天还是不够用。下次来，想把卧佛寺补上，再给河边留一个不用赶飞机的晚上。",
+              "en": "Four days weren’t enough. Next time, Wat Pho and an evening by the river with no plane to catch."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
