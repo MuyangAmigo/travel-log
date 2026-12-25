@@ -73,11 +73,12 @@ The index pairs a serif masthead with an illustrated flight path and a
 postmark spanning the registered travel years. The illustration hides on phones.
 Inter remains the interface typeface.
 
-Country buttons show flag emoji, localized names and counts. At 1000px and
+Country buttons show flag emoji, localized names and counts in parentheses. At 1000px and
 below a native country picker sits beside the year picker. Use the trip start
 year for filtering. Each set of counts reflects the other filter and zero-result
-options are disabled. The result row provides a count, a clear action when
-filtered, and the existing publication and travel-date sorts. When adding a
+options are disabled. Keep the filters on one row above the gallery. Each picker
+resets independently with its All option. The bottom dock holds the publication
+and travel-date sort menu. When adding a
 country, include its flag and translations in
 [`index-filters.ts`](site/src/lib/index-filters.ts).
 
