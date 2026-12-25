@@ -2,6 +2,7 @@
 
 import { Children, useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
+import type { indexFilters } from "@/lib/index-filters";
 import type { Locale } from "@/lib/trips";
 import ThemeToggle from "@/components/ThemeToggle";
 
@@ -12,6 +13,7 @@ interface Props {
   children: ReactNode;
   locale: Locale;
   publishedOrder: number[];
+  filters: ReturnType<typeof indexFilters>;
   languageSwitcher: ReactNode;
   labels: {
     group: string;
@@ -41,6 +43,7 @@ export default function IndexViewSwitcher({
   children,
   locale,
   publishedOrder,
+  filters: { entries, options, years },
   languageSwitcher,
   labels,
 }: Props) {
@@ -76,14 +79,63 @@ export default function IndexViewSwitcher({
     }
   }
 
+  const [country, setCountry] = useState("");
+  const [year, setYear] = useState("");
+  const zh = locale === "zh";
   const cards = Children.toArray(children);
+  const order = sort === "recent-publication" ? publishedOrder : entries.map((_, i) => i);
+  const matches = (place: string, date: string) => (i: number) =>
+    (!place || entries[i].country === place) && (!date || entries[i].year === date);
+  const countFor = (place: string, date: string) => order.filter(matches(place, date)).length;
+  const visible = order.filter(matches(country, year));
+  const places = [{ value: "", label: zh ? "全部" : "All" }, ...options]
+    .map(option => ({ ...option, count: countFor(option.value, year) }));
+  const countryLabel = zh ? "国家" : "Country";
 
   return (
     <>
+      <div className="index-filters">
+        <div className="country-tabs" role="group" aria-label={countryLabel}>
+          {places.map(({ value, label, count }) => (
+            <button key={value} type="button" aria-pressed={country === value}
+              disabled={!count} onClick={() => setCountry(value)}>
+              {label} <sup>{count}</sup>
+            </button>
+          ))}
+        </div>
+        <select className="country-picker" aria-label={countryLabel} value={country}
+          onChange={event => setCountry(event.target.value)}>
+          {places.map(({ value, label, count }) => (
+            <option key={value} value={value} disabled={!count}>
+              {value ? label : zh ? "全部国家" : "All countries"} ({count})
+            </option>
+          ))}
+        </select>
+        <select aria-label={zh ? "出游年份" : "Travel year"} value={year}
+          onChange={event => setYear(event.target.value)}>
+          <option value="">{zh ? "全部年份" : "All years"} ({countFor(country, "")})</option>
+          {years.map(value => {
+            const count = countFor(country, value);
+            return <option key={value} value={value} disabled={!count}>{value} ({count})</option>;
+          })}
+        </select>
+      </div>
+      <div className="index-results">
+        <span role="status">{visible.length} {zh ? "篇手记" : visible.length === 1 ? "entry" : "entries"}</span>
+        {(country || year) && (
+          <button type="button" onClick={() => { setCountry(""); setYear(""); }}>
+            {zh ? "清除筛选" : "Clear"}
+          </button>
+        )}
+        <select aria-label={labels.sortBy} value={sort} onChange={event => {
+          if (isIndexSort(event.target.value)) selectSort(event.target.value);
+        }}>
+          <option value="recent-publication">{labels.recentPublication}</option>
+          <option value="travel-date">{labels.travelDate}</option>
+        </select>
+      </div>
       <div className="trip-grid" data-view={view}>
-        {sort === "recent-publication"
-          ? publishedOrder.map((index) => cards[index])
-          : cards}
+        {visible.map(index => cards[index])}
       </div>
 
       <aside className="index-controls" aria-label={labels.controls}>
@@ -122,37 +174,6 @@ export default function IndexViewSwitcher({
           </button>
         </div>
         <span className="control-divider" aria-hidden="true" />
-        <button
-          type="button"
-          className="index-sort-button"
-          popoverTarget="index-sort-options"
-          aria-label={`${labels.sortBy}: ${sort === "travel-date" ? labels.travelDate : labels.recentPublication}`}
-          title={`${labels.sortBy}: ${sort === "travel-date" ? labels.travelDate : labels.recentPublication}`}
-        >
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M4 6h16M4 12h11M4 18h6" />
-          </svg>
-        </button>
-        <div id="index-sort-options" className="index-sort-options" popover="auto" role="group" aria-label={labels.sortBy}>
-          <label>
-            <input
-              type="radio"
-              name="trip-sort"
-              checked={sort === "travel-date"}
-              onChange={() => selectSort("travel-date")}
-            />
-            {labels.travelDate}
-          </label>
-          <label>
-            <input
-              type="radio"
-              name="trip-sort"
-              checked={sort === "recent-publication"}
-              onChange={() => selectSort("recent-publication")}
-            />
-            {labels.recentPublication}
-          </label>
-        </div>
         <ThemeToggle locale={locale} />
         <button
           type="button"
