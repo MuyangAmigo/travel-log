@@ -657,7 +657,7 @@ svg:not(:root),
   --filter-accent: #c82449;
 }
 :root[data-theme="dark"] .index-wrap { --filter-accent: #ff879c; }
-.index-filters, .index-results, .country-tabs {
+.index-filters, .country-tabs {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -666,6 +666,7 @@ svg:not(:root),
   font-variant-numeric: tabular-nums;
 }
 .index-filters {
+  margin-bottom: 20px;
   justify-content: space-between;
   flex-wrap: wrap;
   border-bottom: 1px solid var(--border-subtle);
@@ -673,17 +674,17 @@ svg:not(:root),
 }
 .country-tabs {
   flex-wrap: wrap;
-  gap: 0 clamp(12px, 1.8vw, 30px);
+  gap: 0 clamp(12px, 1.5vw, 24px);
 }
 .country-tabs button {
   position: relative;
   white-space: nowrap;
   font-weight: calc(500 - var(--font-weight-reduction));
 }
-.country-tabs sup { color: var(--palette-text-secondary); }
+.country-tabs span { font-size: 0.9em; color: var(--palette-text-secondary); }
 .index-filters .country-tabs button:disabled { opacity: .5; cursor: default; }
 .country-tabs button[aria-pressed="true"],
-.country-tabs button:enabled:hover, .index-results button { color: var(--filter-accent); }
+.country-tabs button:enabled:hover { color: var(--filter-accent); }
 .country-tabs button[aria-pressed="true"]::after {
   content: "";
   position: absolute;
@@ -693,14 +694,7 @@ svg:not(:root),
   border-radius: 70% 40% 60% 30%;
   transform: rotate(-3deg);
 }
-.index-results {
-  color: var(--palette-text-secondary);
-  font-size: 13px;
-  min-height: 56px;
-  flex-wrap: wrap;
-}
-.index-results select { margin-left: auto; }
-.index-filters :is(select, button), .index-results :is(select, button) {
+.index-filters :is(select, button) {
   min-height: 44px;
   cursor: pointer;
 }
@@ -720,7 +714,6 @@ svg:not(:root),
 @media (max-width: 640px) {
   .index-flight { display: none; }
   .index-filters select { padding-inline: 6px; font-size: 13px; }
-  .index-results { gap: 6px; font-size: 12px; }
 }
 .index-brand {
   display: inline-flex;
@@ -780,6 +773,7 @@ svg:not(:root),
 .index-controls .lang-switch a,
 .index-controls .index-view-switch button,
 .index-controls .theme-toggle,
+.index-sort-button,
 .index-more-button {
   display: inline-flex;
   align-items: center;
@@ -790,6 +784,7 @@ svg:not(:root),
   border-radius: var(--ab-radius-sm);
 }
 .index-controls .theme-toggle,
+.index-sort-button,
 .index-more-button {
   flex-shrink: 0;
   border: 0;
@@ -806,17 +801,28 @@ svg:not(:root),
   box-shadow: none;
 }
 .index-more-button:hover,
+.index-sort-button:hover,
 .index-controls .theme-toggle:hover {
   background: var(--palette-surface-muted);
   color: var(--palette-text-primary);
   box-shadow: none;
 }
-.index-more-button svg {
+.index-more-button svg,
+.index-sort-button svg {
   width: 20px;
   height: 20px;
+}
+.index-more-button svg {
   fill: currentColor;
 }
-.index-more-options {
+.index-sort-button svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+.index-more-options,
+.index-sort-options {
   position: fixed;
   inset: auto auto calc(92px + env(safe-area-inset-bottom)) 50%;
   transform: translateX(-50%);
@@ -841,8 +847,27 @@ svg:not(:root),
 .index-more-options a:hover {
   background: var(--palette-surface-muted);
 }
+.index-sort-options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: var(--ab-radius-sm);
+  font-family: var(--font-ui);
+  font-size: 14px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.index-sort-options label:hover {
+  background: var(--palette-surface-muted);
+}
+.index-sort-options input {
+  accent-color: var(--palette-bg-primary-core);
+}
 .index-brand:focus-visible,
 .index-controls a:focus-visible,
+.index-sort-button:focus-visible,
 .index-more-button:focus-visible {
   outline: 2px solid var(--palette-bg-primary-core);
   outline-offset: 3px;
@@ -1328,7 +1353,8 @@ svg:not(:root),
     border-radius: 0;
     box-shadow: none;
   }
-  .index-more-options {
+  .index-more-options,
+  .index-sort-options {
     inset: auto 16px calc(76px + env(safe-area-inset-bottom)) auto;
     transform: none;
   }
@@ -1448,6 +1474,7 @@ svg:not(:root),
   .index-controls .lang-switch a,
   .index-controls .index-view-switch button,
   .index-controls .theme-toggle,
+  .index-sort-button,
   .index-more-button {
     width: 40px;
   }

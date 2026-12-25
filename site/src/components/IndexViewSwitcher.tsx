@@ -99,7 +99,7 @@ export default function IndexViewSwitcher({
           {places.map(({ value, label, count }) => (
             <button key={value} type="button" aria-pressed={country === value}
               disabled={!count} onClick={() => setCountry(value)}>
-              {label} <sup>{count}</sup>
+              {label} <span>({count})</span>
             </button>
           ))}
         </div>
@@ -120,20 +120,9 @@ export default function IndexViewSwitcher({
           })}
         </select>
       </div>
-      <div className="index-results">
-        <span role="status">{visible.length} {zh ? "篇手记" : visible.length === 1 ? "entry" : "entries"}</span>
-        {(country || year) && (
-          <button type="button" onClick={() => { setCountry(""); setYear(""); }}>
-            {zh ? "清除筛选" : "Clear"}
-          </button>
-        )}
-        <select aria-label={labels.sortBy} value={sort} onChange={event => {
-          if (isIndexSort(event.target.value)) selectSort(event.target.value);
-        }}>
-          <option value="recent-publication">{labels.recentPublication}</option>
-          <option value="travel-date">{labels.travelDate}</option>
-        </select>
-      </div>
+      <span className="sr-only" role="status">
+        {visible.length} {zh ? "篇手记" : visible.length === 1 ? "entry" : "entries"}
+      </span>
       <div className="trip-grid" data-view={view}>
         {visible.map(index => cards[index])}
       </div>
@@ -174,6 +163,37 @@ export default function IndexViewSwitcher({
           </button>
         </div>
         <span className="control-divider" aria-hidden="true" />
+        <button
+          type="button"
+          className="index-sort-button"
+          popoverTarget="index-sort-options"
+          aria-label={`${labels.sortBy}: ${sort === "travel-date" ? labels.travelDate : labels.recentPublication}`}
+          title={`${labels.sortBy}: ${sort === "travel-date" ? labels.travelDate : labels.recentPublication}`}
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h11M4 18h6" />
+          </svg>
+        </button>
+        <div id="index-sort-options" className="index-sort-options" popover="auto" role="group" aria-label={labels.sortBy}>
+          <label>
+            <input
+              type="radio"
+              name="trip-sort"
+              checked={sort === "travel-date"}
+              onChange={() => selectSort("travel-date")}
+            />
+            {labels.travelDate}
+          </label>
+          <label>
+            <input
+              type="radio"
+              name="trip-sort"
+              checked={sort === "recent-publication"}
+              onChange={() => selectSort("recent-publication")}
+            />
+            {labels.recentPublication}
+          </label>
+        </div>
         <ThemeToggle locale={locale} />
         <button
           type="button"
