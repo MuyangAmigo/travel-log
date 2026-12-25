@@ -69,32 +69,29 @@ dismissal.
 
 ### Unified travel cards
 
-Gallery mode retains the wide, photography-first grid and overlaid privacy
-badges. Each gallery link is one rounded, theme-aware card: an edge-to-edge photo
-above a padded text panel, with a shared surface and shadow rather than a
-separately floating image. List mode uses the same rounded surface and shadow in
-a centered 1040px content column. Each horizontal card has a 220px-wide photo
-flush with its left, top, and bottom edges, clipped by the card's outer corners.
-Photos use cover cropping to fill the row height; only the text panel is padded.
-Cards have spacing instead of row separators.
+The index pairs a serif masthead with an illustrated flight path and a
+postmark spanning the registered travel years. The illustration hides on phones.
+Inter remains the interface typeface.
 
-| Detail | Gallery | List |
-|--------|---------|------|
-| Shared container | 20px outer radius, theme-aware surface, one card shadow | Same |
-| Photo | Full-width top edge, square on desktop and 4:3 on phones | Full-height left edge, 220px wide with a 165px minimum height on desktop |
-| Text padding | 18px top, 20px sides and bottom | 24px vertically, 28px horizontally |
-| Phone layout | Image above text | Horizontal; image width `clamp(88px, 24vw, 116px)` and text padding `16px 12px` at 640px and below |
-| Separation | Existing responsive grid gutters | 20px between cards; no row dividers |
+Country buttons show flag emoji, localized names and counts. At 1000px and
+below a native country picker sits beside the year picker. Use the trip start
+year for filtering. Each set of counts reflects the other filter and zero-result
+options are disabled. The result row provides a count, a clear action when
+filtered, and the existing publication and travel-date sorts. When adding a
+country, include its flag and translations in
+[`index-filters.ts`](site/src/lib/index-filters.ts).
 
-The outer card clips the image corners. Do not add separate photo rounding,
-image shadows, or an inset margin to list photos. The whole link gets the hover
-shadow; image zoom remains clipped to its photo region. Keyboard focus remains
-visible outside the card, and reduced-motion preferences disable transitions.
+Gallery entries have equal prominence, including the first result. Clip each
+image to its own rounded, shadowed frame and place the serif title, location
+and complete date range directly on the canvas below. Keep gallery photos
+square on desktop and 4:3 on phones. Overlay privacy badges on the images.
 
-Location and the complete authored date range sit below each title; list-mode
-privacy labels are quiet inline metadata. Phone rows use smaller thumbnails and
-wrapping metadata. These index-specific rules supersede the original generic
-marketplace header and layout guidance below; font tokens remain unchanged.
+List mode keeps the centered 1040px column, rounded horizontal cards, inline
+privacy labels and subtitles. A 220px-wide photo fills the left edge with a
+165px minimum height on desktop. Pad the text by 24px vertically and 28px
+horizontally. At 640px and below use a `clamp(88px, 24vw, 116px)` thumbnail and
+16px by 12px text padding. Keep keyboard focus visible outside each link and
+disable transitions for reduced motion.
 
 ### Ambient index palette
 

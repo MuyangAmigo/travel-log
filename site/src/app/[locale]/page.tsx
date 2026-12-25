@@ -1,3 +1,4 @@
+import { indexFilters } from "@/lib/index-filters";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { trips, publishedTripOrder, locales, dict, type Locale } from "@/lib/trips";
@@ -30,14 +31,16 @@ export default async function LocaleHome({
   if (!locales.includes(locale as Locale)) notFound();
   const loc = locale as Locale;
   const t = dict[loc];
+  const filters = indexFilters(trips, loc);
 
   return (
     <main className="index-wrap">
-      <SiteHeader locale={loc} index />
+      <SiteHeader locale={loc} index years={filters.years} />
 
       <IndexViewSwitcher
         locale={loc}
         publishedOrder={publishedTripOrder}
+        filters={filters}
         languageSwitcher={<LanguageSwitcher current={loc} />}
         labels={{
           group: t.viewSwitcher,
