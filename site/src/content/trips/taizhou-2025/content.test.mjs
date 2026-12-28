@@ -52,8 +52,8 @@ test("Taizhou stays private with the approved name, dates and P023 scene-setting
   assert.equal(meta.date, "2025-04-12");
   assert.equal(meta.dateRange, "2025.04.12 — 04.13");
   assert.deepEqual(meta.title, {
-    zh: "台州：一夜灯海，一寺春光",
-    en: "Taizhou: Stage Lights and Temple Spring",
+    zh: "一夜灯海，一寺春光",
+    en: "Stage Lights and Spring at the Temple",
   });
   assert.equal(document.metadata.coverImageId, "p023");
   assert.equal(meta.coverImage, "https://junjieblob.blob.core.windows.net/images/travel/taizhou-2025/p023.webp");

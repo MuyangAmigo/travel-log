@@ -28,8 +28,8 @@ test("Changsha preserves the approved private bilingual identity with the reques
   assert.equal(document.metadata.private, true);
   assert.equal(document.metadata.style, "classic");
   assert.deepEqual(document.metadata.title, {
-    zh: "岳麓听风，星城寻梦",
-    en: "Yuelu Breezes, Changsha Dreams",
+    zh: "从老街走到岳麓书院",
+    en: "From the Old Lanes to Yuelu Academy",
   });
   assert.deepEqual(blocks[0].title, document.metadata.title);
   assert.equal(document.metadata.coverImageId, "cover-chayan-7141");

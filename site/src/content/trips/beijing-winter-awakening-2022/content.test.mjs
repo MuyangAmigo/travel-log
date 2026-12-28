@@ -44,8 +44,8 @@ test("Beijing uses the approved private bilingual identity and cross-year dates"
   assert.equal(document.metadata.private, true);
   assert.equal(document.metadata.style, "photo-story");
   assert.deepEqual(document.metadata.title, {
-    zh: "北京，重新出门的冬天",
-    en: "Beijing, a Winter Back Outside",
+    zh: "重新出门的冬天，从天坛走到故宫",
+    en: "Back Outside in Winter, from Temple to Palace",
   });
   assert.deepEqual(blocks[0].title, document.metadata.title);
   assert.equal(document.metadata.coverImageId, "b100");
@@ -133,7 +133,7 @@ test("Beijing fills matched thumbnail frames without padding and preserves impor
   assert.match(css, /^\.presentation\[data-trip-style="photo-story"\]:has\(:global\(\[data-trip-document="beijing-winter-awakening-2022"\]\)\) \{/m);
   const scoped = css.slice(css.lastIndexOf('.presentation[data-trip-style="photo-story"]:has(:global([data-trip-document="beijing-winter-awakening-2022"]))'));
   assert.match(scoped, /& :global\(\.trip-cover-image\) \{\s*object-position: center top;/);
-  const indexCss = readFileSync(resolve(directory, "../../../app/globals.css"), "utf8");
+  const indexCss = readFileSync(resolve(directory, "../../../app/globals.css"), "utf8").replaceAll("\r\n", "\n");
   assert.ok(indexCss.includes(
     '.trip-card:is([href$="/trips/beijing-winter-awakening-2022"], [href$="/trips/beijing-winter-awakening-2022/"]) .tc-media img {\n  object-position: center top;\n}'
   ));

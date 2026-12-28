@@ -5,7 +5,7 @@
     "date": "2025-04-12",
     "dateRange": "2025.04.12 — 04.13",
     "coverImageId": "p023",
-    "title": { "zh": "台州：一夜灯海，一寺春光", "en": "Taizhou: Stage Lights and Temple Spring" },
+    "title": { "zh": "一夜灯海，一寺春光", "en": "Stage Lights and Spring at the Temple" },
     "subtitle": { "zh": "为凤凰传奇而来，把第二天留给国清寺", "en": "Here for Phoenix Legend, with the next afternoon at Guoqing Temple" },
     "location": { "zh": "浙江 · 台州 · 天台", "en": "Taizhou & Tiantai, Zhejiang" },
     "private": true
@@ -68,7 +68,7 @@
     {
       "id": "cover", "sectionId": "overview",
       "blocks": [
-        { "id": "cover-title", "type": "cover", "backgroundImageId": "p023", "eyebrow": { "zh": "浙江 · 台州", "en": "TAIZHOU · ZHEJIANG" }, "title": { "zh": "台州：一夜灯海，一寺春光", "en": "Taizhou: Stage Lights and Temple Spring" }, "subtitle": { "zh": "为凤凰传奇而来，把第二天留给国清寺", "en": "Here for Phoenix Legend, with the next afternoon at Guoqing Temple" }, "date": { "zh": "2025 年 4 月 12 日 — 4 月 13 日", "en": "12–13 April 2025" }, "intro": { "zh": "一晚的灯海，接着一下午的春光。", "en": "An evening of stage lights, followed by an afternoon of spring." }, "separators": true }
+        { "id": "cover-title", "type": "cover", "backgroundImageId": "p023", "eyebrow": { "zh": "浙江 · 台州", "en": "TAIZHOU · ZHEJIANG" }, "title": { "zh": "一夜灯海，一寺春光", "en": "Stage Lights and Spring at the Temple" }, "subtitle": { "zh": "为凤凰传奇而来，把第二天留给国清寺", "en": "Here for Phoenix Legend, with the next afternoon at Guoqing Temple" }, "date": { "zh": "2025 年 4 月 12 日 — 4 月 13 日", "en": "12–13 April 2025" }, "intro": { "zh": "一晚的灯海，接着一下午的春光。", "en": "An evening of stage lights, followed by an afternoon of spring." }, "separators": true }
       ]
     },
     {

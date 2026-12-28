@@ -100,7 +100,8 @@ Selecting `photo-story` alone does not apply those rules to a new trip.
 
 ## Trip identity
 
-- Give every trip a distinctive editorial name based on its actual character, such as `在成都，慢慢耍` or `曼谷热浪漫游`.
+- Give every trip a distinctive editorial name grounded in the experience, such as `看熊猫，吃火锅，慢慢耍` or `水巷墨香`.
+- Keep destination names in the localized location field shown below the card title. Use a local scene, landmark, food, or experience to give the title a sense of place.
 - Do not use generic duration phrases such as `四天三夜`, `Four Days, Three Nights`, or similar wording as the listing or cover title.
 - The localized listing title and the inner cover title must express the same trip name.
 - Dates belong in `date` and `dateRange`, not in the title.
