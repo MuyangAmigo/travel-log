@@ -5,7 +5,7 @@
     "date": "2025-09-01",
     "dateRange": "2025.09.01 — 09.09",
     "coverImageId": "img-4955",
-    "title": { "zh": "悉尼 · 先安顿，再漫游", "en": "Sydney · Settle In, Then Wander" },
+    "title": { "zh": "安顿好妹妹，再沿着海岸走", "en": "Settling My Sister In, Then Walking the Coast" },
     "subtitle": { "zh": "从帮妹妹整理宿舍，到校园、港湾与海岸步道", "en": "Helping my sister settle in, then exploring campus, harbour and coast" },
     "location": { "zh": "澳大利亚 · 悉尼", "en": "Sydney, Australia" },
     "private": true
@@ -78,7 +78,7 @@
     {
       "id": "cover", "sectionId": "overview",
       "blocks": [
-        { "id": "cover-title", "type": "cover", "backgroundImageId": "img-4955", "eyebrow": { "zh": "澳大利亚 · 悉尼", "en": "AUSTRALIA · SYDNEY" }, "title": { "zh": "悉尼 · 先安顿，再漫游", "en": "Sydney · Settle In, Then Wander" }, "subtitle": { "zh": "先把生活安排好，再走向海港和海边", "en": "First the everyday tasks, then the harbour and the coast" }, "date": { "zh": "2025 年 9 月 1 日 — 9 月 9 日", "en": "1–9 September 2025" }, "intro": { "zh": "妹妹在新南威尔士大学读书。这趟旅行，我们先帮她安顿住处，再慢慢走进悉尼。", "en": "My younger sister was studying at UNSW. We began by helping her settle in, then took time to explore Sydney." }, "separators": true }
+        { "id": "cover-title", "type": "cover", "backgroundImageId": "img-4955", "eyebrow": { "zh": "澳大利亚 · 悉尼", "en": "AUSTRALIA · SYDNEY" }, "title": { "zh": "安顿好妹妹，再沿着海岸走", "en": "Settling My Sister In, Then Walking the Coast" }, "subtitle": { "zh": "先把生活安排好，再走向海港和海边", "en": "First the everyday tasks, then the harbour and the coast" }, "date": { "zh": "2025 年 9 月 1 日 — 9 月 9 日", "en": "1–9 September 2025" }, "intro": { "zh": "妹妹在新南威尔士大学读书。这趟旅行，我们先帮她安顿住处，再慢慢走进悉尼。", "en": "My younger sister was studying at UNSW. We began by helping her settle in, then took time to explore Sydney." }, "separators": true }
       ]
     },
     {

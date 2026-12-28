@@ -21,8 +21,8 @@ test("Sanya retains the approved private bilingual identity, travel dates and us
   assert.equal(document.metadata.style, "photo-story");
   assert.equal(document.metadata.coverImageId, "p-b354a787d58ac2d0");
   assert.deepEqual(document.metadata.title, {
-    zh: "三亚，冬日暖阳",
-    en: "Sanya, Winter in the Sun",
+    zh: "和家人去海边过个暖冬",
+    en: "A Winter Escape to the Sea with Family",
   });
   assert.deepEqual(blocks[0].title, document.metadata.title);
   assert.equal(blocks[0].backgroundImageId, document.metadata.coverImageId);

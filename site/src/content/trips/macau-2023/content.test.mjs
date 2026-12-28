@@ -30,8 +30,8 @@ test("Macau uses the approved private bilingual identity, corrected 2023 dates a
   assert.equal(document.metadata.private, true);
   assert.equal(document.metadata.style, "photo-story");
   assert.deepEqual(document.metadata.title, {
-    zh: "澳门，拎着购物袋逛小巷",
-    en: "Macau, Side Streets and Shopping Bags",
+    zh: "一碗牛杂，几袋手信",
+    en: "A Bowl of Beef Offal and Bags of Souvenirs",
   });
   assert.deepEqual(blocks[0].title, document.metadata.title);
   assert.equal(blocks[0].backgroundImageId, "m017");

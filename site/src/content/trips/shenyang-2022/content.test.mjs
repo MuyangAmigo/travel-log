@@ -24,8 +24,8 @@ test("Shenyang keeps the approved private bilingual identity, dates and church c
   assert.equal(document.metadata.private, true);
   assert.equal(document.metadata.style, "photo-story");
   assert.deepEqual(document.metadata.title, {
-    zh: "沈阳，把秋天留在红墙与大舞台",
-    en: "Shenyang, Between Red Walls and the Grand Stage",
+    zh: "白天看红墙，晚上看大戏",
+    en: "Palace Walls by Day, a Show after Dark",
   });
   assert.deepEqual(blocks[0].title, document.metadata.title);
   assert.equal(document.metadata.coverImageId, "p-d75069e78469daf3");

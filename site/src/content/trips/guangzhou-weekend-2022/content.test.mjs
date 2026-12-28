@@ -35,8 +35,8 @@ test("Guangzhou preserves its approved private bilingual identity and 2022 evide
   assert.equal(document.metadata.private, true);
   assert.equal(document.metadata.style, "photo-story");
   assert.deepEqual(document.metadata.title, {
-    zh: "广州，把周末交给珠江",
-    en: "Guangzhou, a Weekend by the Pearl River",
+    zh: "把周末交给珠江",
+    en: "A Weekend by the Pearl River",
   });
   assert.deepEqual(blocks[0].title, document.metadata.title);
   assert.equal(document.metadata.coverImageId, "p-89f0cde567165a9f");

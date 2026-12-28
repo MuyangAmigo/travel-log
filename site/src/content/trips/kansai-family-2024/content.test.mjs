@@ -31,7 +31,7 @@ test("private Kansai family trip has matching bilingual titles, cover and six da
   const meta = tripDocumentToMeta(document, (filename) => `test:${filename}`);
   assert.equal(meta.private, true);
   assert.equal(meta.coverImage, "test:p9309.webp");
-  assert.equal(meta.title.en, "Kansai Family Trip — Osaka, Nara, Kyoto & Uji");
+  assert.equal(meta.title.en, "Deer and Matcha Shops with Mom and My Sister");
 });
 
 test("all 85 curated, metadata-stripped photos are in the shared bilingual reading flow", () => {

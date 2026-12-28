@@ -379,7 +379,7 @@ test("validates the migrated Chengdu reference document and both locale sections
   assert.match(source, /269 元 \/ 80 分钟/);
   assert.equal(zhSections.length, 7);
   assert.equal(enSections.length, 7);
-  assert.equal(zhSections[0].label, "在成都，慢慢耍");
+  assert.equal(zhSections[0].label, "看熊猫，吃火锅，慢慢耍");
   assert.equal(enSections[3].label, "Chunxi Road Wanderers · Night");
   assert.equal(enSections[6].marker, "¥ 10K");
 });
@@ -533,7 +533,7 @@ test("preserves the complete bilingual Japan 2023 document and image set", () =>
   assert.equal(document.metadata.private, true);
   assert.equal(document.metadata.coverImageId, "mount-fuji-lake-view");
   assert.equal(document.pages[0].cardVariant, "inset-cover");
-  assert.equal(zhSections[0].label, "富士静景，\n东京热游");
+  assert.equal(zhSections[0].label, "富士山下泡温泉，进城看夜景");
   assert.equal(enSections[11].label, "A Quiet Mountain First, Then Tokyo Packed into the Suitcase");
   assert.match(source, /RMB 19,198\.33/);
   assert.match(source, /5,698\.85 元/);
@@ -602,7 +602,7 @@ test("preserves the complete bilingual Kansai 2024 document and image set", () =
   assert.equal(document.metadata.private, true);
   assert.equal(document.metadata.coverImageId, "cover-2026-08");
   assert.equal(document.pages[0].cardVariant, "inset-cover");
-  assert.equal(zhSections[0].label, "关西 ·\n樱灯、魔法与抹茶");
+  assert.equal(zhSections[0].label, "夜樱、魔法与抹茶");
   assert.equal(enSections[12].label, "Six days, one ledger, many bags");
   assert.match(source, /31,092 CNY/);
   assert.match(source, /8,656 CNY/);
@@ -665,7 +665,7 @@ test("preserves the complete bilingual Seoul 2023 document and image set", () =>
   assert.equal(document.metadata.private, true);
   assert.equal(document.metadata.coverImageId, "cover-2026-08");
   assert.equal(document.pages[0].cardVariant, "inset-cover");
-  assert.equal(zhSections[0].label, "首尔，\n雪坡霓虹跨年夜");
+  assert.equal(zhSections[0].label, "踩雪上南山，在霓虹里跨年");
   assert.equal(enSections[10].label, "Seoul Shops Brilliantly—and Rewards Preparation");
   assert.match(source, /3,500 \/ 3,600 韩币/);
   assert.match(source, /KRW 3,500 \/ 3,600/);
