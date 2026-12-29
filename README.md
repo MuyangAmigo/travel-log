@@ -81,6 +81,9 @@ reuses cached derivatives, and checks an explicit photo-group plan for symmetry,
 complete rows and layout variety. Full prose and photo selections are reviewed
 locally before approval; uploads and publication require separate authorization.
 
+See [local generation, preview checks and image delivery](docs/trip-workflow.md)
+for the command-line workflow after review.
+
 Ask an agent to use `travel-journal` with `PHOTO_DIR: /absolute/path/to/photos`.
 The default outputs are this repository's private bilingual entry and a matching
 offline NoteBrain journal. The Skill guides authoring; it does not automatically

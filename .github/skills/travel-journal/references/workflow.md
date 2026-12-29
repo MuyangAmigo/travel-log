@@ -1,19 +1,10 @@
 # Workflow and persistent artifacts
 
-## Contents
-
-- Evidence and resume protocol
-- Local review and approval
-- Travel Log delivery
-- Offline NoteBrain delivery
-- Script behavior and commands
-
 ## Evidence and resume protocol
 
-Use a unique trip directory in the session's persistent files area. Never
-overwrite another reconstruction. Do not copy the entire source photo tree:
-read it in place; make small review derivatives and only selected final copies.
-Tell the user where the workspace lives. Preserve:
+For a new trip, choose a persistent private workspace outside both repositories.
+Source and workspace must be separate, non-nested directories. Read the source
+in place. Create artifacts as their stages are reached.
 
 | File | Contract |
 | --- | --- |
@@ -22,18 +13,32 @@ Tell the user where the workspace lives. Preserve:
 | `itinerary.json` | Agent-owned v1: chronological days/events, evidence IDs, file/visual/user/document/public-source types, unresolved details |
 | `user-context.json` | Agent-owned v1: user statements/corrections in order, qualifiers and resolutions; never overwrite raw EXIF |
 | `exclusions.json` | Agent-owned v1: excluded IDs and reasons; mirror IDs in `selection.json.exclusions` |
-| `selection.json` | Checker-owned format in `layout.md`; current revision, cover, selected IDs, final ordered rows and layout exceptions |
+| `selection.json` | [Agent-written plan](layout.md#selection-schema) validated by the checker; current revision, cover, selected IDs, final ordered rows and layout exceptions |
 | `draft.md` | Real first-person Chinese journal, with row IDs marking media positions |
 | `review/` | Local complete visual review, using local derivatives; alternatives and full-image access |
 | `assets.json` | Exporter-owned v1 mappings: source IDs/hashes, web filenames/sizes/hashes, offline compositions and their cell geometry |
 | `approval.json` | Agent-owned v1: exact approval text, revision, SHA-256 of draft/selection/cover/user-context, named destinations and separately authorized operations |
 
-For agent-owned JSON use `{ "version": 1, ... }`, document any additional keys
-in the file's associated evidence note, and keep photo/event/row IDs consistent.
-Resume by reading these files and the last approval, not rescanning/researching
-from scratch. Recheck source hashes and invalidate affected evidence/approval
-if source content changes. Regenerate only affected previews/exports.
-If `metadata.json` changes, do not drop existing user corrections/exclusions.
+Use `version: 1` in agent-owned JSON and keep event, photo and row IDs stable.
+On resume, read the latest artifacts, exclusions, corrections and permissions.
+Check source hashes before export or final delivery. Reuse unchanged work.
+
+Track draft and selection revisions independently in `approval.json`. For
+example, draft v4 with a corrected price can use selection v3 and its v3
+`assets.json`. Bind the new approval to both revisions and their hashes. Only
+change `selection.json.revision` when the plan changes. The exporter copies
+that revision and hashes the exact selection file, including whitespace.
+
+| Change | Resume from |
+| --- | --- |
+| Prose or factual correction | Update the user record, evidence, draft, affected totals and review. Reuse the unchanged plan and exports. |
+| Photo, caption, cover or grouping | Update the plan and affected prose. Recheck, re-export and refresh the review. |
+| Changed source bytes | Rescan, inspect changed IDs and revisit affected events and selections. A path-based ID can stay the same when its photo changes. |
+| Upload permission only | Match the approved revision, asset hashes and destination. Continue at upload without reconfirming unchanged content. |
+
+Keep user corrections and exclusions across rescans. Reopen review for material
+changes to approved content, selection, layout, privacy or selected source bytes.
+Preserve earlier approval records and identify exactly what changed.
 
 Use capture EXIF as evidence, not download/mtime dates. Preserve offset,
 subseconds, GPS clock and raw fields. Normalize only with supported timezone
@@ -47,8 +52,9 @@ Every supplied file has a record, including unsupported files and videos.
 Inspect every ready image via all contact sheets, then enlarge selected or
 ambiguous candidates and text. Process unresolved images with available
 tools or surface the block; `error`/`unsupported` is not visual review.
-Verify near-duplicates visually; do not discard different expressions,
-interactions or viewpoints solely from hashes/similarity.
+Compare near-duplicates visually for different expressions and viewpoints.
+Register videos and Live Photo companions separately. If needed, inspect a few
+local frames with ffmpeg. Avoid counting the same moment twice.
 
 Keep unphotographed days. Ask for missing memories; once provided, mark them
 as recollection rather than an unknown gap. Exclude user-identified unrelated
@@ -58,97 +64,78 @@ Public landmark research may use minimal nonsensitive venue clues only.
 
 ## Local review and approval
 
-Generate a local review containing full prose, daily routes, actual selected
-photos/captions/frame treatment, alternatives and duplicate comparisons, stable
-IDs, evidence, undated files and real open questions. Use expandable evidence,
-not an investigation report in the main journal. No remote fonts/maps/analytics.
-Prefer existing browser tools. If HTTP is needed:
+Create `review/index.html` with the full draft, daily routes, captions, cover,
+and ordered groups. Show the uncropped composites and any proposed web crops
+separately. Explain mobile stacking in source order. Include expandable evidence,
+alternatives, duplicate comparisons, undated files, unresolved questions,
+cross-event choices and rhythm exceptions. Make original files available for
+local inspection by ID outside the server. Keep review assets local.
+
+If HTTP is needed, serve only a self-contained review directory. Copy only
+needed review derivatives there. Keep originals, raw EXIF, approval records
+and symlinks to private files outside the served tree.
 
 ```bash
-python3 -m http.server 8765 --bind 127.0.0.1 --directory "$WORKSPACE"
+python3 -m http.server 8765 --bind 127.0.0.1 --directory "$WORKSPACE/review"
 ```
 
-Check readiness, open the actual URL, and keep the server alive only as needed
-for user review (follow runtime background-service rules). Do not expose the
-source root/home directory as HTTP root. Copy only selected readable large
-review derivatives or explicit needed alternatives into the workspace.
-State what could not be inspected when browser tooling is missing.
+Verify readiness and open the page. Stop the server when review ends. State
+what could not be inspected if browser tooling is unavailable.
 
-Show exact final destinations, revision/title/dates/slug, cover, unique photo
-and group counts, private/public state, full/thumbnail treatment and upload path.
-Explain the current Blob access model before upload. Ask explicitly to approve
-the **current journal and selected photos** for the two named local outputs.
-Record approval verbatim and bind it to artifact hashes. Do not infer it from
-silence, small corrections, old plan approval or autonomous mode.
-Content approval alone does not authorize upload/commit/push/PR/deployment.
-Significant later changes require renewed approval of the changed version.
+Show revision, title, dates, slug, cover ID, unique photo and group counts,
+privacy, new/update status and exact output paths. Ask about material unknowns
+before approval. For delivery, request approval for the current story and
+selection for the requested local outputs. Record exact wording, revision and
+hashes in `approval.json`, including the cover's source hash. Track public
+upload to the named path and Git or deployment actions separately. A single
+reply may explicitly authorize several actions. Never infer permission from
+silence or a correction.
 
 ## Travel Log delivery
 
-After content approval, read current repository instructions and examples such
-as `site/src/content/trips/phuket-2026/{meta.ts,zh.tsx,en.tsx}` and
-`macau-2023/content.test.mjs`. Use current helpers/schema rather than freezing
-those examples here.
+Follow [site creation](../../../../AGENTS.md#creation-workflow) and
+[image handling](../../../../AGENTS.md#images-and-azure-blob-storage).
+Write the approved bilingual document to `$WORKSPACE/content.json`.
+Use [local creation and audit](../../../../docs/trip-workflow.md#local-creation)
+to generate the four files and register a new entry. For manual previews use
+the image helper's `--serve` mode with the site's development override. Keep
+the review server separate. Reserve `--upload` for authorized public delivery.
 
-Create `site/src/content/trips/<slug>/{content.json,meta.ts,zh.tsx,en.tsx}`.
-Use `parseTripDocument`, `tripDocumentToMeta`, `createTripLocale`, `SLUG` and
-`img(filename)` as current examples do. Keep directory/document/meta slug
-consistent, bilingual block order and all required images aligned. Preserve
-`metadata.private: true` and resolved meta privacy unless approved otherwise.
-Register the `meta` import and its identifier in the literal `trips` array in
-`site/src/lib/trips.ts`, retaining the import/array/`.sort(...)` form required by
-the editor API's `parseRegisteredTripSlugs`. Add the new slug's confirmed
-first-publication ISO 8601 timestamp with a timezone to `publishedAtBySlug`;
-require a value accepted by `Date.parse`. Publication is a listing property,
-not the travel date or a new TripDocument metadata field. Preserve existing
-first-publication timestamps when updating entries. Check both recent-publication
-and travel-date index sorting, including newly published older journeys.
-The route owns presentation, chapter navigation, scale controller and lightbox;
-never duplicate them.
-Use only supported metadata/gallery fields. Include a named cover, stable
-chapter IDs, nearby prose/photos and expenses only if supplied.
+Before copying or uploading, match `assets.json` fields `revision` and
+`selectionSha256` to the approved selection and verify each file's SHA-256.
+Use only listed files. An export can leave older derivatives on disk.
+The generator checks the [gallery mapping](layout.md#travel-log-mapping).
+For a manual check set `TRIP_SLUG`
+to the approved slug and run from the repository root using the same
+`SKILL_DIR` and `WORKSPACE` as the scan.
 
-Use the approved web derivatives. Production destination:
-`https://junjieblob.blob.core.windows.net/images/travel/<slug>/<filename>`.
-Require explicit upload approval to this destination, explain that these
-images are publicly accessible even for private pages, and stop if that fails
-the user's privacy requirement. Never upload archival originals/EXIF,
-sensitive ticket codes, excluded files or the whole source folder.
-Target subscription `a0adf30d-bf1c-4bff-9a92-b6d937d0154f`
-(`Visual Studio Enterprise Subscription`), resource group `junjieweb`,
-account `junjieblob`, container `images`; pass `--subscription` explicitly on
-**every Azure operation**. The old `scripts/upload-trip-images.sh` omits it.
-Check the target account/group, use non-overwriting uploads, and compare hashes
-before reusing same-name blobs. A failed blob lookup is an error, not proof it
-does not exist. Never print account keys/SAS/credentials.
-Verify every URL returns HTTP 200 **and the intended actual image**, including cover.
-Keep originals/staging outside git; remove only this run's temporary upload copies.
+```bash
+TRIP_DIR="site/src/content/trips/$TRIP_SLUG"
+python3 -B "$SKILL_DIR/scripts/check_layout.py" \
+  --selection "$WORKSPACE/selection.json" --metadata "$WORKSPACE/metadata.json" \
+  --document "$TRIP_DIR/content.json" --assets "$WORKSPACE/assets.json"
+```
 
-No upload authorization/credentials: do not bypass. Prepare safe local files,
-use the existing `local-trip-images.ts` development override if needed
-(`NEXT_PUBLIC_LOCAL_TRIP_SLUG`, `NEXT_PUBLIC_LOCAL_TRIP_IMAGE_ORIGIN`, loopback
-root origin and lowercase-hyphen `.webp` filenames), and report remote assets
-as a delivery dependency. Never claim the production entry is complete/published.
-
-Read DESIGN §12 presentation scope; wire the new slug into required shared
-selectors deliberately. Run checker + current repository tests/build, and
-actual index/both-language/editor-frame previews at all prescribed widths.
-Use the [browser acceptance audit](layout.md#browser-acceptance) directly in each
-page/frame, including deferred preview images; image load errors block delivery.
-Validate private HTML encryption and absence of plaintext route payloads;
-`npm run dev` does not encrypt. Use AGENTS' production base path and safe test
-authentication values, not real secrets or a claim of working sign-in.
-Keep generated Next files/lockfile churn and unrelated changes out of delivery.
+Compare prose and captions with the approved review separately. Run the
+[browser audit](layout.md#browser-acceptance) and the
+[repository checks](../../../../AGENTS.md#validation-and-delivery). Resolve
+failures before claiming completion. A local preview cannot verify remote assets.
 
 ## Offline NoteBrain delivery
 
-Read applicable vault instructions only after the needed access is established.
-Use the approved journal, not a fresh speculative rewrite. Default:
-`Journal/Travel Journal/YYYY-MM-DD-<Chinese-title>-english-slug.md`, using trip start
-date (never today's date for an unknown trip date).
-Follow current vault naming/frontmatter rules; include title, date,
+Default vault is `/Users/junjieli/NoteBrain`. Honor path overrides. Read
+applicable vault instructions and check only matching destination/date entries.
+Do not scan `Notes/Reference` or unrelated journals. Creating an approved new
+journal is separate from syncing published metadata into an existing diary.
+For a sync request follow the vault's sync rules and preserve personal prose.
+
+Use `Journal/Travel Journal/YYYY-MM-DD-<Chinese-title>-english-slug.md`.
+Use the confirmed trip start date, remove punctuation from the filename and
+keep it within the vault limit. Keep the full approved title in the journal.
+Follow current vault naming and frontmatter rules. Include title, date,
 `categories: [Travel]`, lowercase relevant tags, optional confirmed `date_end`.
-Do not overwrite an existing matching note without authorization.
+Report matching notes before overwriting, moving or merging anything. Require
+explicit authorization for the specific change.
 
 Store assets in `Journal/Travel Journal/assets/<slug>/photos/` and `/pairs/`.
 Copy every approved individual original byte-identically, verify SHA-256, and
@@ -158,7 +145,8 @@ symmetry without vault-wide CSS/plugins. For every composite retain relative
 links to each independent original immediately below it.
 Resolve all links from the final note location, percent-encoding paths when
 necessary; ensure offline use without localhost/session paths/Azure.
-Store evidence/manifest under the asset folder, not as duplicate journal notes.
+Keep raw evidence and approval records in the private workspace. Use a local
+asset manifest for offline links and hashes.
 
 Only add a canonical Travel Log URL if the actual published page was verified.
 Otherwise label it prepared locally, not published. Leave existing notes,
@@ -175,7 +163,8 @@ bounded. Hash files once per scan and decode at thumbnail size when possible.
 Save records in sorted relative-path order; IDs depend on relative path, not
 basename, and remain stable unless a source is renamed.
 
-Scan exits **2** with a saved manifest if any file fails; inspect explicit errors.
+Scan exits **2** with a saved manifest on recorded file or metadata errors.
+Check diagnostics. Exit **1** indicates a command failure such as a wrong source root.
 Unsupported files and videos remain registered but are not ready images.
 If ExifTool fails, preserve partial metadata/previews, report the error and fix
 it before claiming complete extraction. Pillow fallback explicitly labels its
@@ -185,10 +174,8 @@ Reusing the workspace with another source root is rejected.
 Export requires a valid selection/metadata and unchanged selected source hashes.
 It creates `web/<photo-id>.webp` (long edge ≤2000px), uncropped `groups/<row-id>.jpg`
 with identical contained cells, and `assets.json`; reruns reuse matching outputs.
-It does not upload, create final notes, approve a draft, generate CSS thumbnails
-or claim browser checks. Copy group files for local notes; map web files via
-`img`. If review uses a CSS crop, show that treatment separately from the
-uncropped offline composite.
+Only selected images are transcoded. Web derivatives are metadata-free.
+Offline composites use contained cells even for rows marked for web cropping.
 
 Run bundled checks without installing the site:
 

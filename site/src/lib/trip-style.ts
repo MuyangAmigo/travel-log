@@ -31,3 +31,19 @@ export function resolveTripStyle(value: unknown): TripStyle {
     `Unsupported trip style ${received} (type: ${typeof value}). Supported styles: ${TRIP_STYLE_IDS.join(", ")}.`,
   );
 }
+
+// Explicit opt-ins preserve the published layout of other Photo Story entries.
+// "axis" keeps the original gallery width, "wide" also centers galleries,
+// and "contained" adds equal, uncropped frames and responsive group layouts.
+export const photoStoryLayouts = new Map<string, "axis" | "wide" | "contained">([
+  ["phuket-2026", "axis"],
+  ["kansai-2025", "wide"],
+  ["kansai-family-2024", "wide"],
+  ["jiuzhaigou-2024", "wide"],
+  ["macau-2023", "wide"],
+  ["beijing-winter-awakening-2022", "wide"],
+  ["sanya-winter-sun-2023", "wide"],
+  ["guangzhou-weekend-2022", "wide"],
+  ["shenyang-2022", "contained"],
+  ["bangkok-2023", "contained"],
+]);
