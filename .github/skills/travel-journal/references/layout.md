@@ -1,16 +1,9 @@
 # Layout contract
 
-## Contents
-
-- Selection schema
-- Symmetry and rhythm gates
-- Travel Log mapping
-- Browser acceptance
-
 ## Selection schema
 
-Keep this intermediate file **outside the final repositories**. It is not a
-TripDocument. Copy the structure, not the example facts/IDs.
+Keep `selection.json` in the workspace. Replace the sample facts and IDs.
+Only map schema-supported fields into the site document.
 
 ```json
 {
@@ -44,15 +37,12 @@ TripDocument. Copy the structure, not the example facts/IDs.
 }
 ```
 
-Require each selected ID exactly once in rows; do not select byte-identical
-copies under different IDs. Use `selected` as the unique
-curation set, `selectionRows` as final reading order, and `coverId` as a separate
-reuse of an image in that set. Record other cover-only use explicitly by extending
-the plan and checker before approval, not by slipping an extra image into output.
-Store alternatives, comparison notes and source confidence in `analysis.json`.
-Every selected caption has nonempty `zh`/`en`. Every row has a concrete
-composition reason. Use ISO dates backed by evidence/correction; undated material
-stays out until placed by evidence or the user.
+Use `selected` for unique source photos with nonempty bilingual captions.
+Use `selectionRows` for reading order. Place each selected ID exactly once,
+exclude byte-identical copies and reuse one selected ID as `coverId`. The
+checker rejects cover-only assets. Record alternatives in `analysis.json`.
+Give each row a composition reason and an evidence-backed ISO date. Keep
+rows chronological. Never combine dates. Resolve undated photos before use.
 
 Additional row fields:
 
@@ -84,10 +74,10 @@ is preferable to lost faces/bodies/spires. `crop` requires `cropReviewedIds`;
 all row items still have the same shape. Do not use weighted-left/right,
 polaroid tilt, filters or fake extra cells for this symmetry-first workflow.
 
-For **six or more groups**, require at least **two distinct motifs**
-(`layout`, `shape`, `treatment`). Allow at most **three consecutive identical
-motifs**. These are practical authoring defaults, not universal taste laws:
-for a source-limited or intentionally repetitive sequence, add
+Allow at most **three consecutive identical combinations** of `layout`,
+`shape` and `treatment`, even in short journals. For **six or more groups**,
+use at least **two distinct combinations**. When the source or story warrants
+repetition, add
 `{"rule":"diversity","reason":"Concrete source/story reason"}` or
 `{"rule":"repetition","reason":"Concrete source/story reason"}` to
 `layoutExceptions`, show that reason and the affected groups during review,
@@ -95,11 +85,9 @@ and include it in content approval. Do not invent weak singles/crops just to
 pass a number. Exceptions do not waive missing photos, wrong days or unequal
 frames. Reject unsupported exception rules.
 
-Begin around 5–10 photos on a photographed day, without a cap. Add a genuinely
-complementary photo beyond ten when it improves the composition. Preserve
-essential images even when inconvenient; propose honest singles rather than
-near-duplicates. Keep image pairing chronological within the day, and disclose
-cross-event pairing without moving the events in the itinerary.
+Use as many distinct photographs as the story needs. Split five into
+`2+1+2` or `1+4` when the subjects fit. Prefer a single to padding a row.
+Preserve event order and disclose any cross-event pairing.
 
 ## Travel Log mapping
 
@@ -110,8 +98,11 @@ create one gallery per row, in row order. Set `layout` to the contract value and
 apply the row's one non-null `shape` to **every** gallery item.
 Use source photo IDs as `images[].id`, and exported filenames/intrinsic dimensions
 from `assets.json`. Those IDs already satisfy the lower-kebab-case schema.
-Use the image's localized captions or an approved shared caption on the first
-item; if using shared captions, wire their width and mobile order intentionally.
+The selection checker requires bilingual captions for each selected photo.
+For publication, use `gallery.images[].caption` for individual captions or
+`gallery.caption` for approved group text. Record group wording with the row
+in the draft and review. A shared caption belongs below all photographs, even
+when stacked. Attaching it to the first image leaves its peers uncaptioned.
 
 Map `contain`/`crop` to scoped shared presentation CSS and inspected thumbnails:
 they are **not** supported GalleryBlock fields. Natural single photos must be
@@ -122,15 +113,15 @@ The exporter makes uncropped full derivatives; it does not implement approved
 CSS crops. If generating `thumbnailFilename`, preserve `filename` as the complete
 image and verify the lightbox opens it, not the thumbnail.
 
-The default `.g4` is four columns; selected reading-flow scopes override it to
-two columns. Both are symmetric, but a 2×2 plan requires actual scope wiring.
-`photo-story` alone does not opt a new document into common reading rules.
-Add only the new document slug to necessary shared selectors, respecting style
-and locale; preserve unrelated trips. Do not add a fourth style or content fields.
+For Photo Story the generator registers `contained` in
+[photoStoryLayouts](../../../../site/src/lib/trip-style.ts). This shares the
+reading axis, gallery width and complete frames used by Shenyang 2022 and
+Bangkok 2023. Four-image groups use 2×2 and pairs stack at 480px. Verify
+actual composition in the selected style.
 
-Run the checker with `--document` and `--assets` to require exact row IDs,
-ordered photos, layout, shape, section, cover and exported filenames/dimensions.
-This supplements, not replaces, repository schema tests and encryption builds.
+The [document check](workflow.md#travel-log-delivery) verifies row IDs, image
+order, layout, shape, section, cover ID and exported filenames and dimensions.
+It does not compare caption wording, asset bytes or the rendered CSS.
 
 ## Browser acceptance
 
@@ -146,22 +137,26 @@ Record screenshots/measurements and crop decisions in the workspace. A contact
 sheet, equal-frame offline composite or passing JSON checker cannot prove the
 website layout; mark browser checks blocked if tooling is unavailable.
 
-Use `scripts/audit_layout.mjs` as a deterministic browser gate. With existing
-Playwright tooling import `auditLayout`, then at each viewport invoke:
+Run [the automated audit](../../../../docs/trip-workflow.md#browser-setup-and-coverage)
+or import `auditLayout` from [the audit module](../scripts/audit_layout.mjs).
+With Playwright, pass the current locale (`zh` or `en`) at each viewport.
 
 ```js
 const report = await page.evaluate(auditLayout, {
   selection,
-  locale: "zh",
+  locale,
   imageAssets: content.images,
 });
 ```
 
-Use `frame.evaluate` for an isolated editor preview, not the parent editor
-document. The function is self-contained for serialization and uses the
-rendered root's ownerDocument/defaultView. With browser evaluation tools rather
-than a Node harness, evaluate the function body in that document with the same
-arguments. Save `report` to workspace `layout-audit-<locale>-<width>.json`.
+For the editor, call `frame.evaluate` inside the isolated preview. Follow the
+[320px test instructions](../../../../AGENTS.md#content-and-implementation-checks).
+The self-contained function uses the rendered root's `ownerDocument` and
+`defaultView`. Save each report separately as
+`layout-audit-<reader|editor>-<locale>-<width>.json` in the workspace.
+Expect 16 reports per full pass (two surfaces × two languages × four widths).
+Check `report.viewportWidth` against the intended frame width. Inspect normal
+lazy loading and layout shifts on a fresh page before forcing image loads.
 Before eager decoding and geometry checks, the audit promotes a validated,
 nonblank `data-deferred-src` to `src` only when `src` is absent. It never
 overwrites an existing `src` (including an explicitly empty value) and restores

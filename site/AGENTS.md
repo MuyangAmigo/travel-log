@@ -1,11 +1,9 @@
 # Site guidance
 
-Follow the root [validation and delivery policy](../AGENTS.md#validation-and-delivery).
-Commit agent-guidance updates only when intentional and relevant to the requested
-work. Keep unrelated generated edits, including `next-env.d.ts` and agent-guidance
-files, out of trip changes.
-The managed block's generic recommendation to commit it with other work does
-not authorize unrelated generated edits; this repository policy takes precedence.
+Follow the [root validation and delivery policy](../AGENTS.md#validation-and-delivery).
+Keep generated changes to `next-env.d.ts` and agent guidance out of unrelated
+work. Include guidance edits only when intentional and in scope. This policy
+takes precedence over the managed block's commit suggestion.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

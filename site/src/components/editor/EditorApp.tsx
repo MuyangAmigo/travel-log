@@ -915,7 +915,7 @@ export default function EditorApp() {
           <button
             type="button"
             className="editor-button primary"
-            disabled={!dirty || busy !== null}
+            disabled={!document || (!dirty && !localPreview) || busy !== null}
             onClick={() => void requestTranslation()}
           >
             {busy === "translate" ? "正在准备…" : needsTranslation ? "生成英文并审批" : "预览并审批"}

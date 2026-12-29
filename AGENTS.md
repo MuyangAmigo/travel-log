@@ -1,220 +1,142 @@
-# Travel journal entry workflow
+# Travel Log
 
-Use these instructions when creating or revising a trip in this repository.
-Read [DESIGN.md, reusable TravelEntry authoring](DESIGN.md#12-reusable-travelentry-authoring)
-before choosing the reading sequence or layout. It is the visual source of truth;
-its common design rules apply to every new TravelEntry, not just Phuket or a
-particular destination. The reference trip demonstrates the design; it does not
-limit who can reuse it. This file defines the creation and delivery workflow.
-Read applicable child instructions before editing files in `site/`.
+Work in the current checkout and preserve existing edits. Read
+[site guidance](site/AGENTS.md) before editing `site/`. The bilingual Next.js
+App Router site exports static pages under `/travel-log`. Azure Functions in
+`api/` handle authentication and editing. See [auth and editor setup](docs/microsoft-auth.md).
 
-## Repository architecture
+## Choose the workflow
 
-- This is a bilingual (`zh`/`en`) travel journal. The shell (index, header, trip
-  chrome) uses an adaptive light/dark, photography-first design with Inter and
-  Rausch Red (`#ff385c`); trip pages use a separate mobile-editorial visual
-  language. [DESIGN.md](DESIGN.md) is the visual specification.
-- `site/` is a Next.js 16 App Router / React 19 / TypeScript / Tailwind v4
-  static export. Run `npm install`, `npm run dev`, and `npm run build` from
-  `site/`. CI uses Node 22. The live GitHub Pages site is served under
-  `/travel-log` via `NEXT_PUBLIC_BASE_PATH`.
-- `api/` contains the Azure Functions authentication and editor API.
-  `.github/workflows/github-pages.yml` validates pull requests and deploys
-  the site and API on `main`. `scripts/upload-trip-images.sh` uploads photos;
-  `scripts/encrypt-private-trips.mjs` protects private pages after the build.
-- Locale is the URL segment (`/[locale]/...`); `site/src/lib/trips.ts` defines
-  `locales`, listing metadata, and UI translations. The dynamic trip route
-  generates pages from that registry, so new trips must be registered there.
-- Each trip in `site/src/content/trips/<slug>/` has `content.json`, `meta.ts`,
-  `zh.tsx`, and `en.tsx`. The structured document is the source for metadata
-  and the shared renderer; see the creation workflow below. Images resolve
-  through `img(filename)` in `meta.ts`. Production uses blob URLs; development
-  can use the configured local-image preview override in
-  `site/src/lib/local-trip-images.ts`.
-- `site/src/app/[locale]/trips/[slug]/page.tsx` wraps content in
-  `TripPresentation`. It owns `TripEntryLayout`, `CardScaleController`, and
-  `ImageLightbox`; locale modules must not duplicate them. The default Classic
-  presentation uses a 750px card canvas, scales on tablet, flows at phone
-  widths, and has a centered reading column with chapter rails on desktop.
-  `TripEntryLayout` derives fallback anchors from cards when no explicit
-  chapter metadata is supplied.
-- The optional structured `metadata.style` accepts `classic`, `photo-story`,
-  or `field-journal` (default Classic). The editor's `TripPreviewFrame` uses
-  the same renderer and presentation in isolated viewport frames. Keep style
-  validation aligned between the site and API; do not override published
-  styles through query parameters or browser storage. Browser effects in
-  previews must use the rendered root's `ownerDocument` and `defaultView`.
+| Request | Start here |
+| --- | --- |
+| Reconstruct a trip from a photo folder or resume a photo project | Use [travel-journal](.github/skills/travel-journal/SKILL.md) for evidence, selection, local review and approval. Return here for the website. |
+| Turn a supplied journal and its chosen photos into a site entry | Start with [source and cover](#source-and-cover). No album scan or NoteBrain copy is required. |
+| Revise an existing entry | Edit the affected blocks in both languages. Preserve established IDs, privacy, presentation, media and first-publication time unless the request changes them. Skip unchanged asset preparation. |
+| Change guidance only | Follow [documentation checks](#documentation-checks). |
 
-## Shared presentation vocabulary
+Before creating an entry, check for an existing trip by destination and dates.
+Resolve overlaps before overwriting or merging. Read [DESIGN §12](DESIGN.md#12-reusable-travelentry-authoring) before choosing
+the reading sequence or layout. It governs every new entry and requested redesign.
+The photo skill adds constraints for its selected galleries. Its intermediate
+files and approval process apply to that workflow.
 
-Reuse the classes and tokens in `site/src/app/globals.css` and the scoped
-styles in `site/src/components/TripPresentation.module.css` rather than
-introducing trip-specific visual systems. The common reading rules require
-explicit document/style opt-ins; see the current
-[presentation scope and reuse](DESIGN.md#presentation-scope-and-reuse).
-Selecting `photo-story` alone does not apply those rules to a new trip.
-
-- Shell: `.site-header`, `.site-brand`, `.theme-toggle`, `.trip-grid`,
-  `.trip-card`, `.tc-media`, `.tc-badge`, `.trip-shell-header`, and
-  `.lang-switch`. Theme tokens include `--palette-bg-primary-core`,
-  semantic surface/text colors, `--ab-radius-*`, and `--ab-shadow-card`.
-- Trip content: `.card-wrap > .card`, `.pf` with aspect classes
-  `.sq|.ls|.wd|.pt|.hero`, `.pgrid` with `.g1|.g2|.g3|.g4|.g12|.g21`,
-  `.day-header`, `.tlwrap`, `.route`, `.sgrid`, `.bill`, `.rbox`, `.nbox`,
-  `.tags`, `.stamp-circle`, and `.dv`. Legacy `.tape`, `.deco`, and
-  `.sticker` are hidden by the active editorial styling.
-- `--font-ui` supplies Inter for the shell; trip content uses the Chinese
-  sans/serif font stacks. `ThemeToggle` follows the system preference until
-  the visitor chooses a theme, saved as `travel-log-theme`; the private-trip
-  gate uses the same preference.
-
-### Optional page-turn magazine
-
-For requested flipbooks or 翻页手帐, follow the
+For a requested flipbook or 翻页手帐, follow the
 [page-turn guide](.github/skills/travel-journal/references/flipbook.md).
-Use [Bangkok 2023](site/src/components/BangkokEdition/) as the reference
-for double-sided turns, varied editorial spreads and full-bleed mobile covers.
-Keep the book scoped to its trip alongside the structured continuous reader.
-Preserve the existing style registry and shared presentation controllers.
+Keep it scoped to its trip alongside the shared continuous reader. Use
+Bangkok 2023 for double-sided turns, varied spreads and full-bleed mobile covers.
 
-## Private trips and deployment
+## Source and cover
 
-- A private trip remains on the public index with a private badge. During
-  `npm run build`, `scripts/encrypt-private-trips.mjs` discovers private slugs
-  from `content.json` metadata, encrypts each locale's exported HTML with
-  staticrypt, and removes plaintext route payloads. `npm run dev` does not
-  encrypt. Blob images, including private-trip images, remain publicly
-  accessible.
-- The gate supports Microsoft personal-account authorization with PKCE or a
-  rate-limited passcode. The Azure Function validates the request and releases
-  a page-specific key, not the reusable server-side password. See
-  [docs/microsoft-auth.md](docs/microsoft-auth.md) for configuration. Private
-  builds require `TRAVEL_LOG_PRIVATE_PASSWORD`,
-  `NEXT_PUBLIC_MICROSOFT_CLIENT_ID`, `NEXT_PUBLIC_MICROSOFT_REDIRECT_URI`,
-  and `TRAVEL_LOG_AUTH_API_URL`.
-- On GitHub Pages, keep `next/link` routes root-relative; use
-  `withBasePath()` from `site/src/lib/base-path.ts` for raw anchors and
-  document-level redirects. Pull requests validate the production-path
-  build but do not get a Pages preview deployment.
-- Changing a production image path requires uploading the new blob. A browser may retain
-  cached plaintext HTML after a trip is changed from public to private until
-  a hard refresh; the encrypted page itself specifies no-cache behavior.
-
-## Source of truth
-
-- Start from the travel note supplied by the user. Preserve its chronology, facts, prices, personal reactions, and first-person voice.
-- If the note conflicts with a direct user correction, the user's correction wins. Record non-obvious corrections in the PR description.
-- Lightly expand sparse writing by connecting existing events, atmosphere, and emotions. Do not invent venues, timings, experiences, or opinions.
-- Keep the Chinese and English entries structurally aligned. Translate naturally rather than literally, while preserving the same facts and tone.
-
-## Trip identity
-
-- Give every trip a distinctive editorial name grounded in the experience, such as `看熊猫，吃火锅，慢慢耍` or `水巷墨香`.
-- Keep destination names in the localized location field shown below the card title. Use a local scene, landmark, food, or experience to give the title a sense of place.
-- Do not use generic duration phrases such as `四天三夜`, `Four Days, Three Nights`, or similar wording as the listing or cover title.
-- The localized listing title and the inner cover title must express the same trip name.
-- Dates belong in `date` and `dateRange`, not in the title.
-
-## Cover image
-
-- Use a place, landscape, architecture, food, performance, animal, or other scene-setting image for `coverImage`.
-- Do not use a portrait, couple photo, selfie, or any image whose main subject is a person as the listing cover.
-- A people-focused photo may still appear inside the trip entry when it supports the story.
-- Before selecting or replacing a cover, compare it with existing trip covers by resolved image URL and visual content. Filenames alone are not sufficient: duplicate or near-duplicate photos may have different names or paths.
-- Avoid reusing the same or a near-duplicate cover across trips unless the user explicitly requests it. Intentional reuse of a trip's cover in its own reading flow is allowed and does not count as a cross-trip duplicate.
-- Confirm that the chosen blob URL returns HTTP 200 before finishing.
+- Direct corrections take precedence over the supplied note or reconstructed
+  draft. Preserve chronology, prices, purchases, disagreements, mishaps,
+  disappointments and first-person reactions. Use supported transitions only.
+  Translate naturally with the same facts, chapter boundaries, block order and photos.
+- Use an experience-led title such as `看熊猫，吃火锅，慢慢耍` or `水巷墨香`.
+  Keep destination names in the localized location field. Match localized
+  listing and inner-cover titles. Keep dates in `date` and `dateRange`, and
+  duration phrases such as `四天三夜` out of titles.
+- Keep every required photo in a supplied journal, excluding blank banners and
+  filler. For a raw album, the approved selection defines the required set.
+  Keep essential compositions intact and show them near the corresponding prose.
+- Choose a scene-setting cover. Reserve portraits, selfies and people-led
+  images for the story. Before choosing or replacing a cover, compare both
+  resolved URLs and actual images against existing covers. Cross-trip reuse
+  or near-duplicates require an explicit request. In-story reuse is fine.
 
 ## Images and Azure Blob Storage
 
-- Do not commit source photos. Stage them only in an ignored local directory and remove temporary copies after upload.
-- Store trip images at:
-  `https://junjieblob.blob.core.windows.net/images/travel/<slug>/<filename>`
-- Use `img(filename)` from the trip's `meta.ts` for every image in trip content. Do not hard-code blob URLs in JSX.
-- In structured `content.json`, reference assets by image ID and filename; pass `img` to the shared renderer through `createTripLocale`.
-- For `junjieblob`, explicitly target:
-  - Subscription: `Visual Studio Enterprise Subscription`
-  - Subscription ID: `a0adf30d-bf1c-4bff-9a92-b6d937d0154f`
-  - Resource group: `junjieweb`
-  - Container: `images`
-- Do not rely on the active Azure CLI subscription; it may point to a different account.
-- Pass `--subscription a0adf30d-bf1c-4bff-9a92-b6d937d0154f` explicitly to Azure CLI operations. The existing `scripts/upload-trip-images.sh` helper does not pin a subscription; invoking it unchanged is not sufficient to meet this requirement.
-- Migrate supplied images into the trip-scoped path before wiring the entry. Exclude blank banners and other non-content filler.
-- Verify every uploaded image and ensure both locales reference the intended complete image set.
+**Private pages still have public listings and public Blob photos.** Explain
+this before upload. Obtain authorization for the selected assets and named
+destination. Never upload originals with EXIF, sensitive codes or excluded
+files. Keep originals read-only and all photo staging outside Git.
+
+- For local work pending upload, use the [development override](site/src/lib/local-trip-images.ts).
+  Serve only prepared WebPs at `http://127.0.0.1:<port>/<slug>/<filename>`.
+  Set `NEXT_PUBLIC_LOCAL_TRIP_SLUG` and `NEXT_PUBLIC_LOCAL_TRIP_IMAGE_ORIGIN`
+  (origin only) when starting dev. Filenames must match `^[a-z0-9-]+\.webp$`.
+  This works in reader and editor previews. A production build ignores it.
+- Before production delivery, upload and verify new or renamed web assets at
+  `https://junjieblob.blob.core.windows.net/images/travel/<slug>/<filename>`.
+  Check account `junjieblob`, resource group `junjieweb`, container `images`,
+  subscription `Visual Studio Enterprise Subscription`. Pass
+  `--subscription a0adf30d-bf1c-4bff-9a92-b6d937d0154f` on every Azure CLI call.
+- Use non-overwriting uploads. Compare hashes before reusing an existing blob.
+  Resolve failed lookups before writing. Never print keys or tokens. For skill
+  exports use the [manifest uploader](docs/trip-workflow.md#image-delivery).
+  It defaults to a local check. Only `--upload` writes public files.
+- Verify HTTP 200 and inspect the actual image for every upload and the cover.
+  Remove this run's temporary staging after verification. If upload is pending,
+  keep the result local and report which assets still need verification.
 
 ## Creation workflow
 
-1. Reconcile the source note and user corrections, then inventory the required
-   photographs, chronology, costs, reactions, and privacy state. Choose the
-   editorial name and scene-setting cover before composing the aligned locales.
-2. Upload and verify the trip-scoped images before wiring the entry. Exclude only
-   blank banners and non-content filler, not inconvenient crops or essential
-   photographs.
-3. Create `site/src/content/trips/<slug>/content.json`, `meta.ts`, `zh.tsx`, and
-   `en.tsx`. Follow the existing structured-trip pattern (see the
-   [`meta.ts` example](site/src/content/trips/phuket-2026/meta.ts) and its locale
-   modules): parse with `parseTripDocument`, export `SLUG`, `img`, `document`, and
-   locale-keyed `TripMeta` via `tripDocumentToMeta`, and use `createTripLocale` for
-   both locale components and section exports. Keep directory, `SLUG`, and
-   document slug consistent. Use only fields supported by
-   [`trip-document.ts`](site/src/lib/trip-document.ts).
-4. Preserve privacy in `content.json`'s `metadata.private` and the resolved meta;
-   a private trip must resolve to `private: true`. The current encryption script
-   reads structured metadata and requires a valid `content.json` beside every
-   trip's `meta.ts`; a JSX-only entry is not a complete new-trip implementation.
-5. Compose a named cover, chronological chapters, relevant photo groups, personal
-   transitions, candid notes and disappointments, and source-backed expenses.
-   Follow [reading rhythm](DESIGN.md#reading-rhythm) rather than dumping notes
-   or using a product-landing-page formula. Keep each paragraph close to its
-   photographs; timelines clarify movement without revealing a whole day between
-   a scene and its image.
-6. Keep `.card-wrap > .card` and stable chapter identity. For structured entries,
-   set `pages[].sectionId` and optional localized `sections[].navigation`; the
-   renderer emits `data-trip-section` on every `.card-wrap` in the chapter and
-   the matching anchor `id` on its first `.card-wrap`. When revising authored
-   JSX, keep those attributes on `.card-wrap` and export a localized `sections`
-   array when curated labels or descriptions are needed. Keep `.day-title`,
-   `.day-sub`, and `.day-circle` for the shared chapter navigation.
-7. Let the shared route own `TripPresentation`, `TripEntryLayout`,
-   `CardScaleController`, and `ImageLightbox`; do not render them inside locale
-   components. Compose existing renderer blocks and `globals.css` classes, not a
-   new visual system, per-trip presentation JavaScript, or arbitrary wrappers.
-8. Apply the [common reading layout and photo rules](DESIGN.md#reading-axis-and-photography)
-   to the new entry, regardless of destination. Verify that the selected shared
-   presentation actually supports the design; a style name alone is not proof.
-   Include any required shared presentation wiring in the entry's implementation
-   following the [implementation notes](DESIGN.md#presentation-scope-and-reuse);
-   reuse is a normal part of the creation workflow. Preserve unrelated published
-   trips; do not
-   work around a gap with duplicated components, unsupported metadata, a fourth
-   style, query parameters, or browser storage.
-9. Register the trip's `meta` import and imported identifier in the literal
-   `trips` array in [`site/src/lib/trips.ts`](site/src/lib/trips.ts). Retain the
-   existing import/array/`.sort(...)` form required by the editor API's
-   [`parseRegisteredTripSlugs`](api/src/github-editor-repository.js); do not
-   replace it with a computed registry. Add the new slug's confirmed
-   first-publication timestamp to `publishedAtBySlug`, using an ISO 8601 value
-   with a timezone that `Date.parse` accepts. Publication is a listing property,
-   separate from the travel `date`/`dateRange`, not a new TripDocument metadata
-   field. Preserve existing first-publication timestamps when revising trips.
-   Check both index sorting modes: recent publication (new publications first,
-   including older journeys) and travel date (newest journeys first). Preview
-   and complete the checks below before delivery.
+For an approved skill export, use the [local generator and browser checks](docs/trip-workflow.md).
+It automates file creation and registration after the bilingual document is
+authored. For manual work, follow the same conventions below.
 
-## Writing quality
-
-- Keep the personal details that make the diary specific, including small mishaps, disagreements, purchases, unexpectedly good value, and honest disappointments.
-- Expand transitions and sensory context only when supported by the note or photos.
-- Avoid generic tourism copy, fabricated recommendations, and promotional language.
-- Captions should add context rather than repeat the alt text.
-- English place names should be readable and consistent; retain a useful romanized or established venue name when no natural translation exists.
+1. Use [the structured schema](site/src/lib/trip-document.ts) in
+   `site/src/content/trips/<slug>/content.json`. Keep `metadata.private` explicit
+   and check the resolved meta. Use image IDs and filenames, bilingual alt text,
+   and intrinsic width and height when available. Every gallery photo needs a
+   bilingual caption, individually or via `gallery.caption` for the whole group.
+   Keep captions distinct from alt text.
+2. Follow [meta.ts](site/src/content/trips/phuket-2026/meta.ts) and the
+   [locale module](site/src/content/trips/phuket-2026/zh.tsx) for both
+   `zh.tsx` and `en.tsx`. Match directory, `SLUG` and document slug. Export
+   `img(filename)`, parsed `document` via `parseTripDocument`, and `meta` via
+   `tripDocumentToMeta`. Use `createTripLocale` with `img` for content and sections.
+   The build needs a valid document beside every trip's `meta.ts`.
+3. Use stable `pages[].sectionId` and optional `sections[].navigation`. The
+   [renderer](site/src/components/TripDocumentRenderer.tsx) handles card anchors.
+   The [route](site/src/app/[locale]/trips/[slug]/page.tsx) owns `TripPresentation`,
+   layout, scaling and lightbox. Keep these shared across reader and editor.
+   Frame effects use the rendered root's `ownerDocument` and `defaultView`.
+4. Follow [presentation scope](DESIGN.md#presentation-scope-and-reuse). Reuse
+   [global styles](site/src/app/globals.css) and [scoped CSS](site/src/components/TripPresentation.module.css).
+   Check reading width, gallery width and frame treatment separately.
+   Opt Photo Story trips into `photoStoryLayouts` in [trip-style.ts](site/src/lib/trip-style.ts)
+   once. Use `contained` for full compositions. Preserve unrelated trips. Supported styles
+   are `classic` (default), `photo-story` and `field-journal`. Keep site and API
+   validation aligned. Avoid per-trip scripts and URL or storage style overrides.
+5. Register the `meta` import and identifier in the literal `trips` array in
+   [trips.ts](site/src/lib/trips.ts). Keep the import, array and `.sort(...)`
+   form used by [parseRegisteredTripSlugs](api/src/github-editor-repository.js).
+   Add the confirmed first-publication timestamp to `publishedAtBySlug` as a
+   timezone-qualified ISO 8601 value accepted by `Date.parse`. Keep it separate
+   from travel dates and document metadata. Preserve all existing timestamps.
+6. Check [index filters](site/src/lib/index-filters.ts). Use `国家 · 地点` in
+   `metadata.location.zh`. The first segment drives country grouping in both
+   languages. Add a localized label and flag for a new country. The year comes
+   from the travel date.
 
 ## Validation and delivery
 
-For content or implementation changes, run the existing structured-content tests
-with `npm run test:trip-document` from `site/`, then the production build:
+### Documentation checks
+
+For documentation-only work, verify links, paths, commands and schema/style
+claims against code and run `git diff --check`. Skip dependency installation and
+the site build. Describe outstanding implementation dependencies accurately.
+
+### Content and implementation checks
+
+Use Node 22 as in [CI](.github/workflows/github-pages.yml). Run `npm install`
+in `site/` if needed. If an invalid lockfile blocks installation, regenerate
+locally as CI does and keep unrelated lockfile changes out of the patch.
+Use `npm run dev` for local reading and the [loopback editor mock](docs/microsoft-auth.md#local-production-build)
+for isolated previews. Dev serves plaintext. For GitHub Pages use root-relative
+`next/link` routes and `withBasePath()` for raw anchors and document redirects.
+
+The [editor size picker](site/src/components/editor/TripPreviewFrame.tsx)
+offers 1440, 900 and 390px. For 320px, temporarily set the preview iframe's
+width to 320px in the local test browser, verify its inner width and restore
+it afterward. Resizing the editor window alone scales the same frame.
+
+Run this sequence from the repository root. The build uses local test values
+and does not test real sign-in.
 
 ```bash
 cd site
+npm run test:trip-document &&
 NEXT_PUBLIC_BASE_PATH=/travel-log \
 NEXT_PUBLIC_MICROSOFT_CLIENT_ID=11111111-2222-3333-4444-555555555555 \
 NEXT_PUBLIC_MICROSOFT_REDIRECT_URI=http://localhost:3000/auth/callback/ \
@@ -222,62 +144,31 @@ TRAVEL_LOG_AUTH_API_URL=http://localhost:7071/api/unlock \
 TRAVEL_LOG_PRIVATE_PASSWORD=test npm run build
 ```
 
-The base path matches GitHub Pages; the authentication settings are local test
-values, not deployment credentials or a working sign-in service. A successful
-private-trip build must generate and encrypt both locale pages and remove their
-plaintext route payloads. `npm run dev` does not encrypt.
-Images remain publicly reachable even for private entries; do not promise image
-privacy. See [authentication documentation](docs/microsoft-auth.md).
-
-- If dependencies are absent and the committed lockfile has the known invalid-version issue, follow CI behavior: regenerate the lockfile for local installation, build, then avoid committing unrelated generated lockfile changes.
-- Next.js may modify `site/next-env.d.ts` or regenerate agent-guidance files
-  in `site/`. Do not include unrelated generated changes with a trip unless
-  intentionally updating them as part of the requested work. The
-  [site guidance policy](site/AGENTS.md#site-guidance) takes precedence over the
-  managed Next.js block's generic commit recommendation.
-- Commit only files belonging to the requested change. When a PR already exists, push follow-up commits and keep its description accurate.
-- For documentation-only changes, check links, paths, documented commands and
-  schema/style claims against code, and run `git diff --check`; do not install
-  dependencies or build the site unnecessarily. State any implementation
-  dependency in the PR rather than implying documentation enabled a feature.
-
 ### Completion checklist
 
-- [ ] For a flipbook, verify both languages in desktop spreads and phone
-  singles. Check the entire portrait cover fills its frame on first load,
-  reload and return. Inspect turns in both directions for mirrored text,
-  including the midpoint. Test touch, keyboard, large text and reduced motion.
+Use the full checklist for entry delivery. For a local draft, distinguish
+completed checks from those awaiting upload or publication.
 
-- [ ] Source facts, chronology, costs, personal reactions, negative opinions, and
-  requested privacy are preserved. Both locales have the same chapter/block order
-  and complete required image set; listing and cover names agree, dates stay separate.
-- [ ] Every uploaded image and the scene-setting cover return HTTP 200; inspect
-  the actual images as well as status codes. No source photos or temporary upload
-  copies are committed; remove temporary copies after upload and verification.
-- [ ] Compare the chosen cover with existing trip covers by URL and visual
-  content; any cross-trip duplicate or near-duplicate has explicit user approval.
-- [ ] Preview the Chinese index and trip locally; check cover crop, name, and
-  privacy badge. Check both recent-publication and travel-date sorting, including
-  the new slug's confirmed first-publication timestamp and unchanged existing
-  timestamps. Inspect both locale trip pages and the editor's bilingual preview
-  at 1440px, 900px, and 390px, plus a narrow 320px phone.
-- [ ] Every new entry is checked against the
-  [common reading axis targets](DESIGN.md#reading-axis-and-photography), including
-  authored width constraints. Verify locale handling and actual presentation
-  coverage; if reusing the reference CSS, check its document/style selector and
-  `lang`. Meet the same design standard for each destination rather than assuming
-  a style setting automatically supplies it. Unrelated published trips remain unchanged.
-- [ ] Desktop prose and galleries share a center axis; tablet and phone layouts
-  have readable text and no horizontal overflow. Natural-ratio portraits and
-  full-table images retain their compositions; phone three-image groups stack
-  in the common reading layout. Check full image loading and layout shifts, not
-  just the cover or first screen.
-- [ ] Chapter anchors, current-section tracking, the applicable desktop rails or
-  quiet menu, tablet menu, mobile flow, and keyboard navigation work. Lightbox
-  opening, closing with Escape, and focus return work in pages and isolated
-  preview frames.
-- [ ] Light/dark themes and reduced-motion behavior remain usable. No gratuitous
-  motion, hidden essential photos, new media, or duplicated presentation effects.
-- [ ] Structured-content tests and the production build succeed; private trips
-  produce encrypted Chinese and English pages without plaintext route payloads.
-  Exclude unrelated generated files and lockfile changes from the PR.
+- [ ] For flipbooks check desktop spreads and phone singles in both languages.
+  Verify full portrait covers on load, reload and return. Check both turn
+  directions and midpoints for mirrored text, touch, keyboard and large type.
+- [ ] Compare both locales with the source, required photos, title, dates and
+  privacy. Verify any new cover or uploads as described above.
+- [ ] Preview the Chinese index, checking crop, title and private badge. Check
+  both sort orders, including a newly published older trip, and country/year filters.
+- [ ] Inspect both locale routes and both editor frames at 1440, 900, 390 and
+  320px. Verify [reading targets](DESIGN.md#reading-axis-and-photography),
+  selector scope, `lang`, authored widths, shared center axis, complete portraits
+  and meals, mobile triple stacking, full loading, layout shifts and overflow.
+- [ ] Check chapter anchors, current section, rails or menu, keyboard focus,
+  lightbox opening, Escape and focus return in both contexts. Check both themes
+  and reduced motion. Verify unrelated trips retain their presentation.
+- [ ] Confirm tests and build passed. For each private trip verify encrypted
+  `site/out/{zh,en}/trips/<slug>/index.html` and no plaintext `.txt` payloads
+  under either route. [Encryption](scripts/encrypt-private-trips.mjs) runs in
+  `npm run build`. Hard-refresh when checking a formerly public page.
+- [ ] Report actual local, uploaded and published states and any unchecked items.
+  Keep unrelated generated files out. Commit, push, open or update PRs and deploy
+  only within the user's authorization. An existing PR grants no extra scope.
+  For authorized follow-ups, keep the PR accurate, including non-obvious factual
+  corrections. PR checks provide no Pages preview. A push to `main` triggers deployment.

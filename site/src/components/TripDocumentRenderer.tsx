@@ -1,3 +1,4 @@
+import { photoStoryLayouts } from "@/lib/trip-style";
 import { Fragment, type CSSProperties, type ReactNode } from "react";
 import {
   deriveTripEntrySections,
@@ -562,7 +563,9 @@ export default function TripDocumentRenderer({
   }
 
   return (
-    <div className="structured-trip" data-trip-document={document.slug} data-sketchbook={pins ? "" : undefined}
+    <div className="structured-trip" data-trip-document={document.slug}
+      data-photo-layout={document.metadata.style === "photo-story" ? photoStoryLayouts.get(document.slug) : undefined}
+      data-sketchbook={pins ? "" : undefined}
       style={{
         display: "contents",
         "--journal-art": artwork ? `url(${JSON.stringify(imageUrl(artwork.filename))})` : undefined,

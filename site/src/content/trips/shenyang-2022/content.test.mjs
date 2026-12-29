@@ -89,10 +89,10 @@ test("the approved Chinese prose and unresolved meal remain intact with aligned 
 
 test("Shenyang explicitly opts into shared reading axes and contained symmetric groups", () => {
   const css = readFileSync(resolve(tripDirectory, "../../../components/TripPresentation.module.css"), "utf8");
-  const selector = '.presentation[data-trip-style="photo-story"]:has(:global([data-trip-document="shenyang-2022"]))';
+  const selector = '.presentation[data-trip-style="photo-story"]:has(:global([data-photo-layout="contained"]))';
   const scope = css.slice(css.indexOf(`${selector} {`), css.indexOf(
     '.presentation[data-trip-style="photo-story"]:has(:global([data-trip-document="beijing-winter-awakening-2022"])) {'));
-  assert.match(css, /\[data-trip-style="photo-story"\]:has\([^{}]*\[data-trip-document="shenyang-2022"\]/);
+  assert.ok(css.includes(selector));
   assert.match(scope, /object-fit: contain/);
   assert.match(scope, /height: auto/);
   assert.match(scope, /aspect-ratio: 3 \/ 4/);

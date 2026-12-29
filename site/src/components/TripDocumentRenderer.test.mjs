@@ -11,8 +11,8 @@ const rendererUrl = new URL("./TripDocumentRenderer.tsx", import.meta.url);
 const hooks = registerHooks({
   resolve(specifier, context, nextResolve) {
     return nextResolve(
-      specifier === "@/lib/trip-document"
-        ? new URL("../lib/trip-document.ts", import.meta.url).href
+      specifier === "@/lib/trip-document" || specifier === "@/lib/trip-style"
+        ? new URL(`../lib/${specifier.split("/").at(-1)}.ts`, import.meta.url).href
         : specifier,
       context
     );
@@ -228,6 +228,26 @@ test("illustrated field journals keep the map, schedules and photos in both read
       assert.equal(html.match(/data-deferred-src=/gu)?.length ?? 0, deferImages ? 105 : 0);
       assert.doesNotMatch(render({ ...document, metadata: { ...metadata, style: "classic" } }),
         /journal-map|data-sketchbook|journal-fold/u);
+    }
+  }
+});
+
+test("Photo Story layout opt-ins match in both languages and isolated previews", () => {
+  for (const [slug, expected] of [
+    ["phuket-2026", "axis"], ["kansai-2025", "wide"], ["kansai-family-2024", "wide"],
+    ["jiuzhaigou-2024", "wide"], ["macau-2023", "wide"], ["beijing-winter-awakening-2022", "wide"],
+    ["sanya-winter-sun-2023", "wide"], ["guangzhou-weekend-2022", "wide"],
+    ["shenyang-2022", "contained"], ["bangkok-2023", "contained"], ["unregistered", null],
+  ]) {
+    for (const style of ["photo-story", "classic", "field-journal"]) {
+      for (const locale of ["zh", "en"]) for (const deferImages of [false, true]) {
+        const markup = renderToStaticMarkup(createElement(TripDocumentRenderer, {
+          document: { ...beijing, slug, metadata: { ...beijing.metadata, style }, pages: [] },
+          locale, deferImages, imageUrl: String,
+        }));
+        assert.equal(markup.match(/data-photo-layout="([^"]+)"/)?.[1] ?? null,
+          style === "photo-story" ? expected : null, `${slug} / ${style} / ${locale}`);
+      }
     }
   }
 });

@@ -126,9 +126,8 @@ client-side theme or route effects.
 ## Phuket reading-flow pilot
 
 Phuket (`phuket-2026`) uses a sequential variation of its published `photo-story`
-presentation. The shared renderer exposes `data-trip-document`; the scoped rules
-in `TripPresentation.module.css` apply only to that document in Photo Story, both
-on the trip route and in the editor's bilingual viewport previews. Classic,
+presentation. Its `axis` setting in `photoStoryLayouts` applies the shared
+reading rules on the trip route and in the editor's bilingual previews. Classic,
 Field Journal, and other trips retain their existing layouts.
 
 Text and media share a center axis, not a width: Chinese prose is capped at
@@ -683,16 +682,19 @@ to all new entries.
 The structured renderer adds `data-trip-document={document.slug}` in
 [`TripDocumentRenderer.tsx`](site/src/components/TripDocumentRenderer.tsx) and
 `lang={locale === "zh" ? "zh-CN" : "en"}` in `TripPresentation`.
-[`TripPresentation.module.css`](site/src/components/TripPresentation.module.css)
-currently limits the common photo-story reading rules to:
+For Photo Story, [photoStoryLayouts](site/src/lib/trip-style.ts) maps each
+opted-in slug to one `data-photo-layout` value. The [shared CSS](site/src/components/TripPresentation.module.css)
+uses this marker in both readers and editor frames.
 
-```css
-.presentation[data-trip-style="photo-story"]:has(:global([data-trip-document="phuket-2026"]), :global([data-trip-document="kansai-2025"]), :global([data-trip-document="kansai-family-2024"]), :global([data-trip-document="jiuzhaigou-2024"]), :global([data-trip-document="macau-2023"]), :global([data-trip-document="beijing-winter-awakening-2022"]), :global([data-trip-document="sanya-winter-sun-2023"]), :global([data-trip-document="guangzhou-weekend-2022"]), :global([data-trip-document="shenyang-2022"]))
-```
+| Setting | Shared behavior |
+| --- | --- |
+| `axis` | Reading column, natural singles capped at 420px and mobile triple stacking |
+| `wide` | Adds centered galleries up to 960px |
+| `contained` | Adds uncropped frames, centered captions, pairs stacked at 480px and 2×2 four-image groups |
 
-Consequently, setting `photo-story` alone does not yet give another document the
-new layout. Its single-image rule detects absence of `.sq`, `.ls`, `.wd`, `.pt`,
-and `.hero` to preserve natural ratios and apply the 420px cap.
+Unlisted slugs retain the baseline Photo Story treatment. Existing document-specific
+variations remain scoped to their own entries. A natural single omits all
+`.sq`, `.ls`, `.wd`, `.pt` and `.hero` classes.
 The separate [Hakone Field Journal variation](#guide-and-essay-field-journal)
 shares reading-axis rules under its own document/style opt-in.
 
@@ -768,10 +770,9 @@ their product names and descriptions.
 **Shared presentation integration is part of creating the next entry, not a
 special exception to this guide.**
 
-1. Compose the new entry with the shared blocks, then include the required shared
-   presentation wiring in its implementation: intentionally add its document slug
-   to the existing scoped selector, keeping the `photo-story` condition, or
-   implement a reusable explicit opt-in in the shared presentation.
+1. Register the slug once in `photoStoryLayouts` for Photo Story. The
+   [generator](docs/trip-workflow.md) chooses `contained` for full compositions.
+   Keep legacy variations isolated. New entries using this setting require no CSS edits.
 2. When reusing this CSS, publish `metadata.style: "photo-story"` through the
    existing content/editor flow and verify the actual document marker and language.
    The schema still accepts only `classic`, `photo-story`, and `field-journal`
@@ -779,8 +780,7 @@ special exception to this guide.**
    or localStorage overrides instead of implementing shared support.
 3. Check the new entry's route and both locale previews against the common
    targets, preserving frame-local `ownerDocument` / `defaultView` behavior.
-   Do not broaden the selector to silently restyle unrelated published entries;
-   this docs-only change does not migrate them.
+   Keep unrelated published entries visually unchanged.
 
 For authored JSX without the structured marker, wire document identity through
 the shared presentation path or migrate to the shared renderer as part of the
