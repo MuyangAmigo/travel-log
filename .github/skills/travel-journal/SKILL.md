@@ -1,6 +1,6 @@
 ---
 name: travel-journal
-description: "Reconstruct personal travel journals from photo folders, EXIF metadata, notes, and memories. Produce a complete draft and local visual review, then create this repository's bilingual Travel Log entry and an offline NoteBrain journal after explicit approval. Use for photo-to-travel-journal workflows, creating or resuming trip journals, batch-processing travel photos, and enforcing symmetric photo groups and layout variety."
+description: "Reconstruct personal travel journals from photo folders, EXIF metadata, notes, and memories. Produce a complete draft and local visual review, then create this repository's bilingual Travel Log entry and an offline NoteBrain journal after explicit approval. Use for photo-to-travel-journal workflows, creating or resuming trip journals, batch-processing travel photos, designing page-turn magazines (翻页手帐、杂志跨页), and enforcing symmetric photo groups and layout variety."
 ---
 
 # Travel journal
@@ -85,6 +85,15 @@ closing. Preserve real small moments, disappointments, prices, and memories.
 Add atmosphere and transitions only when supported; do not invent expenses
 or experiences. Follow **scene-setting prose -> immediately relevant photos ->
 reaction/transition**. Keep technical evidence in companion records.
+
+### Optional page-turn magazine
+
+For a flipbook, 翻页手帐, magazine spread or Bangkok-style request, read the
+[page-turn guide](references/flipbook.md) before planning the galleries.
+Show the interactive edition alongside the continuous journal in local review.
+Include the phone cover, a representative spread and both turn directions.
+Keep the approved photo selection and the standard checks below. Also run
+the guide’s mobile and animation checks before delivery.
 
 ## 3. Plan groups before galleries: mandatory validation
 

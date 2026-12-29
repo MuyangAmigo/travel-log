@@ -68,6 +68,15 @@ Selecting `photo-story` alone does not apply those rules to a new trip.
   the visitor chooses a theme, saved as `travel-log-theme`; the private-trip
   gate uses the same preference.
 
+### Optional page-turn magazine
+
+For requested flipbooks or 翻页手帐, follow the
+[page-turn guide](.github/skills/travel-journal/references/flipbook.md).
+Use [Bangkok 2023](site/src/components/BangkokEdition/) as the reference
+for double-sided turns, varied editorial spreads and full-bleed mobile covers.
+Keep the book scoped to its trip alongside the structured continuous reader.
+Preserve the existing style registry and shared presentation controllers.
+
 ## Private trips and deployment
 
 - A private trip remains on the public index with a private badge. During
@@ -232,6 +241,11 @@ privacy. See [authentication documentation](docs/microsoft-auth.md).
   dependency in the PR rather than implying documentation enabled a feature.
 
 ### Completion checklist
+
+- [ ] For a flipbook, verify both languages in desktop spreads and phone
+  singles. Check the entire portrait cover fills its frame on first load,
+  reload and return. Inspect turns in both directions for mirrored text,
+  including the midpoint. Test touch, keyboard, large text and reduced motion.
 
 - [ ] Source facts, chronology, costs, personal reactions, negative opinions, and
   requested privacy are preserved. Both locales have the same chapter/block order
