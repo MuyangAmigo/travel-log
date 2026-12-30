@@ -1,11 +1,9 @@
 import { notFound } from "next/navigation";
-import Link from "next/link";
 import {
   locales,
   getAllTripSlugs,
   getTrip,
   loadTripContent,
-  dict,
   type Locale,
 } from "@/lib/trips";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
@@ -48,22 +46,21 @@ export default async function TripPage({
   if (!tripContent) notFound();
   const { Content, sections } = tripContent;
 
-  const t = dict[loc];
-
   return (
     <>
-      <SiteHeader locale={loc} />
-      <header className="trip-shell-header">
-        <Link href={`/${loc}`} className="trip-shell-back">
-          <span className="arrow" aria-hidden="true">←</span>
-          {t.back}
-        </Link>
-        <LanguageSwitcher
-          current={loc}
-          basePath={`/trips/${slug}`}
-          forceDocumentNavigation={trip.private}
-        />
-      </header>
+      <SiteHeader
+        locale={loc}
+        backToIndex
+        mainContentId="trip-main"
+        languageSwitcher={
+          <LanguageSwitcher
+            current={loc}
+            basePath={`/trips/${slug}`}
+            forceDocumentNavigation={trip.private}
+            mode="toggle"
+          />
+        }
+      />
       {slug === "bangkok-2023" && <BangkokEdition locale={loc} />}
       <TripPresentation locale={loc} sections={sections} style={trip.style} coverImage={trip.coverImage}>
         <Content />

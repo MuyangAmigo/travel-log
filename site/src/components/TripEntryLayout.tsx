@@ -304,7 +304,7 @@ export default function TripEntryLayout({
         )}
       </div>
 
-      <main className="trip-entry-main" onClick={pageTurns ? (event) => {
+      <main id="trip-main" tabIndex={-1} className="trip-entry-main" onClick={pageTurns ? (event) => {
         const target = event.target as Element;
         const link = target.closest<HTMLAnchorElement>("a[data-page-link]");
         if (link) navigateSection(event, link.hash.slice(1));

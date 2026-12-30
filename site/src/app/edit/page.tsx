@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function EditorPage() {
   return (
     <>
-      <SiteHeader locale="zh" showEditorLink={false} />
+      <SiteHeader locale="zh" showEditorLink={false} backToIndex />
       <EditorApp />
     </>
   );
