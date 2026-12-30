@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { dict, type Locale } from "@/lib/trips";
 import ThemeToggle from "@/components/ThemeToggle";
@@ -7,27 +8,28 @@ interface Props {
   showEditorLink?: boolean;
   index?: boolean;
   years?: string[];
+  backToIndex?: boolean;
+  languageSwitcher?: ReactNode;
+  mainContentId?: string;
 }
-
-const EDITOR_LABELS: Record<Locale, string> = {
-  zh: "编辑",
-  en: "Edit",
-};
 
 export default function SiteHeader({
   locale,
   showEditorLink = true,
   index = false,
   years = [],
+  backToIndex = false,
+  languageSwitcher,
+  mainContentId,
 }: Props) {
-  const editorLabel = EDITOR_LABELS[locale];
+  const t = dict[locale];
   const photo = (
     <img
       className="site-avatar"
       src="https://muyangamigo.github.io/junjieweb/images/profile_photo.jpeg"
       alt=""
-      width={48}
-      height={48}
+      width={index ? 48 : 32}
+      height={index ? 48 : 32}
       decoding="async"
     />
   );
@@ -38,8 +40,8 @@ export default function SiteHeader({
         <Link href={`/${locale}`} className="index-brand">
           {photo}
           <div>
-            <h1 className="site-title">{dict[locale].siteTitle}</h1>
-            <p className="site-sub">{dict[locale].tagline}</p>
+            <h1 className="site-title">{t.siteTitle}</h1>
+            <p className="site-sub">{t.tagline}</p>
           </div>
         </Link>
         <svg className="index-flight" viewBox="0 0 310 94" fill="none" stroke="currentColor" aria-hidden="true">
@@ -61,27 +63,67 @@ export default function SiteHeader({
     );
   }
 
+  const brandAriaLabel = backToIndex
+    ? locale === "zh"
+      ? `返回 ${t.siteTitle}`
+      : `Back to ${t.siteTitle}`
+    : undefined;
+
+  const editLink = showEditorLink ? (
+    <Link
+      href="/edit"
+      className="site-edit-link"
+      aria-label={t.edit}
+      title={t.edit}
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M13.5 6.5l4 4M4 20l4.4-1 10.3-10.3a2.8 2.8 0 00-4-4L4.4 15 4 20z" />
+      </svg>
+    </Link>
+  ) : null;
+
+  const hasExpandableTray = Boolean(editLink);
+
   return (
     <header className="site-header">
-      <Link href={`/${locale}`} className="site-brand">
-        {photo}
-        <span>{dict[locale].siteTitle}</span>
-      </Link>
-      <div className="site-actions">
-        {showEditorLink && (
-          <Link
-            href="/edit"
-            className="site-edit-link"
-            aria-label={editorLabel}
-            title={editorLabel}
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M13.5 6.5l4 4M4 20l4.4-1 10.3-10.3a2.8 2.8 0 00-4-4L4.4 15 4 20z" />
+      {mainContentId && (
+        <a href={`#${mainContentId}`} className="skip-link">
+          {locale === "zh" ? "跳至正文" : "Skip to content"}
+        </a>
+      )}
+      <Link href={`/${locale}`} className="site-brand" aria-label={brandAriaLabel}>
+        {backToIndex && (
+          <span className="site-brand-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M19 12H5M11 6l-6 6 6 6" />
             </svg>
-            <span>{editorLabel}</span>
-          </Link>
+          </span>
         )}
-        <ThemeToggle locale={locale} />
+        {photo}
+        <span className="site-brand-title">{t.siteTitle}</span>
+        {backToIndex && (
+          <span className="site-brand-back" aria-hidden="true">
+            {t.back}
+          </span>
+        )}
+      </Link>
+      <div className={hasExpandableTray ? "site-actions site-actions-expandable" : "site-actions"}>
+        {hasExpandableTray ? (
+          <>
+            <div className="site-actions-tray">
+              <div className="site-actions-tray-inner">
+                <ThemeToggle locale={locale} />
+                {languageSwitcher}
+              </div>
+            </div>
+            {editLink}
+          </>
+        ) : (
+          <>
+            <ThemeToggle locale={locale} />
+            {languageSwitcher}
+          </>
+        )}
       </div>
     </header>
   );

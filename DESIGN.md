@@ -58,7 +58,13 @@ clipboard failures as errors rather than success.
 
 The index uses a personal editorial identity rather than a marketplace wordmark:
 Junjie's existing About-page portrait, one localized journal title, and one
-supporting line. The shared header uses the same portrait and localized name.
+supporting line. Trip and editor pages use one sticky header bar with the same
+portrait and localized name merged into the back-to-index link (compact back
+label on phones) on the left, and one rounded control capsule on the right. On
+trip pages with pointer hover, the capsule stays minimized to the Edit icon and
+expands on hover or keyboard focus to reveal the theme toggle and locale-aware
+language toggle icon (`EN` on Chinese pages, `中` on English pages); touch
+devices keep all three 44px controls directly tappable.
 
 Language, gallery/list selection, theme, and an overflow entry for editing live
 in one bottom dock on the index. Desktop uses a compact centered floating dock;

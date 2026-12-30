@@ -16,6 +16,8 @@ export default function BangkokEdition({ locale }: { locale: "zh" | "en" }) {
   return (
     <main
       lang={locale === "zh" ? "zh-CN" : "en"}
+      id="trip-main"
+      tabIndex={-1}
       style={{
         width: "100%",
         minWidth: 0,
