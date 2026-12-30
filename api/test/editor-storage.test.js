@@ -42,6 +42,29 @@ test("document verification includes thumbnails and fails when one is missing", 
   assert.equal((await service.verifyDocumentImages(document)).length, 1);
 });
 
+test("verifies Tokyo receipts at their existing Blob paths without allowing uploads there", async () => {
+  const filename = "japanese-store-receipt-in-hand.png";
+  const checked = [];
+  const service = new AzureStorageImageService(editorConfig, {
+    fetchImpl: async (url) => {
+      checked.push(url);
+      return new Response(null, {
+        headers: { "content-length": "1234", "content-type": "image/png" },
+      });
+    },
+  });
+  const [receipt] = await service.verifyDocumentImages({
+    slug: "tokyo-2025",
+    images: [{ filename }],
+  });
+  assert.equal(receipt.url, `https://junjieblob.blob.core.windows.net/images/${filename}`);
+  await assert.rejects(
+    service.issueUpload("tokyo-2025", { filename, mimeType: "image/png", size: 1234 }),
+    (error) => error.code === "image_already_exists"
+  );
+  assert.deepEqual(checked, [receipt.url]);
+});
+
 test("normalizes safe upload names and rejects unsupported extensions", () => {
   assert.equal(normalizeUploadFilename("  My photo (1).JPG  "), "My-photo-1.jpg");
   assert.throws(

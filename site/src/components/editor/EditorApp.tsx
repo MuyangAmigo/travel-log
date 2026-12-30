@@ -9,7 +9,7 @@ import {
   useState,
   type DragEvent,
 } from "react";
-import { localTripImage } from "@/lib/local-trip-images";
+import { tripImage as imageUrl } from "@/lib/blob";
 import { DRAG_SETTLE_DURATION_MS, dragSettleKeyframes } from "@/lib/interface-motion";
 import TripPreviewFrame, { TripPreviewSizePicker, type PreviewViewport } from "./TripPreviewFrame";
 import { TRIP_STYLE_IDS, TRIP_STYLES, isTripStyle, resolveTripStyle } from "@/lib/trip-style";
@@ -86,12 +86,6 @@ function parseEditorSession(value: string | null): EditorSession | null {
   } catch {
     return null;
   }
-}
-
-function imageUrl(slug: string, filename: string): string {
-  return localTripImage(slug, filename) ?? `https://junjieblob.blob.core.windows.net/images/travel/${encodeURIComponent(
-    slug
-  )}/${encodeURIComponent(filename)}`;
 }
 
 function withZh(value: LocalizedText, zh: string): LocalizedText {
