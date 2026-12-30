@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
+import { tripImage } from "../../../lib/blob.ts";
 import {
   deriveTripEntrySections,
   parseTripDocument,
@@ -31,8 +32,8 @@ test("preserves the complete bilingual Tokyo document and image set", () => {
 
   assert.equal(document.pages.length, 12);
   assert.equal(document.sections.length, 12);
-  assert.equal(document.images.length, 44);
-  assert.equal(references.length, 44);
+  assert.equal(document.images.length, 48);
+  assert.equal(references.length, 48);
   assert.deepEqual(
     new Set(references),
     new Set(document.images.map((image) => image.id))
@@ -78,4 +79,27 @@ test("preserves the complete bilingual Tokyo document and image set", () => {
   assert.match(source, /classic travel-brain fail/);
   assert.match(source, /七宝挂件一个，1451 RMB/);
   assert.match(source, /10,760 JPY \/ person/);
+});
+
+test("Tokyo receipt galleries use the original Blob paths", () => {
+  const source = readFileSync(new URL("./content.json", import.meta.url), "utf8");
+  const document = parseTripDocument(JSON.parse(source));
+  const receipts = document.pages
+    .find((page) => page.id === "chanel-and-department-stores")
+    .blocks.filter((block) => block.type === "gallery" && block.id.startsWith("takashimaya-receipts-"))
+    .flatMap((block) => block.images);
+
+  assert.deepEqual(receipts.map(({ imageId }) => {
+    const { filename } = document.images.find((image) => image.id === imageId);
+    return new URL(tripImage(document.slug, filename)).pathname;
+  }), [
+    "/images/japanese-store-receipt-in-hand.png",
+    "/images/wechat-pay-receipt-japan-store.png",
+    "/images/japanese-store-receipt-handheld.png",
+    "/images/japanese-store-receipt-handheld-2.jpeg",
+  ]);
+  assert.equal(
+    new URL(tripImage(document.slug, "cover-2026-08.png")).pathname,
+    "/images/travel/tokyo-2025/cover-2026-08.png"
+  );
 });

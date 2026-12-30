@@ -371,6 +371,46 @@
         "zh": "Kanebo sample",
         "en": "Kanebo sample"
       }
+    },
+    {
+      "id": "takashimaya-receipt-in-hand",
+      "filename": "japanese-store-receipt-in-hand.png",
+      "width": 1364,
+      "height": 2425,
+      "alt": {
+        "zh": "手里拿着一张日本商店的纸质小票",
+        "en": "A paper receipt from a Japanese store held in one hand"
+      }
+    },
+    {
+      "id": "takashimaya-wechat-receipt",
+      "filename": "wechat-pay-receipt-japan-store.png",
+      "width": 1364,
+      "height": 2425,
+      "alt": {
+        "zh": "日本商店购物的微信支付凭证",
+        "en": "WeChat Pay receipt for a purchase at a Japanese store"
+      }
+    },
+    {
+      "id": "takashimaya-receipt-handheld",
+      "filename": "japanese-store-receipt-handheld.png",
+      "width": 1364,
+      "height": 2425,
+      "alt": {
+        "zh": "手持的另一张日本商店小票",
+        "en": "Another handheld paper receipt from a Japanese store"
+      }
+    },
+    {
+      "id": "takashimaya-receipt-handheld-2",
+      "filename": "japanese-store-receipt-handheld-2.jpeg",
+      "width": 2268,
+      "height": 4032,
+      "alt": {
+        "zh": "手持日本商店纸质小票的竖幅照片",
+        "en": "Portrait photo of a handheld paper receipt from a Japanese store"
+      }
     }
   ],
   "sections": [
@@ -1954,6 +1994,103 @@
             "zh": "高岛屋和伊势丹退税柜台在 B1 退税区，银联卡 + 护照最快。工作日下午排队 15 分钟，节假日可能要 40+。LV / Canada Goose 这种大件建议直接走百货，回程还能在机场免税店补刀。",
             "en": "Both Takashimaya and Isetan have tax-refund counters in the B1 service area. UnionPay + passport is the fastest. Weekday afternoons queue about 15 minutes; holidays can easily run 40+. Big-ticket items (LV, Canada Goose) are best done at the department stores, then you can still top up at the airport duty-free on the way back."
           }
+        },
+        {
+          "id": "takashimaya-tax-refund-formula",
+          "type": "note",
+          "spacing": {
+            "top": 16
+          },
+          "title": {
+            "zh": "高岛屋退税怎么算",
+            "en": "How I calculated the Takashimaya tax refund"
+          },
+          "body": {
+            "zh": "我当时这样算退税后的人民币金额：未税标价（日元）× 1.0155 × 0.047。1.0155 是笔记里记下的高岛屋退税手续费系数，0.047 是当天用的日元兑人民币汇率，只供参考。下面是另记的代购明细，不计入后面的购物总账。",
+            "en": "To estimate the cost in yuan after the refund, I multiplied the tax-exclusive price in yen by 1.0155 and then by 0.047. My notes list 1.0155 as the Takashimaya refund fee multiplier. The exchange rate of 0.047 yuan per yen is for reference only. I tracked these purchases for others separately from my shopping total."
+          }
+        },
+        {
+          "id": "takashimaya-tax-refund-purchases",
+          "type": "expense",
+          "title": {
+            "zh": "高岛屋代购明细",
+            "en": "Takashimaya purchases for others"
+          },
+          "rows": [
+            {
+              "id": "takashimaya-mikimoto",
+              "label": { "zh": "Mikimoto", "en": "Mikimoto" },
+              "detail": { "zh": "137,500 日元", "en": "137,500 JPY" },
+              "amount": { "zh": "6562.67 元", "en": "6,562.67 RMB" }
+            },
+            {
+              "id": "takashimaya-revital",
+              "label": { "zh": "悦薇", "en": "Revital" },
+              "detail": { "zh": "10,000 + 11,000 = 21,000 日元", "en": "10,000 + 11,000 = 21,000 JPY" },
+              "amount": { "zh": "1002.30 元", "en": "1,002.30 RMB" }
+            },
+            {
+              "id": "takashimaya-pola",
+              "label": { "zh": "Pola", "en": "Pola" },
+              "detail": { "zh": "10,000 日元", "en": "10,000 JPY" },
+              "amount": { "zh": "477.29 元", "en": "477.29 RMB" }
+            },
+            {
+              "id": "takashimaya-fancl",
+              "label": { "zh": "Fancl（原笔记金额）", "en": "Fancl (amount in my notes)" },
+              "detail": { "zh": "原笔记记为 3,088.5 日元", "en": "3,088.5 JPY in my notes" },
+              "amount": { "zh": "147.41 元", "en": "147.41 RMB" }
+            },
+            {
+              "id": "takashimaya-ultimune",
+              "label": { "zh": "资生堂红腰子", "en": "Shiseido Ultimune" },
+              "detail": { "zh": "18,000 日元", "en": "18,000 JPY" },
+              "amount": { "zh": "859.11 元", "en": "859.11 RMB" }
+            }
+          ]
+        },
+        {
+          "id": "takashimaya-fancl-calculation-note",
+          "type": "prose",
+          "paragraphs": [
+            {
+              "zh": "Fancl 这笔对不上：按原笔记所列的两项价格，(1,595 + 2,987) ÷ 2 = 2,291 日元，按同一公式约合 109.35 元。上表保留原笔记金额，不当作已核实的实付金额。",
+              "en": "The Fancl figures do not add up. The two prices in my notes give (1,595 + 2,987) ÷ 2 = 2,291 JPY, or about 109.35 RMB with the same formula. The table keeps the original figure, but it is not a confirmed payment amount."
+            }
+          ]
+        },
+        {
+          "id": "takashimaya-receipts-first-pair",
+          "type": "gallery",
+          "layout": "two",
+          "spacing": {
+            "top": 16
+          },
+          "caption": {
+            "zh": "这次代购留下的纸质小票和微信支付凭证。",
+            "en": "A paper receipt and a WeChat Pay receipt from the shopping trip."
+          },
+          "images": [
+            { "imageId": "takashimaya-receipt-in-hand" },
+            { "imageId": "takashimaya-wechat-receipt" }
+          ]
+        },
+        {
+          "id": "takashimaya-receipts-second-pair",
+          "type": "gallery",
+          "layout": "two",
+          "spacing": {
+            "top": 12
+          },
+          "caption": {
+            "zh": "一起存下来的另外两张小票照片。",
+            "en": "Two more receipt photos I saved with my notes."
+          },
+          "images": [
+            { "imageId": "takashimaya-receipt-handheld" },
+            { "imageId": "takashimaya-receipt-handheld-2" }
+          ]
         }
       ]
     },

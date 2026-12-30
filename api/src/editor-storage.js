@@ -6,6 +6,12 @@ import { EditorApiError } from "./editor-errors.js";
 const execFileAsync = promisify(execFile);
 const STORAGE_API_VERSION = "2023-11-03";
 const MAX_IMAGE_BYTES = 50 * 1024 * 1024;
+const TOKYO_2025_RECEIPTS = new Set([
+  "japanese-store-receipt-in-hand.png",
+  "wechat-pay-receipt-japan-store.png",
+  "japanese-store-receipt-handheld.png",
+  "japanese-store-receipt-handheld-2.jpeg",
+]);
 const UPLOAD_LIFETIME_MS = 10 * 60 * 1000;
 const DELEGATION_KEY_LIFETIME_MS = 60 * 60 * 1000;
 const SAFE_UPLOAD_FILENAME_PATTERN =
@@ -380,10 +386,21 @@ export class AzureStorageImageService {
     }/travel/${encodeURIComponent(slug)}/${encodeURIComponent(filename)}`;
   }
 
-  async headBlob(slug, filename) {
+  receiptUrl(slug, filename) {
+    if (
+      this.config.storageAccountName === "junjieblob" &&
+      this.config.storageContainerName === "images" &&
+      slug === "tokyo-2025" &&
+      TOKYO_2025_RECEIPTS.has(filename)
+    ) {
+      return `https://junjieblob.blob.core.windows.net/images/${encodeURIComponent(filename)}`;
+    }
+  }
+
+  async headBlob(url) {
     let response;
     try {
-      response = await this.fetch(this.blobUrl(slug, filename), {
+      response = await this.fetch(url, {
         method: "HEAD",
         cache: "no-store",
         signal: AbortSignal.timeout(15_000),
@@ -453,8 +470,10 @@ export class AzureStorageImageService {
     const image = validateImageDescriptor(descriptor, {
       requireSafeFilename: true,
     });
-    const existing = await this.headBlob(slug, image.filename);
-    if (existing.ok) {
+    const existing = this.receiptUrl(slug, image.filename)
+      ? null
+      : await this.headBlob(this.blobUrl(slug, image.filename));
+    if (!existing || existing.ok) {
       throw new EditorApiError(
         409,
         "image_already_exists",
@@ -510,7 +529,9 @@ export class AzureStorageImageService {
       );
     }
 
-    const response = await this.headBlob(slug, image.filename);
+    const url = (uploaded ? undefined : this.receiptUrl(slug, image.filename)) ??
+      this.blobUrl(slug, image.filename);
+    const response = await this.headBlob(url);
     if (response.status === 404) {
       throw new EditorApiError(
         422,
@@ -556,7 +577,7 @@ export class AzureStorageImageService {
       mimeType: contentType,
       size: contentLength,
       etag: response.headers.get("etag"),
-      url: this.blobUrl(slug, image.filename),
+      url,
     };
   }
 
