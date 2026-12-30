@@ -41,16 +41,14 @@ export default async function LocaleHome({
         locale={loc}
         publishedOrder={publishedTripOrder}
         filters={filters}
-        languageSwitcher={<LanguageSwitcher current={loc} />}
+        languageSwitcher={<LanguageSwitcher current={loc} mode="toggle" />}
         labels={{
-          group: t.viewSwitcher,
           gallery: t.galleryView,
           list: t.listView,
           sortBy: t.sortBy,
           recentPublication: t.recentPublication,
           travelDate: t.travelDate,
           controls: t.controls,
-          moreOptions: t.moreOptions,
           edit: t.edit,
         }}
       >
