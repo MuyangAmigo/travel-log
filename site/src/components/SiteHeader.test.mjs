@@ -157,3 +157,9 @@ test("SiteHeader renders only ThemeToggle without an expandable tray when langua
   assert.doesNotMatch(markup, /href="\/edit"/u);
   assert.match(markup, /class="theme-toggle"/u);
 });
+
+test("sticky header scroll clearance is scoped to #trip-main so chapter scroll-margin-top is not compounded", () => {
+  const css = readFileSync(new URL("../app/globals.css", import.meta.url), "utf8");
+  assert.match(css, /#trip-main\s*\{[^}]*scroll-margin-top:\s*80px;/u);
+  assert.doesNotMatch(css, /scroll-padding-top\s*:/u);
+});
