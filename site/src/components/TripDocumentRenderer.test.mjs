@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { registerHooks } from "node:module";
 import test from "node:test";
+import { fileURLToPath } from "node:url";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import ts from "typescript";
@@ -249,5 +250,108 @@ test("Photo Story layout opt-ins match in both languages and isolated previews",
           style === "photo-story" ? expected : null, `${slug} / ${style} / ${locale}`);
       }
     }
+  }
+});
+
+test("Bangkok 2023 route renders only the flipbook magazine while other trips keep continuous reading", async () => {
+  const bangkokEditionUrl = new URL("./BangkokEdition/index.tsx", import.meta.url).href;
+  const tripPageUrl = new URL("../app/%5Blocale%5D/trips/%5Bslug%5D/page.tsx", import.meta.url).href;
+  const tsxPaths = new Set([fileURLToPath(bangkokEditionUrl), fileURLToPath(tripPageUrl)]);
+  const stubUrl = (name) => new URL(`./__stub__/${name}.mjs`, import.meta.url).href;
+  const bangkokContentUrl = new URL("../content/trips/bangkok-2023/content.json", import.meta.url).href;
+  const tripDocUrl = new URL("../lib/trip-document.ts", import.meta.url).href;
+
+  const stubModules = new Map([
+    [stubUrl("next-navigation"), `export function notFound() { throw new Error("NOT_FOUND"); }`],
+    [stubUrl("next-link"), `import { createElement } from "react";
+      export default function Link({ href, children, ...props }) { return createElement("a", { href, ...props }, children); }`],
+    [stubUrl("site-header"), `import { createElement } from "react";
+      export default function SiteHeader({ locale }) { return createElement("header", { className: "site-header", "data-locale": locale }); }`],
+    [stubUrl("language-switcher"), `import { createElement } from "react";
+      export default function LanguageSwitcher({ current, basePath }) { return createElement("nav", { "data-switcher": basePath, "data-locale": current }); }`],
+    [stubUrl("trip-presentation"), `import { createElement } from "react";
+      export default function TripPresentation({ locale, style, children }) { return createElement("div", { "data-trip-presentation": style, "data-locale": locale }, children); }`],
+    [stubUrl("bangkok-meta"), `import { readFileSync } from "node:fs";
+      import { parseTripDocument } from ${JSON.stringify(tripDocUrl)};
+      export const SLUG = "bangkok-2023";
+      export const img = (filename) => "https://example.test/travel/bangkok-2023/" + filename;
+      export const document = parseTripDocument(JSON.parse(readFileSync(new URL(${JSON.stringify(bangkokContentUrl)}), "utf8")));`],
+    [stubUrl("trips"), `import { createElement } from "react";
+      export const loadedContentSlugs = [];
+      export const locales = ["zh", "en"];
+      export const dict = { zh: { back: "返回" }, en: { back: "Back" } };
+      export function getAllTripSlugs() { return ["bangkok-2023", "bangkok-2026"]; }
+      export function getTrip(slug) {
+        if (slug === "bangkok-2023") return { slug, style: "photo-story", coverImage: "cover.webp", private: true, title: { zh: "天黑前赶上了河风", en: "Before the Last Light" } };
+        if (slug === "bangkok-2026") return { slug, style: "classic", coverImage: "cover2.webp", private: true, title: { zh: "曼谷", en: "Bangkok" } };
+        return undefined;
+      }
+      export async function loadTripContent(slug, locale) {
+        loadedContentSlugs.push(slug + ":" + locale);
+        return {
+          sections: [{ id: "cover", marker: "01", label: "Cover", detail: "" }],
+          Content: () => createElement("article", { id: "cover", "data-continuous-reader": slug }),
+        };
+      }`],
+  ]);
+
+  const routeHooks = registerHooks({
+    resolve(specifier, context, nextResolve) {
+      if (stubModules.has(specifier)) return { url: specifier, shortCircuit: true };
+      if (specifier === "next/navigation") return { url: stubUrl("next-navigation"), shortCircuit: true };
+      if (specifier === "next/link") return { url: stubUrl("next-link"), shortCircuit: true };
+      if (specifier === "@/components/SiteHeader") return { url: stubUrl("site-header"), shortCircuit: true };
+      if (specifier === "@/components/LanguageSwitcher") return { url: stubUrl("language-switcher"), shortCircuit: true };
+      if (specifier === "@/components/TripPresentation") return { url: stubUrl("trip-presentation"), shortCircuit: true };
+      if (specifier === "@/lib/trips") return { url: stubUrl("trips"), shortCircuit: true };
+      if (specifier === "@/content/trips/bangkok-2023/meta") return { url: stubUrl("bangkok-meta"), shortCircuit: true };
+      if (specifier === "@/components/BangkokEdition") return { url: bangkokEditionUrl, shortCircuit: true };
+      return nextResolve(specifier, context);
+    },
+    load(url, context, nextLoad) {
+      if (stubModules.has(url)) return { format: "module", shortCircuit: true, source: stubModules.get(url) };
+      if (url.startsWith("file:") && tsxPaths.has(fileURLToPath(url))) {
+        return {
+          format: "module",
+          shortCircuit: true,
+          source: ts.transpileModule(readFileSync(fileURLToPath(url), "utf8"), {
+            compilerOptions: { module: ts.ModuleKind.ESNext, jsx: ts.JsxEmit.ReactJSX },
+          }).outputText,
+        };
+      }
+      return nextLoad(url, context);
+    },
+  });
+
+  try {
+    const { default: BangkokEdition } = await import(bangkokEditionUrl);
+    const { default: TripPage } = await import(tripPageUrl);
+    const { loadedContentSlugs } = await import(stubUrl("trips"));
+
+    for (const locale of ["zh", "en"]) {
+      const editionMarkup = renderToStaticMarkup(createElement(BangkokEdition, { locale }));
+      assert.match(editionMarkup, new RegExp(`<main lang="${locale === "zh" ? "zh-CN" : "en"}"`));
+      assert.match(editionMarkup, /<iframe\b[^>]*sandbox="allow-scripts"/);
+      assert.doesNotMatch(editionMarkup, /href="#cover"|连续阅读|Scroll through the journal/);
+
+      const pageMarkup = renderToStaticMarkup(
+        await TripPage({ params: Promise.resolve({ locale, slug: "bangkok-2023" }) })
+      );
+      assert.match(pageMarkup, /<iframe\b[^>]*sandbox="allow-scripts"/);
+      assert.doesNotMatch(pageMarkup, /data-trip-presentation|data-continuous-reader|href="#cover"/);
+    }
+    assert.deepEqual(loadedContentSlugs, [], "bangkok-2023 should not load continuous-reading content");
+
+    for (const locale of ["zh", "en"]) {
+      const otherMarkup = renderToStaticMarkup(
+        await TripPage({ params: Promise.resolve({ locale, slug: "bangkok-2026" }) })
+      );
+      assert.match(otherMarkup, /data-trip-presentation="classic"/);
+      assert.match(otherMarkup, /data-continuous-reader="bangkok-2026"/);
+      assert.doesNotMatch(otherMarkup, /<iframe\b/);
+    }
+    assert.deepEqual(loadedContentSlugs, ["bangkok-2026:zh", "bangkok-2026:en"]);
+  } finally {
+    routeHooks.deregister();
   }
 });
