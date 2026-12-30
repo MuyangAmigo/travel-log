@@ -505,7 +505,7 @@ html:has(.site-header) {
   outline-offset: 2px;
 }
 
-.trip-entry-main:focus {
+#trip-main:focus {
   outline: none;
 }
 
@@ -784,7 +784,6 @@ html:has(.site-header) {
   align-items: center;
   justify-content: space-between;
   padding-bottom: 24px;
-  border-bottom: 1px solid var(--border-subtle);
 }
 .index-flight {
   width: min(32%, 310px);
@@ -807,7 +806,6 @@ html:has(.site-header) {
   margin-bottom: 20px;
   justify-content: space-between;
   flex-wrap: wrap;
-  border-bottom: 1px solid var(--border-subtle);
   padding-block: 6px;
 }
 .country-tabs {

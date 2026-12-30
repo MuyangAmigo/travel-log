@@ -42,9 +42,10 @@ export default async function TripPage({
   const trip = getTrip(slug);
   if (!trip) notFound();
 
-  const tripContent = await loadTripContent(slug, loc);
-  if (!tripContent) notFound();
-  const { Content, sections } = tripContent;
+  const tripContent =
+    slug === "bangkok-2023" ? null : await loadTripContent(slug, loc);
+  if (slug !== "bangkok-2023" && !tripContent) notFound();
+  const Content = tripContent?.Content;
 
   return (
     <>
@@ -61,10 +62,20 @@ export default async function TripPage({
           />
         }
       />
-      {slug === "bangkok-2023" && <BangkokEdition locale={loc} />}
-      <TripPresentation locale={loc} sections={sections} style={trip.style} coverImage={trip.coverImage}>
-        <Content />
-      </TripPresentation>
+      {slug === "bangkok-2023" ? (
+        <BangkokEdition locale={loc} />
+      ) : (
+        Content && (
+          <TripPresentation
+            locale={loc}
+            sections={tripContent.sections}
+            style={trip.style}
+            coverImage={trip.coverImage}
+          >
+            <Content />
+          </TripPresentation>
+        )
+      )}
     </>
   );
 }
