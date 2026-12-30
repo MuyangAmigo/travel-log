@@ -66,12 +66,15 @@ expands on hover or keyboard focus to reveal the theme toggle and locale-aware
 language toggle icon (`EN` on Chinese pages, `中` on English pages); touch
 devices keep all three 44px controls directly tappable.
 
-Language, gallery/list selection, theme, and an overflow entry for editing live
-in one bottom dock on the index. Desktop uses a compact centered floating dock;
-phones use a full-width dock with safe-area padding. Controls have 44px targets,
-visible keyboard focus, and sufficient content clearance below the last trip.
-The overflow opens above the dock and supports native outside-click and Escape
-dismissal.
+The index places the same rounded control capsule right after the year filter on
+the filter row. On pointer-hover devices, it stays minimized to the sort button
+by default and expands leftward on hover, keyboard focus, or while the sort menu
+is open without shifting adjacent filters, revealing the theme toggle,
+locale-aware language toggle (`EN` / `中`), gallery/list view toggle, and
+direct Edit link; touch devices keep all five 44px controls directly tappable
+(wrapping the capsule onto a right-aligned row below the two pickers on phones).
+Controls have visible keyboard focus. The sort menu anchors below the capsule
+and supports native outside-click and Escape dismissal.
 
 ### Unified travel cards
 
@@ -83,8 +86,8 @@ Country buttons show flag emoji, localized names and counts in parentheses. At 1
 below a native country picker sits beside the year picker. Use the trip start
 year for filtering. Each set of counts reflects the other filter and zero-result
 options are disabled. Keep the filters on one row above the gallery. Each picker
-resets independently with its All option. The bottom dock holds the publication
-and travel-date sort menu. When adding a
+resets independently with its All option. The control capsule after the year
+filter holds the publication and travel-date sort menu. When adding a
 country, include its flag and translations in
 [`index-filters.ts`](site/src/lib/index-filters.ts).
 
@@ -103,7 +106,7 @@ disable transitions for reduced motion.
 ### Ambient index palette
 
 The index uses a flat warm ivory canvas in light mode, with warm white cards
-and an ivory dock. Dark mode retains its subtle
+and a white control capsule. Dark mode retains its subtle
 warm/cool gradients, neutral surfaces, and softer primary text. The broad,
 low-opacity gradients fade into the base color down the page.
 Photography and red accents are unchanged. These CSS-only palette
@@ -114,10 +117,10 @@ animation or additional image download.
 | Token / role | Light | Dark |
 |--------------|-------|------|
 | `--page-background` | `--surface-canvas`, warm ivory | `--surface-canvas`, charcoal |
-| `--surface-elevated` (cards, overflow menu) | `--surface-raised` | `--surface-raised` |
+| `--surface-elevated` (cards, sort menu) | `--surface-raised` | `--surface-raised` |
 | `--palette-surface` | `--surface-panel` | `--surface-panel` |
-| `--palette-surface-muted` (selected controls) | `--surface-control` | `--surface-control` |
-| `--header-background` (dock) | 96% panel / transparent mix | 96% panel / transparent mix |
+| `--palette-surface-muted` (control capsule, hover menu rows) | `--surface-control` | `--surface-control` |
+| `--header-background` (sticky headers) | 96% panel / transparent mix | 96% panel / transparent mix |
 | Primary text | `#222222` | `#e8e8e6` |
 | `--index-gradient-warm` | none | `rgba(177, 149, 123, 0.07)` |
 | `--index-gradient-haze` | none | `rgba(126, 151, 179, 0.09)` |
@@ -469,7 +472,7 @@ localized identity, and index dock.
 
 ### Quick Color Reference
 - Background: `--page-background`
-- Card/menu surface: `--surface-elevated`; dock: `--header-background`
+- Card/menu surface: `--surface-elevated`; control capsule: `--surface-control`
 - Text: `--palette-text-primary`; secondary: `--palette-text-secondary`
 - Brand accent: `--palette-bg-primary-core` (`#ff385c` light, `#ff4163` dark)
 - Disabled: `--palette-text-disabled`
@@ -485,7 +488,7 @@ The [ambient index palette](#ambient-index-palette) overrides them only while
 ### Example Component Prompts
 - "Refine a gallery trip card using `.trip-card`, `.tc-media`, and `.tc-body`: one `--surface-elevated` surface, `--ab-radius-card` (20px), and `--ab-shadow-card`. Photo above text, 1:1 on desktop and 4:3 on phones. Use `--font-ui` (Inter), a 16px/600 title, existing secondary metadata styling, the full authored date range, and an overlaid privacy badge."
 - "Refine list mode in its centered 1040px column: one shared card surface, a flush 220px-wide full-height photo with a 165px minimum height on desktop, and quiet inline privacy metadata. On phones use the existing `clamp(88px, 24vw, 116px)` photo width and `16px 12px` text padding. Keep outer clipping; no separate photo rounding, shadow, or inset margin."
-- "Maintain the index's bottom dock: compact and centered on desktop, full-width with safe-area spacing on phones. Reuse language, view, sorting, theme, and edit-menu controls with 44px targets and visible keyboard focus. Menus open above the dock and dismiss on outside click or Escape."
+- "Maintain the index control capsule right after the year filter. Collapse to the sort button on pointer hover and expand leftward without layout shift on hover, keyboard focus, or when the sort menu is open to show theme, locale-aware language, view toggle, and Edit controls with 44px targets and visible keyboard focus. Touch devices keep all five controls directly tappable. The sort menu anchors below the capsule and dismisses on outside click or Escape."
 - "Refine the shared header without replacing its identity: keep the existing portrait and localized journal name, use `--font-ui`, semantic text/surface tokens, and the existing responsive layout."
 - "Check both index themes: flat warm ivory in light mode, lifted charcoal with broad low-opacity gradients in dark mode, untinted photographs, and sparse red accents."
 

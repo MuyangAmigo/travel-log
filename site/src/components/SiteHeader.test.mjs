@@ -9,6 +9,7 @@ import ts from "typescript";
 process.env.NEXT_PUBLIC_BASE_PATH = "/travel-log";
 
 const siteHeaderUrl = new URL("./SiteHeader.tsx", import.meta.url);
+const indexViewSwitcherUrl = new URL("./IndexViewSwitcher.tsx", import.meta.url);
 const languageSwitcherUrl = new URL("./LanguageSwitcher.tsx", import.meta.url);
 const themeToggleUrl = new URL("./ThemeToggle.tsx", import.meta.url);
 const basePathUrl = new URL("../lib/base-path.ts", import.meta.url);
@@ -37,6 +38,7 @@ globalThis.__mockCreateElement = createElement;
 
 const transpiledUrls = new Set([
   siteHeaderUrl.href,
+  indexViewSwitcherUrl.href,
   languageSwitcherUrl.href,
   themeToggleUrl.href,
 ]);
@@ -73,6 +75,7 @@ const hooks = registerHooks({
 });
 
 const { default: SiteHeader } = await import(siteHeaderUrl.href);
+const { default: IndexViewSwitcher } = await import(indexViewSwitcherUrl.href);
 const { default: LanguageSwitcher } = await import(languageSwitcherUrl.href);
 hooks.deregister();
 
@@ -162,4 +165,96 @@ test("sticky header scroll clearance is scoped to #trip-main so chapter scroll-m
   const css = readFileSync(new URL("../app/globals.css", import.meta.url), "utf8");
   assert.match(css, /#trip-main\s*\{[^}]*scroll-margin-top:\s*80px;/u);
   assert.doesNotMatch(css, /scroll-padding-top\s*:/u);
+});
+
+test("IndexViewSwitcher places the shared hover-expandable capsule after the year filter with sort pinned last", () => {
+  const sampleFilters = {
+    entries: [{ country: "JP", year: "2025" }],
+    options: [{ value: "JP", label: "🇯🇵 日本" }],
+    years: ["2025"],
+  };
+  const zhMarkup = renderToStaticMarkup(
+    createElement(
+      IndexViewSwitcher,
+      {
+        locale: "zh",
+        publishedOrder: [0],
+        filters: sampleFilters,
+        languageSwitcher: createElement(LanguageSwitcher, {
+          current: "zh",
+          mode: "toggle",
+        }),
+        labels: {
+          gallery: "画廊视图",
+          list: "列表视图",
+          sortBy: "排序方式",
+          recentPublication: "最近发布",
+          travelDate: "出游时间",
+          controls: "阅读偏好",
+          edit: "编辑旅行手记",
+        },
+      },
+      createElement("a", { key: "trip-1", href: "/zh/trips/tokyo-2025" }, "Tokyo")
+    )
+  );
+
+  assert.match(zhMarkup, /class="index-filters-end"/u);
+  assert.match(zhMarkup, /class="index-controls-slot"/u);
+  assert.match(zhMarkup, /class="index-controls site-actions site-actions-expandable"/u);
+  assert.equal((zhMarkup.match(/class="site-actions-tray"/gu) ?? []).length, 1);
+  assert.match(zhMarkup, /class="theme-toggle"/u);
+  assert.match(zhMarkup, /class="lang-toggle"/u);
+  assert.match(zhMarkup, /data-lang-icon="en"/u);
+  assert.match(zhMarkup, /class="index-view-toggle"[^>]*aria-label="切换到列表视图"/u);
+  assert.match(zhMarkup, /data-view-icon="list"/u);
+  assert.match(zhMarkup, /class="site-edit-link"[^>]*aria-label="编辑旅行手记"/u);
+  assert.match(zhMarkup, /class="index-sort-button"[^>]*popoverTarget="index-sort-options"/u);
+  assert.match(zhMarkup, /aria-label="排序方式: 出游时间"/u);
+  assert.match(zhMarkup, /id="index-sort-options" class="index-sort-options" popover="auto"/u);
+  assert.doesNotMatch(zhMarkup, /control-divider|index-more-button|index-more-options|index-view-switch/u);
+
+  const positions = [
+    zhMarkup.indexOf('aria-label="出游年份"'),
+    zhMarkup.indexOf('class="index-controls site-actions site-actions-expandable"'),
+    zhMarkup.indexOf('class="theme-toggle"'),
+    zhMarkup.indexOf('class="lang-toggle"'),
+    zhMarkup.indexOf('class="index-view-toggle"'),
+    zhMarkup.indexOf('class="site-edit-link"'),
+    zhMarkup.indexOf('class="index-sort-button"'),
+    zhMarkup.indexOf('class="trip-grid"'),
+  ];
+  for (let i = 1; i < positions.length; i += 1) {
+    assert.ok(positions[i - 1] >= 0 && positions[i - 1] < positions[i], `order check failed at step ${i}`);
+  }
+
+  const enMarkup = renderToStaticMarkup(
+    createElement(
+      IndexViewSwitcher,
+      {
+        locale: "en",
+        publishedOrder: [0],
+        filters: sampleFilters,
+        languageSwitcher: createElement(LanguageSwitcher, {
+          current: "en",
+          mode: "toggle",
+        }),
+        labels: {
+          gallery: "Gallery view",
+          list: "List view",
+          sortBy: "Sort by",
+          recentPublication: "Recently published",
+          travelDate: "Travel date",
+          controls: "Reading preferences",
+          edit: "Edit journal",
+        },
+      },
+      createElement("a", { key: "trip-1", href: "/en/trips/tokyo-2025" }, "Tokyo")
+    )
+  );
+  assert.match(enMarkup, /data-lang-icon="zh"/u);
+  assert.match(enMarkup, /aria-label="Sort by: Travel date"/u);
+  assert.match(enMarkup, /aria-label="Switch to list view"/u);
+
+  const css = readFileSync(new URL("../app/globals.css", import.meta.url), "utf8");
+  assert.match(css, /\.site-actions-expandable:is\(:hover,\s*:has\(:focus-visible\),\s*:has\(:popover-open\)\)/u);
 });
